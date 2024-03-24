@@ -1,51 +1,52 @@
 ---
+import '@fontsource-variable/jost';
+import Header from '@/components/Header.astro'
+import Footer from '@/components/Footer.astro'
+
 interface Props {
 	title: string;
+	description: string;
+	mainImage: string;
 }
 
-const { title } = Astro.props;
+const { title, description, mainImage } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="es">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="description" content="Astro description" />
+		<meta name="description" content={description} />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>{title}</title>
+		<link rel='canonical' href='https://arcmoto.com'/>		
+		<meta property="og:title" content=`ARC | ${title}` />
+		<meta property="og:url" content={Astro.url} />
+		<meta property="og:locale" content="es_ES"/>
+		<meta property="og:description" content={description} />
+		<meta property="og:site_name" content="ARC" />
+		<meta property="og:image" content={mainImage} />
+		<meta name='robots' content='index, follow'/>
+		<title>ARC | {title}</title>
 	</head>
 	<body>
-		<slot />
+	  <Header />
+			<slot />
+	  <Footer />
 	</body>
 </html>
 <style is:global>
 	:root {
-		--accent: 136, 58, 234;
-		--accent-light: 224, 204, 250;
-		--accent-dark: 49, 10, 101;
-		--accent-gradient: linear-gradient(
-			45deg,
-			rgb(var(--accent)),
-			rgb(var(--accent-light)) 30%,
-			white 60%
-		);
+		--rojo: rgb(255, 0, 0);
 	}
 	html {
-		font-family: system-ui, sans-serif;
-		background: #13151a;
-		background-size: 224px;
+		font-family: 'Jost Variable',system-ui, sans-serif;
+		background: #333;
+		box-sizing: border-box;
+    	list-style-type: none;
+    	list-style: none;
 	}
-	code {
-		font-family:
-			Menlo,
-			Monaco,
-			Lucida Console,
-			Liberation Mono,
-			DejaVu Sans Mono,
-			Bitstream Vera Sans Mono,
-			Courier New,
-			monospace;
-	}
+	a {
+    text-decoration: none;
+	}	
 </style>
