@@ -8,11 +8,8 @@ export default {
 		extend: {
 			backgroundImage: {
         'indexImg': "url('/index/header.webp')",
-<<<<<<< HEAD
 				'monoIndex': "url('/index/prueba.avif')",
-=======
 				'reparacion': "url('/index/reparacion.webp')",
->>>>>>> d8e6d8d0b012d508c632600445464417479d1de9
       }
 		},
 	},
