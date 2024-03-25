@@ -8,7 +8,9 @@ export default {
 		extend: {
 			backgroundImage: {
         'indexImg': "url('/index/header.webp')",
-				'monoIndex': "url('/index/prueba.avif')",
+				'monoIndex': "url('/index/mono.avif')",
+				'vaqueroIndex': "url('/index/ropa-vaquera.avif')",
+				'customIndex': "url('/index/chaleco.avif')",
 				'reparacion': "url('/index/reparacion.webp')",
       }
 		},

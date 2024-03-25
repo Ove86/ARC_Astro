@@ -7,7 +7,7 @@ import Phone from '@/icons/Phone.astro'
 import Bars from '@/icons/Bars.astro'
 ---
 
-<header class="max-md:hidden bg-[#222] py-3 md:px-10 flex flex-col md:flex-row items-center fixed top-0 w-full justify-between max-md:gap-y-8 max-md:text-center">
+<header class="max-md:hidden bg-[#222] py-3 md:px-10 flex flex-col md:flex-row items-center top-0 w-full justify-between max-md:gap-y-8 max-md:text-center">
 
 	<div class="flex flex-grow basis-0">
 		<a href="/">
@@ -19,7 +19,7 @@ import Bars from '@/icons/Bars.astro'
 		<ul class="flex flex-col md:flex-row [&>li>a]:text-gray-100 [&>li>a]:inline-block md:[&>li>a]:px-4 [&>li>a]:py-2 [&>li>a]:font-medium">
 			<li><a class="hover:text-[--rojo] max-md:text-center m-auto" href="#catalogo">Catálogo</a></li>
 			<li><a class="hover:text-[--rojo] max-md:text-center" href="#reparacion">Reparación de prendas</a></li>
-			<li><a class="hover:text-[--rojo] max-md:text-center" href="/contacto">Contacto</a></li>
+			<li><a class="hover:text-[--rojo] max-md:text-center" href="#contacto">Contacto</a></li>
 		</ul>
 	</nav>
 
@@ -49,7 +49,7 @@ import Bars from '@/icons/Bars.astro'
 	</nav>
 </header>
 
-<header id="menuLogo" class="md:hidden bg-[#222] py-3 md:px-10 flex justify-center fixed top-0 w-full">
+<header id="menuLogo" class="md:hidden bg-[#222] py-3 md:px-10 flex justify-center fixed top-0 w-full z-50">
 	<button id="buttonMenu" class="h-10 top-10">
 		<Bars class="stroke-white size-8 absolute right-4 bottom-4 hover:stroke-[--rojo]" />
 	</button>
@@ -62,7 +62,7 @@ import Bars from '@/icons/Bars.astro'
 		<ul class="py-8 px-6 flex flex-col text-center gap-8 text-gray-100">
 			<li><a class="hover:text-[--rojo]" href="#catalogo">Catálogo</a></li>
 			<li><a class="hover:text-[--rojo]" href="#reparacion">Reparación de prendas</a></li>
-			<li><a class="hover:text-[--rojo]" href="/contacto">Contacto</a></li>
+			<li><a class="hover:text-[--rojo]" href="#contacto">Contacto</a></li>
 		</ul>
 
 		<ul class="flex justify-around py-4 pb-6">
