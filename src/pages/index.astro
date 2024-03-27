@@ -1,4 +1,5 @@
 ---
+import CardIndex from '@/components/CardIndex.astro';
 import Layout from '../layouts/Layout.astro';
 ---
 
@@ -25,40 +26,73 @@ import Layout from '../layouts/Layout.astro';
         <a href="/ropa-vaquera" class="lg:col-span-2 lg:col-start-3 lg:row-start-2 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-vaqueroIndex bg-cover bg-left bg-no-repeat">
             <h2 class="text-white bg-gradient-to-r from-[#160091] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Ropa Vaquera</h2>
         </a>
-        <a href="/ropa-cordura" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-monoIndex bg-cover bg-left bg-no-repeat">
+        <a href="/ropa-cordura" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-corduraIndex bg-cover bg-left bg-no-repeat">
             <h2 class="text-white bg-gradient-to-r from-[#ff00d9] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Ropa Cordura</h2>
         </a>
-        <a href="/guantes" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-monoIndex bg-cover bg-left bg-no-repeat">
+        <a href="/guantes" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-guantesIndex bg-cover bg-left bg-no-repeat">
             <h2 class="text-black bg-gradient-to-r from-[#f6ff00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Guantes</h2>
         </a>
-        <a href="/accesorios" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-monoIndex bg-cover bg-left bg-no-repeat">
+        <a href="/accesorios" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-accesoriosIndex bg-cover bg-left bg-no-repeat">
             <h2 class="text-white bg-gradient-to-r from-[#00a2ff] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Accesorios</h2>
         </a>
-        <a href="/minimoto" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-monoIndex bg-cover bg-left bg-no-repeat">
+        <a href="/minimoto" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-minimotoIndex bg-cover bg-left bg-no-repeat">
             <h2 class="text-black bg-gradient-to-r from-[#37ff00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Minimoto</h2>
         </a>
     </section>
 
-    <section id="reparacion" class="bg-gray-100 py-10 px-6 lg:px-8 grid lg:grid-cols-6 lg:grid-rows-5 gap-4">
-        <div class="lg:col-span-3 lg:row-span-2 bg-[#222] rounded shadow-md shadow-gray-200 p-6">
-            <h1 class="text-3xl font-semibold text-[--rojo] mb-4">Reparamos tus prendas</h1>
-            <p class="text-white text-pretty">Si tu prenda ha quedado dañada o has cambiado de talla, desde ARC podemos ver la posibilidad de ajustarla o repararla. Es de suma importancia viajar siempre con un equipo que pueda garantizar tu máxima seguridad. Un traje dañado puede poner en riesgo tu salud. Utilice nuestro formulario de reparación a continuación para obtener un presupuesto gratuito y sin compromiso.</p>
+    <section id="reparacion" class="bg-[#222]">
+        <div class="bg-reparacion bg-center bg-cover bg-no-repeat h-96 w-full flex justify-start items-center">
+            <h2 class="text-4xl lg:text-6xl uppercase text-white font-bold [text-shadow:_0px_0px_15px_rgb(0_0_0_/_100%)] px-10 max-w-96">Reparación de prendas</h2>
         </div>
-        <div class="lg:col-span-3 lg:row-span-4 lg:col-start-4 bg-reparacion bg-center bg-cover bg-no-repeat rounded max-md:row-start-1 h-96" />
-        <div class="lg:col-span-3 lg:row-span-2 lg:row-start-3 bg-[#222] rounded shadow-md shadow-gray-200 p-6">
-            <h1 class="text-3xl font-semibold text-[--rojo] mb-4">Tipos de reparaciones habituales</h1>
-            <ul class="list-disc [&>li]:ml-4 text-white">
-                <li>Cambio de cremalleras</li>
-                <li>Cambio de tallaje</li>
-                <li>Reparación de rotos</li>
-                <li>Acortar / Alargar brazos o piernas</li>
-                <li>Colocar nombre, número o logos</li>
-                <li>Colocar o cambiar protecciones</li>
-            </ul>
-        </div>
-        <div class="lg:col-span-2 lg:row-start-5">Envios</div>
-        <div class="lg:col-span-2 lg:col-start-3 lg:row-start-5">Form</div>
-        <div class="lg:col-span-2 lg:col-start-5 lg:row-start-5">Plazos</div>
+        <div class="grid lg:grid-cols-3 lg:grid-rows-3 gap-4 py-10 px-8 lg:px-10">
+            <CardIndex 
+              titulo='Presupuesto sin compromiso'
+              posicion='lg:row-span-2'
+              descripcion='Si tu prenda ha quedado dañada o has cambiado de talla, desde ARC podemos ver la posibilidad de ajustarla o repararla. Es de suma importancia viajar siempre con un equipo que pueda garantizar tu máxima seguridad. Un traje dañado puede poner en riesgo tu salud. Utilice nuestro formulario de reparación a continuación para obtener un presupuesto gratuito y sin compromiso.' 
+            />
+            <div class="bg-[#222] rounded shadow-md shadow-black p-6 border-2 border-[--rojo] max-md:[height:_fit-content] lg:row-span-2">
+                <h1 class="text-3xl font-semibold text-white/80 text-center underline mb-4">Tipos de reparaciones habituales</h1>
+                <ul class="list-disc [&>li]:ml-4 text-white">
+                    <li>Cambio de cremalleras</li>
+                    <li>Cambio de tallaje</li>
+                    <li>Reparación de rotos</li>
+                    <li>Acortar / Alargar brazos o piernas</li>
+                    <li>Colocar nombre, número o logos</li>
+                    <li>Colocar o cambiar protecciones</li>
+                </ul>
+            </div>
+            <div class="max-md:row-start-5 lg:row-span-3">
+                <form class="max-w-lg mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-md shadow-black h-full">
+                    <div class="mb-5">
+                        <label for="name" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Nombre y apellidos:</label>
+                        <input type="text" id="name" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Nombre1 Apellido1" required />
+                    </div>
+                    <div class="mb-5">
+                        <label for="email" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Email:</label>
+                        <input type="email" id="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="nombre@arcmoto.com" required />
+                    </div>
+                    <div class="mb-5">
+                        <label for="phone" class="block mb-2 text-sm font-medium text-white">Teléfono:</label>
+                        <input type="tel" id="phone" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="000 000 000"/>
+                        </div>
+                    <div class="mb-5">
+                    <label for="mensaje" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Mensaje:</label>
+                    <textarea id="mensaje" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-[--rojo] focus:border-red-900" placeholder="Envíanos tu mensaje..." required />
+                    </div>
+                    <button type="submit" class="text-white bg-[--rojo] hover:bg-red-900 focus:ring-4 focus:outline-none focus:ring-red-900 font-medium rounded-lg text-sm px-6 py-2.5 text-center">Enviar</button>
+                </form>
+            </div>
+            <CardIndex 
+                titulo="Envío y recogida" 
+                descripcion='Evita viajes innecesarios. Disponemos de servicio de entrega y recogida urgente 24/48h.'
+                posicion='lg:row-start-3'
+            />
+            <CardIndex 
+                titulo="Plazo de entrega" 
+                descripcion='Nuestro plazo de fabricación o reparación está entre 10 y 15 días aproximadamente.'
+                posicion='row-start-3'
+            />
+        </div>        
     </section>
 </Layout>
 

@@ -11,7 +11,11 @@ export default {
 				'monoIndex': "url('/index/mono.avif')",
 				'vaqueroIndex': "url('/index/ropa-vaquera.avif')",
 				'customIndex': "url('/index/chaleco.avif')",
-				'reparacion': "url('/index/reparacion.webp')",
+				'corduraIndex': "url('/index/cordura.avif')",
+				'guantesIndex': "url('/index/guantes.avif')",
+				'accesoriosIndex': "url('/index/accesorios.avif')",
+				'minimotoIndex': "url('/index/minimoto.avif')",
+				'reparacion': "url('/index/reparacion.avif')",
       }
 		},
 	},
