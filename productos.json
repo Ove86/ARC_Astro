@@ -1,0 +1,161 @@
+{
+    "categoria":[
+        {
+            "monos":[
+                {
+                    "id": 1,
+                    "slug": "mono-a-medida-le-mans",
+                    "nombre": "Le Mans",
+                    "imagenLista": "/monos/le-mans.webp",
+                    "color": "[#bbff00]"
+                },
+                {
+                    "id": 2,
+                    "nombre": "Sepang",
+                    "slug": "mono-a-medida-sepang",
+                    "imagenLista": "/monos/sepang.webp",
+                    "color": "[#FF5D00]"
+                },
+                {
+                    "id": 3,
+                    "nombre": "Cheste",
+                    "slug": "mono-a-medida-cheste",
+                    "imagenLista": "/monos/cheste.webp",
+                    "color":"[#FF00F0]"
+                },
+                {
+                    "id": 4,
+                    "nombre": "Boxes",
+                    "slug": "mono-a-medida-boxes",
+                    "imagenLista": "/monos/boxes.webp",
+                    "color":"[#009EFF]"
+                },
+                {
+                    "id": 5,
+                    "nombre": "Monza",
+                    "slug": "mono-a-medida-monza",
+                    "imagenLista": "/monos/monza.webp",
+                    "color":"[#00FF1B]"
+                },
+                {
+                    "id": 6,
+                    "nombre": "Assen",
+                    "slug": "mono-a-medida-assen",
+                    "imagenLista": "/monos/assen.webp",
+                    "color":"[#FF0000]"
+                }
+            ],
+            "custom":[
+                {
+                    "Cazadoras":[
+                        {
+                            "id": 7,
+                            "nombre": "207",
+                            "slug": "cazadora-a-medida-207",
+                            "imagen": "/catalogo/custom/caz207.webp",
+                            "color":"[#009EFF]"
+                        },
+                        {
+                            "id": 8,
+                            "nombre": "Street",
+                            "slug":"cazadora-a-medida-Street",
+                            "imagen": "/catalogo/custom/cazStreet.webp",
+                            "color":"[#009EFF]"
+                        },
+                        {
+                            "id": 9,
+                            "nombre": "210",
+                            "slug": "cazadora-a-medida-210",
+                            "imagen": "/catalogo/custom/caz210.webp",
+                            "color":"[#009EFF]"
+                        },
+                        {
+                            "id": 10,
+                            "nombre": "Classic",
+                            "slug": "cazadora-a-medida-Classic",
+                            "imagen": "/catalogo/custom/cazClassic.webp",
+                            "color":"[#009EFF]"
+                        },
+                        {
+                            "id": 11,
+                            "slug": "cazadora-a-medida-214",
+                            "nombre": "214",
+                            "imagen": "/catalogo/custom/caz214.webp",
+                            "color":"[#009EFF]"
+                        },
+                        {
+                            "id": 12,
+                            "nombre": "Bultaco",
+                            "slug": "cazadora-a-medida-bultaco",
+                            "imagen": "/catalogo/custom/cazBultaco.webp",
+                            "color":"[#009EFF]"
+                        }  
+                    ],
+                    "Pantalones": [
+                        {
+                            "id": 13,
+                            "nombre": "310",
+                            "imagen": "/catalogo/custom/pant310.webp",
+                            "imagen-producto": "/catalogo/custom/pant310Full.webp",
+                            "imagen500px": "/catalogo/custom/500/pant310.webp",
+                            "Descripcion": "Pantalón de piel a medida totalmente personalizada.",
+                            "Precio": 150,
+                            "url": "/productos/custom/pantalon-310"
+                        },
+                        {
+                            "id": 14,
+                            "nombre": "321",
+                            "imagen": "/catalogo/custom/pant321.webp",
+                            "imagen-producto": "/catalogo/custom/pant321Full.webp",
+                            "imagen500px": "/catalogo/custom/500/pant321.webp",
+                            "Descripcion": "Pantalón de piel a medida totalmente personalizada.",
+                            "Precio": 175,
+                            "url": "/productos/custom/pantalon-321"
+                        },
+                        {
+                            "id": 15,
+                            "nombre": "327",
+                            "imagen": "/catalogo/custom/pant327.webp",
+                            "imagen-producto": "/catalogo/custom/pant327Full.webp",
+                            "imagen500px": "/catalogo/custom/500/pant327.webp",
+                            "Descripcion": "Pantalón de piel a medida totalmente personalizada.",
+                            "Precio": 285,
+                            "url": "/productos/custom/pantalon-327"
+                        }
+                    ],
+                    "Chalecos":[{}]
+                }
+            ],
+            "Cordura":[
+                {
+                    "Cazadoras":[{}],
+                    "Pantalones":[{}],
+                    "Verano":[{}]
+                }
+            ],
+            "Vaquero":[
+                {
+                    "id": 56,
+                    "nombre": "Pantalón Vaquero",
+                    "imagen": "/catalogo/vaquero/pantalon.webp",
+                    "imagen-producto": "/catalogovaquero/pantalonFull.webp",
+                    "imagen500px": "/catalogo/vaquero/500/pantalon.webp",
+                    "Descripcion": "Pantalón vaquero a medida con refuerzo en kevlar y protecciones.",
+                    "Precio": 125,
+                    "url": "/productos/vaquero/pantalon-vaquero"
+                },
+                {
+                    "id": 57,
+                    "nombre": "Cazadora Vaquera",
+                    "imagen": "/catalogo/vaquero/cazadora.webp",
+                    "imagen-producto": "/catalogovaquero/cazadoraFull.webp",
+                    "imagen500px": "/catalogo/vaquero/500/cazadora.webp",
+                    "Descripcion": "Cazadora vaquera con protecciones y con posibilidad de hacer a medida.",
+                    "Precio": 130,
+                    "url": "/productos/vaquero/cazadora-vaquera"
+                }
+            ],
+            "Accesorios":[{}]
+        }
+    ]
+}

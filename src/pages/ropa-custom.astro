@@ -1,0 +1,43 @@
+---
+import ListadoCustom from "@/components/ListadoCustom.astro"
+import Layout from "../layouts/Layout.astro"
+
+const response = await fetch("http://localhost:4321/productos.json")
+const categorias = await response.json()
+const modelos = categorias.categoria[0].custom[0].Cazadoras
+
+
+---
+
+<Layout title="Monos a medida totalmente personalizados" description="Monos a medida de 1 o 2 piezas totalmente personalizados." mainImage="monos/sepang.webp">
+  <div class="top-0 z-[-2] bg-black bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,59,59,0.9),rgba(255,255,255,0))]">
+    <div class="grid grid-cols-5 gap-4">
+      <aside class="border-r-white border-r-2 p-8">
+
+        <h5 class="text-[--rojo] font-medium mb-6">Categorías:</h5>
+
+        <div class="flex flex-col text-white">
+          <div class="grid grid-cols-2 mb-2">
+            <label for="Cazadoras" class="mr-4">Cazadoras</label>
+            <input type="checkbox" name="Cazadoras" id="Cazadoras" class="w-4" />
+          </div>
+          <div class="grid grid-cols-2 mb-2">
+            <label for="Pantalones" class="mr-4">Pantalones</label>
+            <input type="checkbox" name="Pantalones" id="Pantalones" class="w-4" />
+          </div>
+          <div class="grid grid-cols-2 mb-2">
+            <label for="Chalecos" class="mr-4">Chalecos</label>
+            <input type="checkbox" name="Chalecos" id="Chalecos" class="w-4" />
+          </div>     
+
+      </aside>
+
+      <main class="col-span-4 grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+        { modelos.map((modelos) =>{
+            return <ListadoCustom modelos={modelos}/>       
+          }) 
+        }
+      </main>
+    </div>
+  </div>
+</Layout>

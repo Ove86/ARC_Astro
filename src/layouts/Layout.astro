@@ -1,4 +1,5 @@
 ---
+import { ViewTransitions } from 'astro:transitions';
 import '@fontsource-variable/jost';
 import Header from '@/components/Header.astro'
 import Footer from '@/components/Footer.astro'
@@ -25,9 +26,10 @@ const { title, description, mainImage } = Astro.props;
 		<meta property="og:locale" content="es_ES"/>
 		<meta property="og:description" content={description} />
 		<meta property="og:site_name" content="ARC" />
-		<meta property="og:image" content={mainImage} />
+		<meta property="og:image" content=`https://www.arcmoto.com/${mainImage}` />
 		<meta name='robots' content='index, follow'/>
 		<title>ARC | {title}</title>
+		<ViewTransitions />
 	</head>
 	<body>
 	  <Header />
@@ -45,6 +47,11 @@ const { title, description, mainImage } = Astro.props;
 		box-sizing: border-box;
     	list-style-type: none;
     	list-style: none;
+	}
+	@font-face {
+				font-family: Atomic;
+				font-display: swap;
+				src: url("/fonts/atomic.otf") format("opentype");
 	}
 	a {
     text-decoration: none;

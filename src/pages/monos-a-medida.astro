@@ -1,0 +1,21 @@
+---
+import ListadoMonos from "@/components/ListadoMonos.astro"
+import Layout from "../layouts/Layout.astro"
+
+const response = await fetch("http://localhost:4321/productos.json")
+const categorias = await response.json()
+const monos = categorias.categoria[0].monos
+
+
+---
+
+<Layout title="Monos a medida totalmente personalizados" description="Monos a medida de 1 o 2 piezas totalmente personalizados." mainImage="monos/sepang.webp">
+  <div class="top-0 z-[-2] bg-black bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,59,59,0.9),rgba(255,255,255,0))]">
+    <main class="grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+      { monos.map((mono) =>{
+          return <ListadoMonos mono={mono}/>       
+        }) 
+      }
+    </main>
+  </div>
+</Layout>

@@ -1,11 +1,12 @@
 ---
 import CardIndex from '@/components/CardIndex.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from '@/layouts/Layout.astro';
 ---
 
-<Layout title="Fabricación y reparación de ropa motera." description='Ropa a medida totalmente personalizada' mainImage='/index/header.webp'>
+<Layout title="Fabricación y reparación de ropa motera." description='Ropa a medida totalmente personalizada' mainImage='index/header.webp'>
+    
     <div class="bg-indexImg bg-cover bg-center h-screen bg-no-repeat w-full flex flex-col justify-center items-start gap-y-8">
-       <h1 class="text-white text-5xl md:text-6xl font-semibold pl-4 md:pl-10 w-48 md:w-auto [text-shadow:_0_1px_10px_rgb(0_0_0_/_80%)]">
+       <h1 class="text-white text-5xl md:text-7xl font-semibold pl-4 md:pl-10 w-48 md:w-auto [text-shadow:_0_1px_8px_rgb(0_0_0_/_100%)]">
             Fabricación<br/> y reparación<br/>de ropa motera
         </h1>
         <a href="#catalogo" class="ml-4 md:ml-10 py-1 md:py-2 px-2 md:px-4 bg-[--rojo] text-white font-medium rounded shadow-md shadow-black/80 hover:scale-105 transition-all duration-200">Ver el Catálogo</a>
@@ -40,9 +41,9 @@ import Layout from '../layouts/Layout.astro';
         </a>
     </section>
 
-    <section id="reparacion" class="bg-[#222]">
+    <section id="reparacion" class="top-0 z-[-2] bg-black bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,59,59,0.9),rgba(255,255,255,0))]">
         <div class="bg-reparacion bg-center bg-cover bg-no-repeat h-96 w-full flex justify-start items-center">
-            <h2 class="text-4xl lg:text-6xl uppercase text-white font-bold [text-shadow:_0px_0px_15px_rgb(0_0_0_/_100%)] px-10 max-w-96">Reparación de prendas</h2>
+            <h2 class="text-4xl md:text-6xl uppercase text-white font-bold [text-shadow:_0px_0px_15px_rgb(0_0_0_/_100%)] px-10 max-w-96">Reparación de prendas</h2>
         </div>
         <div class="grid lg:grid-cols-3 lg:grid-rows-3 gap-4 py-10 px-8 lg:px-10">
             <CardIndex 
@@ -61,8 +62,8 @@ import Layout from '../layouts/Layout.astro';
                     <li>Colocar o cambiar protecciones</li>
                 </ul>
             </div>
-            <div class="max-md:row-start-5 lg:row-span-3">
-                <form class="max-w-lg mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-md shadow-black h-full">
+            <div class="max-lg:row-start-5 lg:row-span-3">
+                <form class="mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-md shadow-black">
                     <div class="mb-5">
                         <label for="name" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Nombre y apellidos:</label>
                         <input type="text" id="name" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Nombre1 Apellido1" required />
@@ -94,5 +95,42 @@ import Layout from '../layouts/Layout.astro';
             />
         </div>        
     </section>
-</Layout>
+    <section class="bg-gray-100" id="contacto">
+        <div class="container mx-auto md:px-6">
+            <section class="text-center">
+              <div class="md:py-12 md:px-12">
+                <div class="container mx-auto xl:px-32">
+                  <div class="grid items-center lg:grid-cols-2">
+                    <div class="mb-10 md:mt-10 lg:mt-0 lg:mb-0">
+                      <div class="relative z-[1] block lg:rounded-lg bg-gray-100 md:bg-[hsla(0,0%,100%,0.55)] px-6 py-12 md:shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] backdrop-blur-[10px] md:px-10 lg:-mr-14 max-sm:row-start-2">
+                        <h2 class="text-gray-800 mb-8 text-3xl font-bold">Contacto</h2>
+                        <h4 class="text-xl font-semibold">Dirección</h4>
+                        <p class="text-gray-800">Calle Altura, 66</p>
+                        <p class="text-gray-800">12400 Segorbe (Castellón)</p>
+                        <a href="tel:644401875" class="text-gray-800 hover:text-[--rojo]">644401875</a><br/>
+                        <a href="mailto:info@arcmoto.com" class="text-gray-800 hover:text-[--rojo]">info@arcmoto.com</a>
 
+                        <h4 class="text-xl font-semibold mt-4">Accesos</h4>
+                        <p class="text-gray-800">Desde la autovía A7 toma la salida 31 y sube hacia la parte alta del pueblo.</p>
+                        <p class="text-gray-800">Accede a nuestra fábrica a través del camino que te indica el cartel.</p>
+                        
+                        <h4 class="text-xl font-semibold mt-4">Horario</h4>
+                        <p class="text-gray-800"><span class="font-medium underline">Lunes a Viernes:</span> De 8 a 13:30 y de 15 a 18h.</p>
+                        <p class="text-gray-800"><span class="font-medium underline">Sábados:</span> De 10 a 14h.</p>
+                      </div>
+                    </div>
+                    <div class="md:mb-12 lg:mb-0 max-sm:row-start-1">
+                      <div class="relative h-[500px] lg:rounded-lg md:shadow-lg ">
+                        <iframe 
+                          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
+                          class="absolute left-0 top-0 h-full w-full lg:rounded-lg "
+                          allowfullscreen></iframe>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+    </section>
+</Layout>
