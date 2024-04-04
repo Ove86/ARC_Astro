@@ -1,0 +1,19 @@
+---
+import ListadoVaquero from "@/components/ListadoVaqueros.astro"
+import Layout from "../layouts/Layout.astro"
+
+const response = await fetch("http://localhost:4321/productos.json")
+const categorias = await response.json()
+const productos = categorias.categoria[0].vaquero
+---
+
+<Layout title="Ropa Vaquera para moto a medida" description='Cazadoras y pantalones vaqueros con kevlar y protecciones homologadas' mainImage="catalogo/vaquero/lista/cazVaq.webp">
+  <div class="top-0 z-[-2] bg-gray-800 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,59,59,0.9),rgba(255,255,255,0))]">
+    <main class="grid max-md:grid-rows-2 lg:grid-cols-2 gap-4 items-center pt-20 lg:pt-20s">
+      { productos.map((producto) =>{
+          return <ListadoVaquero producto={producto}/>       
+        }) 
+      }
+    </main>
+  </div>
+</Layout>

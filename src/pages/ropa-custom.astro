@@ -4,40 +4,88 @@ import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
 const categorias = await response.json()
-const modelos = categorias.categoria[0].custom[0].Cazadoras
-
-
+const cazadoras = categorias.categoria[0].custom[0].Cazadoras
+const pantalones = categorias.categoria[0].custom[0].Pantalones
+const chalecos = categorias.categoria[0].custom[0].Chalecos
 ---
 
-<Layout title="Monos a medida totalmente personalizados" description="Monos a medida de 1 o 2 piezas totalmente personalizados." mainImage="monos/sepang.webp">
-  <div class="top-0 z-[-2] bg-black bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,59,59,0.9),rgba(255,255,255,0))]">
-    <div class="grid grid-cols-5 gap-4">
-      <aside class="border-r-white border-r-2 p-8">
+<Layout title="Ropa Custom a medida" description="Cazadoras, chalecos, pantalones de piel a medida y totalmente personalizado." mainImage="catalogo/custom/lista/cazStreet.webp">
+  <div class="top-0 z-[-2] bg-black/60 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(59,59,59,0.9),rgba(255,255,255,0))]">
+    <div class="grid md:grid-cols-4 lg:grid-cols-6 gap-4">
+      <aside class="border-r-white p-4 lg:p-8 bg-[rgb(34,34,34)] text-center md:border-r-2 md:border-white/10 max-sm:border-b-2 max-sm:border-white/10">
 
-        <h5 class="text-[--rojo] font-medium mb-6">Categorías:</h5>
+        <h5 class="text-[--rojo] font-medium mt-16 lg:mt-0 mb-4 md:mb-6">Categorías:</h5>
 
-        <div class="flex flex-col text-white">
-          <div class="grid grid-cols-2 mb-2">
-            <label for="Cazadoras" class="mr-4">Cazadoras</label>
-            <input type="checkbox" name="Cazadoras" id="Cazadoras" class="w-4" />
+        <div class="flex flex-col text-white w-full justify-center items-center m-0">          
+          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+            <label for="CazCheck">Cazadoras</label>
+            <input type="checkbox" name="CazCheck" id="CazCheck" class="w-4" checked/>
           </div>
-          <div class="grid grid-cols-2 mb-2">
-            <label for="Pantalones" class="mr-4">Pantalones</label>
-            <input type="checkbox" name="Pantalones" id="Pantalones" class="w-4" />
+          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+            <label for="PantCheck">Pantalones</label>
+            <input type="checkbox" name="Pantalones" id="PantCheck" class="w-4" checked />
           </div>
-          <div class="grid grid-cols-2 mb-2">
-            <label for="Chalecos" class="mr-4">Chalecos</label>
-            <input type="checkbox" name="Chalecos" id="Chalecos" class="w-4" />
-          </div>     
-
+          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+            <label for="ChalCheck">Chalecos</label>
+            <input type="checkbox" name="Chalecos" id="ChaCheck" class="w-4" checked />
+          </div>  
+          
       </aside>
 
-      <main class="col-span-4 grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
-        { modelos.map((modelos) =>{
-            return <ListadoCustom modelos={modelos}/>       
-          }) 
-        }
+      <main class="md:col-span-3 lg:col-span-5 grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+          { cazadoras.map((modelos) =>{
+              return <ListadoCustom modelos={modelos} />       
+            }) 
+          }
+          { pantalones.map((modelos) =>{
+          return <ListadoCustom modelos={modelos} />       
+            }) 
+          }
+          { chalecos.map((modelos) =>{
+            return <ListadoCustom modelos={modelos} />       
+            }) 
+          }        
       </main>
     </div>
   </div>
 </Layout>
+
+
+<script>
+  const cazCheck = document.querySelector("input[id=CazCheck]") as HTMLInputElement
+  const cazMod = document.querySelectorAll('.cazMod')
+  const pantCheck = document.querySelector("input[id=PantCheck]") as HTMLInputElement
+  const pantMod = document.querySelectorAll('.pantMod')
+  const chaCheck = document.querySelector("input[id=ChaCheck]") as HTMLInputElement
+  const chaMod = document.querySelectorAll('.chaMod')
+  
+  cazCheck.addEventListener('change', () => {    
+    for (let i = 0; i < cazMod.length; i++) {
+      if(!cazCheck.checked){
+        cazMod[i].classList.add('hidden')      
+      }else{
+        cazMod[i].classList.remove('hidden')
+      }
+    }
+  })
+
+  pantCheck.addEventListener('change', () => {    
+    for (let i = 0; i < pantMod.length; i++) {
+      if(!pantCheck.checked){
+        pantMod[i].classList.add('hidden')      
+      }else{
+        pantMod[i].classList.remove('hidden')
+      }
+    }
+  })
+
+  chaCheck.addEventListener('change', () => {    
+    for (let i = 0; i < chaMod.length; i++) {
+      if(!chaCheck.checked){
+        chaMod[i].classList.add('hidden')      
+      }else{
+        chaMod[i].classList.remove('hidden')
+      }
+    }
+  })
+</script>

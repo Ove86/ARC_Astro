@@ -6,43 +6,43 @@
                     "id": 1,
                     "slug": "mono-a-medida-le-mans",
                     "nombre": "Le Mans",
-                    "imagenLista": "/monos/le-mans.webp",
-                    "color": "[#bbff00]"
+                    "imagenLista": "/catalogo/monos/lista/le-mans.webp",
+                    "color": "#BBFF00"
                 },
                 {
                     "id": 2,
                     "nombre": "Sepang",
                     "slug": "mono-a-medida-sepang",
-                    "imagenLista": "/monos/sepang.webp",
-                    "color": "[#FF5D00]"
+                    "imagenLista": "/catalogo/monos/lista/sepang.webp",
+                    "color": "#FF5D00"
                 },
                 {
                     "id": 3,
                     "nombre": "Cheste",
                     "slug": "mono-a-medida-cheste",
-                    "imagenLista": "/monos/cheste.webp",
-                    "color":"[#FF00F0]"
+                    "imagenLista": "/catalogo/monos/lista/cheste.webp",
+                    "color":"#FF00F0"
                 },
                 {
                     "id": 4,
                     "nombre": "Boxes",
                     "slug": "mono-a-medida-boxes",
-                    "imagenLista": "/monos/boxes.webp",
-                    "color":"[#009EFF]"
+                    "imagenLista": "/catalogo/monos/lista/boxes.webp",
+                    "color":"#009EFF"
                 },
                 {
                     "id": 5,
                     "nombre": "Monza",
                     "slug": "mono-a-medida-monza",
-                    "imagenLista": "/monos/monza.webp",
-                    "color":"[#00FF1B]"
+                    "imagenLista": "/catalogo/monos/lista/monza.webp",
+                    "color":"#00FF1B"
                 },
                 {
                     "id": 6,
                     "nombre": "Assen",
                     "slug": "mono-a-medida-assen",
-                    "imagenLista": "/monos/assen.webp",
-                    "color":"[#FF0000]"
+                    "imagenLista": "catalogo/monos/lista/assen.webp",
+                    "color":"#FF0000"
                 }
             ],
             "custom":[
@@ -51,79 +51,170 @@
                         {
                             "id": 7,
                             "nombre": "207",
+                            "clase": "cazMod",
                             "slug": "cazadora-a-medida-207",
-                            "imagen": "/catalogo/custom/caz207.webp",
-                            "color":"[#009EFF]"
+                            "imagen": "/catalogo/custom/lista/caz207.webp",
+                            "color":"#FF0000",
+                            "descripcion": "Cazadora a medida personalizada 207"
                         },
                         {
                             "id": 8,
                             "nombre": "Street",
+                            "clase": "cazMod",
                             "slug":"cazadora-a-medida-Street",
-                            "imagen": "/catalogo/custom/cazStreet.webp",
-                            "color":"[#009EFF]"
+                            "imagen": "/catalogo/custom/lista/cazStreet.webp",
+                            "color":"#00FF1B",
+                            "descripcion": "Cazadora a medida personalizada Street"
                         },
                         {
                             "id": 9,
                             "nombre": "210",
+                            "clase": "cazMod",
                             "slug": "cazadora-a-medida-210",
-                            "imagen": "/catalogo/custom/caz210.webp",
-                            "color":"[#009EFF]"
+                            "imagen": "/catalogo/custom/lista/caz210.webp",
+                            "color":"#009EFF",
+                            "descripcion": "Cazadora a medida personalizada 210"
                         },
                         {
                             "id": 10,
                             "nombre": "Classic",
+                            "clase": "cazMod",
                             "slug": "cazadora-a-medida-Classic",
-                            "imagen": "/catalogo/custom/cazClassic.webp",
-                            "color":"[#009EFF]"
+                            "imagen": "/catalogo/custom/lista/cazClassic.webp",
+                            "color":"#FF00F0",
+                            "descripcion": "Cazadora a medida personalizada Classic"
                         },
                         {
                             "id": 11,
-                            "slug": "cazadora-a-medida-214",
                             "nombre": "214",
-                            "imagen": "/catalogo/custom/caz214.webp",
-                            "color":"[#009EFF]"
+                            "clase": "cazMod",
+                            "slug": "cazadora-a-medida-214",
+                            "imagen": "/catalogo/custom/lista/caz214.webp",
+                            "color":"#FF5D00",
+                            "descripcion": "Cazadora a medida personalizada 214"
                         },
                         {
                             "id": 12,
                             "nombre": "Bultaco",
+                            "clase": "cazMod",
                             "slug": "cazadora-a-medida-bultaco",
-                            "imagen": "/catalogo/custom/cazBultaco.webp",
-                            "color":"[#009EFF]"
+                            "imagen": "/catalogo/custom/lista/cazBultaco.webp",
+                            "color":"#BBFF00",
+                            "descripcion": "Cazadora a medida personalizada Bultaco"
                         }  
                     ],
                     "Pantalones": [
                         {
                             "id": 13,
                             "nombre": "310",
-                            "imagen": "/catalogo/custom/pant310.webp",
-                            "imagen-producto": "/catalogo/custom/pant310Full.webp",
-                            "imagen500px": "/catalogo/custom/500/pant310.webp",
-                            "Descripcion": "Pantalón de piel a medida totalmente personalizada.",
-                            "Precio": 150,
-                            "url": "/productos/custom/pantalon-310"
+                            "clase": "pantMod",
+                            "imagen": "/catalogo/custom/lista/pant310.webp",
+                            "slug": "pantalon-a-medida-310",
+                            "color": "#FF0000",
+                            "descripcion": "Pantalón a medida personalizado 310"
                         },
                         {
                             "id": 14,
                             "nombre": "321",
-                            "imagen": "/catalogo/custom/pant321.webp",
-                            "imagen-producto": "/catalogo/custom/pant321Full.webp",
-                            "imagen500px": "/catalogo/custom/500/pant321.webp",
-                            "Descripcion": "Pantalón de piel a medida totalmente personalizada.",
-                            "Precio": 175,
-                            "url": "/productos/custom/pantalon-321"
+                            "clase": "pantMod",
+                            "imagen": "/catalogo/custom/lista/pant321.webp",
+                            "slug": "pantalon-a-medida-321",
+                            "color": "#00FF1B",
+                            "descripcion": "Pantalón a medida con cordones personalizado 321"
                         },
                         {
                             "id": 15,
                             "nombre": "327",
-                            "imagen": "/catalogo/custom/pant327.webp",
-                            "imagen-producto": "/catalogo/custom/pant327Full.webp",
-                            "imagen500px": "/catalogo/custom/500/pant327.webp",
-                            "Descripcion": "Pantalón de piel a medida totalmente personalizada.",
-                            "Precio": 285,
-                            "url": "/productos/custom/pantalon-327"
+                            "clase": "pantMod",
+                            "imagen": "/catalogo/custom/lista/pant327.webp",
+                            "slug": "pantalon-a-medida-327",
+                            "color": "#009EFF",
+                            "descripcion": "Pantalón a medida personalizado 327"
                         }
                     ],
-                    "Chalecos":[{}]
+                    "Chalecos":[
+                        {
+                            "id": 16,
+                            "nombre": "Ocho",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha8.webp",
+                            "slug": "chaleco-a-medida-ocho",
+                            "color": "#BBFF00",
+                            "descripcion": "Chaleco a medida personalizado 8"
+                        },
+                        {
+                            "id": 17,
+                            "nombre": "32",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha32.webp",
+                            "slug": "chaleco-a-medida-32",
+                            "color": "#FF5D00",
+                            "descripcion": "Chaleco a medida personalizado 32"
+                        },
+                        {
+                            "id": 18,
+                            "nombre": "530",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha530.webp",
+                            "slug": "chaleco-a-medida-530",
+                            "color": "#FF00F0",
+                            "descripcion": "Chaleco a medida personalizado 530"
+                        },
+                        {
+                            "id": 19,
+                            "nombre": "Cinco",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha5.webp",
+                            "slug": "chaleco-a-medida-cinco",
+                            "color": "#009EFF",
+                            "descripcion": "Chaleco a medida personalizado 5"
+                        },
+                        {
+                            "id": 20,
+                            "nombre": "Tres",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha3.webp",
+                            "slug": "chaleco-a-medida-tres",
+                            "color": "#00FF1B",
+                            "descripcion": "Chaleco a medida personalizado 3"
+                        },
+                        {
+                            "id": 21,
+                            "nombre": "Cuatro",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha4.webp",
+                            "slug": "chaleco-a-medida-cuatro",
+                            "color": "#FF0000",
+                            "descripcion": "Chaleco a medida personalizado 4"
+                        },
+                        {
+                            "id": 22,
+                            "nombre": "Seis",
+                            "clase": "chaMod",
+                            "imagen": "/catalogo/custom/lista/cha6.webp",
+                            "slug": "chaleco-a-medida-seis",
+                            "color": "#BBFF00",
+                            "descripcion": "Chaleco a medida personalizado 6"
+                        }
+                    ]
+                }
+            ],
+            "vaquero":[
+                {
+                    "id": 23,
+                    "nombre": "Pantalón Vaquero",
+                    "slug": "pantalon-vaquero-a-medida",
+                    "imagen": "/catalogo/vaquero/lista/pantVaquero.webp",
+                    "descripcion": "Pantalón vaquero a medida con refuerzo en kevlar y protecciones.",
+                    "color": "#BBFF00"
+                },
+                {
+                    "id": 24,
+                    "nombre": "Cazadora Vaquera",
+                    "slug": "cazadora-vaquera-a-medida",
+                    "imagen": "/catalogo/vaquero/lista/cazVaquera.webp",
+                    "descripcion": "Cazadora vaquera con protecciones y con posibilidad de hacer a medida.",
+                    "color": "#00FF1B"
                 }
             ],
             "Cordura":[
@@ -131,28 +222,6 @@
                     "Cazadoras":[{}],
                     "Pantalones":[{}],
                     "Verano":[{}]
-                }
-            ],
-            "Vaquero":[
-                {
-                    "id": 56,
-                    "nombre": "Pantalón Vaquero",
-                    "imagen": "/catalogo/vaquero/pantalon.webp",
-                    "imagen-producto": "/catalogovaquero/pantalonFull.webp",
-                    "imagen500px": "/catalogo/vaquero/500/pantalon.webp",
-                    "Descripcion": "Pantalón vaquero a medida con refuerzo en kevlar y protecciones.",
-                    "Precio": 125,
-                    "url": "/productos/vaquero/pantalon-vaquero"
-                },
-                {
-                    "id": 57,
-                    "nombre": "Cazadora Vaquera",
-                    "imagen": "/catalogo/vaquero/cazadora.webp",
-                    "imagen-producto": "/catalogovaquero/cazadoraFull.webp",
-                    "imagen500px": "/catalogo/vaquero/500/cazadora.webp",
-                    "Descripcion": "Cazadora vaquera con protecciones y con posibilidad de hacer a medida.",
-                    "Precio": 130,
-                    "url": "/productos/vaquero/cazadora-vaquera"
                 }
             ],
             "Accesorios":[{}]
