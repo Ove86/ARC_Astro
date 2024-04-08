@@ -19,6 +19,8 @@ export default {
 				'accesoriosIndex': "url('/index/accesorios.avif')",
 				'minimotoIndex': "url('/index/minimoto.avif')",
 				'reparacion': "url('/index/reparacion.avif')",
+				'dibujos': "url('/catalogo/fondoDibujos.webp')",
+				'dibujosAzul': "url('/catalogo/fondoDibujosAzul.webp')",
       }
 		},
 	},

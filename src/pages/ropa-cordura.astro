@@ -1,3 +1,91 @@
 ---
+import ListadoCustom from "@/components/ListadoCustom.astro"
+import Layout from "../layouts/Layout.astro"
 
+const response = await fetch("http://localhost:4321/productos.json")
+const categorias = await response.json()
+const cazadoras = categorias.categoria[0].custom[0].Cazadoras
+const pantalones = categorias.categoria[0].custom[0].Pantalones
+const chalecos = categorias.categoria[0].custom[0].Chalecos
 ---
+
+<Layout title="Ropa Custom a medida" description="Cazadoras, chalecos, pantalones de piel a medida y totalmente personalizado." mainImage="catalogo/custom/lista/cazStreet.webp">
+  <div class="top-0 z-[-2] bg-dibujos bg-repeat lg:min-h-[81vh]">
+    <div class="grid md:grid-cols-4 lg:grid-cols-6 gap-4">
+      <aside class="border-r-white p-4 lg:p-8 bg-[#111] text-center md:border-r-2 md:border-white/10 max-sm:border-b-2 max-sm:border-white/10">
+
+        <h5 class="text-[--rojo] font-medium mt-16 lg:mt-0 mb-4 md:mb-6">Categorías:</h5>
+
+        <div class="flex flex-col text-white w-full justify-center items-center m-0">          
+          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+            <label for="CazCheck">Cazadoras</label>
+            <input type="checkbox" name="CazCheck" id="CazCheck" class="w-4" checked/>
+          </div>
+          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+            <label for="PantCheck">Pantalones</label>
+            <input type="checkbox" name="Pantalones" id="PantCheck" class="w-4" checked />
+          </div>
+          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+            <label for="ChalCheck">Verano</label>
+            <input type="checkbox" name="Chalecos" id="ChaCheck" class="w-4" checked />
+          </div>  
+          
+      </aside>
+
+      <main class="md:col-span-3 lg:col-span-5 grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+          { cazadoras.map((modelos) =>{
+              return <ListadoCustom modelos={modelos} />       
+            }) 
+          }
+          { pantalones.map((modelos) =>{
+          return <ListadoCustom modelos={modelos} />       
+            }) 
+          }
+          { chalecos.map((modelos) =>{
+            return <ListadoCustom modelos={modelos} />       
+            }) 
+          }        
+      </main>
+    </div>
+  </div>
+</Layout>
+
+
+<script>
+  const cazCheck = document.querySelector("input[id=CazCheck]") as HTMLInputElement
+  const cazMod = document.querySelectorAll('.cazMod')
+  const pantCheck = document.querySelector("input[id=PantCheck]") as HTMLInputElement
+  const pantMod = document.querySelectorAll('.pantMod')
+  const chaCheck = document.querySelector("input[id=ChaCheck]") as HTMLInputElement
+  const chaMod = document.querySelectorAll('.chaMod')
+  
+  cazCheck.addEventListener('change', () => {    
+    for (let i = 0; i < cazMod.length; i++) {
+      if(!cazCheck.checked){
+        cazMod[i].classList.add('hidden')      
+      }else{
+        cazMod[i].classList.remove('hidden')
+      }
+    }
+  })
+
+  pantCheck.addEventListener('change', () => {    
+    for (let i = 0; i < pantMod.length; i++) {
+      if(!pantCheck.checked){
+        pantMod[i].classList.add('hidden')      
+      }else{
+        pantMod[i].classList.remove('hidden')
+      }
+    }
+  })
+
+  chaCheck.addEventListener('change', () => {    
+    for (let i = 0; i < chaMod.length; i++) {
+      if(!chaCheck.checked){
+        chaMod[i].classList.add('hidden')      
+      }else{
+        chaMod[i].classList.remove('hidden')
+      }
+    }
+  })
+</script>

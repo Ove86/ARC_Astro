@@ -95,7 +95,6 @@ import Bars from '@/icons/Bars.astro'
 <script>
 const buttonMenu = document.getElementById('buttonMenu')
 const Menu = document.getElementById('menu')
-const MenuLogo = document.getElementById('menuLogo')
 
  buttonMenu.addEventListener('click', () => {
 	if (Menu.classList.contains('hidden')){
@@ -107,28 +106,3 @@ const MenuLogo = document.getElementById('menuLogo')
 	}
  })
 </script>
-
-<!--
-<script>
-	const header = document.querySelectorAll("#landing-header")
-	const observerOptions = {
-		root: null, //Defaults del viewport
-		rootMargin: '0px', //Desde cuando queremos que se vea el cambio
-		threshold: 0.50 //Porcentaje de visibilidad
-	}
-
-	const observer = new IntersectionObserver((entries) =>{
-		entries.forEach((entry) => {
-			const {isIntersecting} = entry
-			if (isIntersecting) {
-				const color = entry.target.getAttribute('data-header-color')
-				header.style.color = color 
-			}
-		})
-	}, observerOptions)
-
-	const sections = document.querySelectorAll(".landing-section")
-	sections.forEach(section => observer.observe(section))
-	console.log(color);
-</script>
- -->
