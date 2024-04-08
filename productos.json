@@ -219,9 +219,138 @@
             ],
             "Cordura":[
                 {
-                    "Cazadoras":[{}],
-                    "Pantalones":[{}],
-                    "Verano":[{}]
+                    "Cazadoras":[
+                        {
+                            "id": 24,
+                            "nombre": "Four",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-four",
+                            "imagen": "/catalogo/cordura/lista/four.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 25,
+                            "nombre": "Milan",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-milan",
+                            "imagen": "/catalogo/cordura/lista/milan.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 26,
+                            "nombre": "Fair Red",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-fair-red",
+                            "imagen": "/catalogo/cordura/lista/fair-red.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 27,
+                            "nombre": "Fair fluor",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-fair-fluor",
+                            "imagen": "/catalogo/cordura/lista/fair-fluor.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 28,
+                            "nombre": "torento red",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-torento-red",
+                            "imagen": "/catalogo/cordura/lista/torento-red.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 29,
+                            "nombre": "torento fluor",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-torento-fluor",
+                            "imagen": "/catalogo/cordura/lista/torento-fluor.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 30,
+                            "nombre": "ridex mujer black",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-ridex-mujer-black",
+                            "imagen": "/catalogo/cordura/lista/ridex-mujer-black.webp",
+                            "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 31,
+                            "nombre": "ridex mujer fluor",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-ridex-mujer-fluor",
+                            "imagen": "/catalogo/cordura/lista/ridex-mujer-fluor.webp",
+                            "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 32,
+                            "nombre": "ridex mujer pink",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-ridex-mujer-pink",
+                            "imagen": "/catalogo/cordura/lista/ridex-mujer-pink.webp",
+                            "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        }
+                    ],
+                    "Pantalones":[
+                        {
+                            "id": 33,
+                            "nombre": "trob",
+                            "clase": "pantCord",
+                            "slug": "pantalon-cordura-trob",
+                            "imagen": "/catalogo/cordura/lista/trob.webp",
+                            "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 34,
+                            "nombre": "corline",
+                            "clase": "pantCord",
+                            "slug": "pantalon-cordura-corline",
+                            "imagen": "/catalogo/cordura/lista/corline.webp",
+                            "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 35,
+                            "nombre": "pancor",
+                            "clase": "pantCord",
+                            "slug": "pantalon-cordura-pancor",
+                            "imagen": "/catalogo/cordura/lista/pancor.webp",
+                            "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        }
+                    ],
+                    "Verano":[
+                        {
+                            "id": 36,
+                            "nombre": "darko black",
+                            "clase": "verCord",
+                            "slug": "cazadora-cordura-verano-darko-black",
+                            "imagen": "/catalogo/cordura/lista/darko-black.webp",
+                            "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        },
+                        {
+                            "id": 37,
+                            "nombre": "darko fluor",
+                            "clase": "verCord",
+                            "slug": "cazadora-cordura-verano-darko-fluor",
+                            "imagen": "/catalogo/cordura/lista/darko-fluor.webp",
+                            "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
+                            "color": "#BBFF00"
+                        }
+                    ]
                 }
             ],
             "Accesorios":[{}]

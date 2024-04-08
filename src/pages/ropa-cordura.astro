@@ -4,9 +4,9 @@ import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
 const categorias = await response.json()
-const cazadoras = categorias.categoria[0].custom[0].Cazadoras
-const pantalones = categorias.categoria[0].custom[0].Pantalones
-const chalecos = categorias.categoria[0].custom[0].Chalecos
+const cazadoras = categorias.categoria[0].Cordura[0].Cazadoras
+const pantalones = categorias.categoria[0].Cordura[0].Pantalones
+const verano = categorias.categoria[0].Cordura[0].Verano
 ---
 
 <Layout title="Ropa Custom a medida" description="Cazadoras, chalecos, pantalones de piel a medida y totalmente personalizado." mainImage="catalogo/custom/lista/cazStreet.webp">
@@ -27,7 +27,7 @@ const chalecos = categorias.categoria[0].custom[0].Chalecos
           </div>
           <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
             <label for="ChalCheck">Verano</label>
-            <input type="checkbox" name="Chalecos" id="ChaCheck" class="w-4" checked />
+            <input type="checkbox" name="Chalecos" id="VerCheck" class="w-4" checked />
           </div>  
           
       </aside>
@@ -41,7 +41,7 @@ const chalecos = categorias.categoria[0].custom[0].Chalecos
           return <ListadoCustom modelos={modelos} />       
             }) 
           }
-          { chalecos.map((modelos) =>{
+          { verano.map((modelos) =>{
             return <ListadoCustom modelos={modelos} />       
             }) 
           }        
@@ -53,38 +53,38 @@ const chalecos = categorias.categoria[0].custom[0].Chalecos
 
 <script>
   const cazCheck = document.querySelector("input[id=CazCheck]") as HTMLInputElement
-  const cazMod = document.querySelectorAll('.cazMod')
+  const cazCord = document.querySelectorAll('.cazCord')
   const pantCheck = document.querySelector("input[id=PantCheck]") as HTMLInputElement
-  const pantMod = document.querySelectorAll('.pantMod')
-  const chaCheck = document.querySelector("input[id=ChaCheck]") as HTMLInputElement
-  const chaMod = document.querySelectorAll('.chaMod')
+  const pantCord = document.querySelectorAll('.pantCord')
+  const verCheck = document.querySelector("input[id=VerCheck]") as HTMLInputElement
+  const verCord = document.querySelectorAll('.verCord')
   
   cazCheck.addEventListener('change', () => {    
-    for (let i = 0; i < cazMod.length; i++) {
+    for (let i = 0; i < cazCord.length; i++) {
       if(!cazCheck.checked){
-        cazMod[i].classList.add('hidden')      
+        cazCord[i].classList.add('hidden')      
       }else{
-        cazMod[i].classList.remove('hidden')
+        cazCord[i].classList.remove('hidden')
       }
     }
   })
 
   pantCheck.addEventListener('change', () => {    
-    for (let i = 0; i < pantMod.length; i++) {
+    for (let i = 0; i < pantCord.length; i++) {
       if(!pantCheck.checked){
-        pantMod[i].classList.add('hidden')      
+        pantCord[i].classList.add('hidden')      
       }else{
-        pantMod[i].classList.remove('hidden')
+        pantCord[i].classList.remove('hidden')
       }
     }
   })
 
-  chaCheck.addEventListener('change', () => {    
-    for (let i = 0; i < chaMod.length; i++) {
-      if(!chaCheck.checked){
-        chaMod[i].classList.add('hidden')      
+  verCheck.addEventListener('change', () => {    
+    for (let i = 0; i < verCord.length; i++) {
+      if(!verCheck.checked){
+        verCord[i].classList.add('hidden')      
       }else{
-        chaMod[i].classList.remove('hidden')
+        verCord[i].classList.remove('hidden')
       }
     }
   })
