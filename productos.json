@@ -7,42 +7,48 @@
                     "slug": "mono-a-medida-le-mans",
                     "nombre": "Le Mans",
                     "imagenLista": "/catalogo/monos/lista/le-mans.webp",
-                    "color": "#BBFF00"
+                    "color": "#BBFF00",
+                    "precio": 650
                 },
                 {
                     "id": 2,
                     "nombre": "Sepang",
                     "slug": "mono-a-medida-sepang",
                     "imagenLista": "/catalogo/monos/lista/sepang.webp",
-                    "color": "#FF5D00"
+                    "color": "#FF5D00",
+                    "precio": 650
                 },
                 {
                     "id": 3,
                     "nombre": "Cheste",
                     "slug": "mono-a-medida-cheste",
                     "imagenLista": "/catalogo/monos/lista/cheste.webp",
-                    "color":"#FF00F0"
+                    "color":"#FF00F0",
+                    "precio": 650
                 },
                 {
                     "id": 4,
                     "nombre": "Boxes",
                     "slug": "mono-a-medida-boxes",
                     "imagenLista": "/catalogo/monos/lista/boxes.webp",
-                    "color":"#009EFF"
+                    "color":"#009EFF",
+                    "precio": 650
                 },
                 {
                     "id": 5,
                     "nombre": "Monza",
                     "slug": "mono-a-medida-monza",
                     "imagenLista": "/catalogo/monos/lista/monza.webp",
-                    "color":"#00FF1B"
+                    "color":"#00FF1B",
+                    "precio": 650
                 },
                 {
                     "id": 6,
                     "nombre": "Assen",
                     "slug": "mono-a-medida-assen",
                     "imagenLista": "catalogo/monos/lista/assen.webp",
-                    "color":"#FF0000"
+                    "color":"#FF0000",
+                    "precio": 650
                 }
             ],
             "custom":[
@@ -55,7 +61,8 @@
                             "slug": "cazadora-a-medida-207",
                             "imagen": "/catalogo/custom/lista/caz207.webp",
                             "color":"#FF0000",
-                            "descripcion": "Cazadora a medida personalizada 207"
+                            "descripcion": "Cazadora a medida personalizada 207",
+                            "precio": 280
                         },
                         {
                             "id": 8,
@@ -64,7 +71,8 @@
                             "slug":"cazadora-a-medida-Street",
                             "imagen": "/catalogo/custom/lista/cazStreet.webp",
                             "color":"#00FF1B",
-                            "descripcion": "Cazadora a medida personalizada Street"
+                            "descripcion": "Cazadora a medida personalizada Street",
+                            "precio": 280
                         },
                         {
                             "id": 9,
@@ -73,7 +81,8 @@
                             "slug": "cazadora-a-medida-210",
                             "imagen": "/catalogo/custom/lista/caz210.webp",
                             "color":"#009EFF",
-                            "descripcion": "Cazadora a medida personalizada 210"
+                            "descripcion": "Cazadora a medida personalizada 210",
+                            "precio": 280
                         },
                         {
                             "id": 10,
@@ -82,7 +91,8 @@
                             "slug": "cazadora-a-medida-Classic",
                             "imagen": "/catalogo/custom/lista/cazClassic.webp",
                             "color":"#FF00F0",
-                            "descripcion": "Cazadora a medida personalizada Classic"
+                            "descripcion": "Cazadora a medida personalizada Classic",
+                            "precio": 280
                         },
                         {
                             "id": 11,
@@ -91,7 +101,8 @@
                             "slug": "cazadora-a-medida-214",
                             "imagen": "/catalogo/custom/lista/caz214.webp",
                             "color":"#FF5D00",
-                            "descripcion": "Cazadora a medida personalizada 214"
+                            "descripcion": "Cazadora a medida personalizada 214",
+                            "precio": 280
                         },
                         {
                             "id": 12,
@@ -100,7 +111,8 @@
                             "slug": "cazadora-a-medida-bultaco",
                             "imagen": "/catalogo/custom/lista/cazBultaco.webp",
                             "color":"#BBFF00",
-                            "descripcion": "Cazadora a medida personalizada Bultaco"
+                            "descripcion": "Cazadora a medida personalizada Bultaco",
+                            "precio": 280
                         }  
                     ],
                     "Pantalones": [
@@ -111,7 +123,8 @@
                             "imagen": "/catalogo/custom/lista/pant310.webp",
                             "slug": "pantalon-a-medida-310",
                             "color": "#FF0000",
-                            "descripcion": "Pantalón a medida personalizado 310"
+                            "descripcion": "Pantalón a medida personalizado 310",
+                            "precio": 150
                         },
                         {
                             "id": 14,
@@ -120,7 +133,8 @@
                             "imagen": "/catalogo/custom/lista/pant321.webp",
                             "slug": "pantalon-a-medida-321",
                             "color": "#00FF1B",
-                            "descripcion": "Pantalón a medida con cordones personalizado 321"
+                            "descripcion": "Pantalón a medida con cordones personalizado 321",
+                            "precio": 175
                         },
                         {
                             "id": 15,
@@ -129,7 +143,8 @@
                             "imagen": "/catalogo/custom/lista/pant327.webp",
                             "slug": "pantalon-a-medida-327",
                             "color": "#009EFF",
-                            "descripcion": "Pantalón a medida personalizado 327"
+                            "descripcion": "Pantalón a medida personalizado 327",
+                            "precio": 285
                         }
                     ],
                     "Chalecos":[
@@ -140,7 +155,8 @@
                             "imagen": "/catalogo/custom/lista/cha8.webp",
                             "slug": "chaleco-a-medida-ocho",
                             "color": "#BBFF00",
-                            "descripcion": "Chaleco a medida personalizado 8"
+                            "descripcion": "Chaleco a medida personalizado 8",
+                            "precio": 135
                         },
                         {
                             "id": 17,
@@ -149,7 +165,8 @@
                             "imagen": "/catalogo/custom/lista/cha32.webp",
                             "slug": "chaleco-a-medida-32",
                             "color": "#FF5D00",
-                            "descripcion": "Chaleco a medida personalizado 32"
+                            "descripcion": "Chaleco a medida personalizado 32",
+                            "precio": 110
                         },
                         {
                             "id": 18,
@@ -158,7 +175,8 @@
                             "imagen": "/catalogo/custom/lista/cha530.webp",
                             "slug": "chaleco-a-medida-530",
                             "color": "#FF00F0",
-                            "descripcion": "Chaleco a medida personalizado 530"
+                            "descripcion": "Chaleco a medida personalizado 530",
+                            "precio": 110
                         },
                         {
                             "id": 19,
@@ -167,7 +185,8 @@
                             "imagen": "/catalogo/custom/lista/cha5.webp",
                             "slug": "chaleco-a-medida-cinco",
                             "color": "#009EFF",
-                            "descripcion": "Chaleco a medida personalizado 5"
+                            "descripcion": "Chaleco a medida personalizado 5",
+                            "precio": 110
                         },
                         {
                             "id": 20,
@@ -176,7 +195,8 @@
                             "imagen": "/catalogo/custom/lista/cha3.webp",
                             "slug": "chaleco-a-medida-tres",
                             "color": "#00FF1B",
-                            "descripcion": "Chaleco a medida personalizado 3"
+                            "descripcion": "Chaleco a medida personalizado 3",
+                            "precio": 110
                         },
                         {
                             "id": 21,
@@ -185,7 +205,8 @@
                             "imagen": "/catalogo/custom/lista/cha4.webp",
                             "slug": "chaleco-a-medida-cuatro",
                             "color": "#FF0000",
-                            "descripcion": "Chaleco a medida personalizado 4"
+                            "descripcion": "Chaleco a medida personalizado 4",
+                            "precio": 110
                         },
                         {
                             "id": 22,
@@ -194,7 +215,8 @@
                             "imagen": "/catalogo/custom/lista/cha6.webp",
                             "slug": "chaleco-a-medida-seis",
                             "color": "#BBFF00",
-                            "descripcion": "Chaleco a medida personalizado 6"
+                            "descripcion": "Chaleco a medida personalizado 6",
+                            "precio": 110
                         }
                     ]
                 }
@@ -206,7 +228,8 @@
                     "slug": "pantalon-vaquero-a-medida",
                     "imagen": "/catalogo/vaquero/lista/pantVaquero.webp",
                     "descripcion": "Pantalón vaquero a medida con refuerzo en kevlar y protecciones.",
-                    "color": "#BBFF00"
+                    "color": "#BBFF00",
+                    "precio": 125
                 },
                 {
                     "id": 24,
@@ -214,7 +237,8 @@
                     "slug": "cazadora-vaquera-a-medida",
                     "imagen": "/catalogo/vaquero/lista/cazVaquera.webp",
                     "descripcion": "Cazadora vaquera con protecciones y con posibilidad de hacer a medida.",
-                    "color": "#00FF1B"
+                    "color": "#00FF1B",
+                    "precio": 130
                 }
             ],
             "Cordura":[
@@ -227,7 +251,8 @@
                             "slug": "cazadora-cordura-four",
                             "imagen": "/catalogo/cordura/lista/four.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF5D00",
+                            "precio": 159
                         },
                         {
                             "id": 25,
@@ -236,7 +261,8 @@
                             "slug": "cazadora-cordura-milan",
                             "imagen": "/catalogo/cordura/lista/milan.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#BBFF00",
+                            "precio": 125
                         },
                         {
                             "id": 26,
@@ -245,7 +271,8 @@
                             "slug": "cazadora-cordura-fair-red",
                             "imagen": "/catalogo/cordura/lista/fair-red.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF00F0",
+                            "precio": 125
                         },
                         {
                             "id": 27,
@@ -254,7 +281,8 @@
                             "slug": "cazadora-cordura-fair-fluor",
                             "imagen": "/catalogo/cordura/lista/fair-fluor.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#009EFF",
+                            "precio": 125
                         },
                         {
                             "id": 28,
@@ -263,7 +291,8 @@
                             "slug": "cazadora-cordura-torento-red",
                             "imagen": "/catalogo/cordura/lista/torento-red.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#00FF1B",
+                            "precio": 125
                         },
                         {
                             "id": 29,
@@ -272,7 +301,8 @@
                             "slug": "cazadora-cordura-torento-fluor",
                             "imagen": "/catalogo/cordura/lista/torento-fluor.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF0000",
+                            "precio": 125
                         },
                         {
                             "id": 30,
@@ -281,7 +311,8 @@
                             "slug": "cazadora-cordura-ridex-mujer-black",
                             "imagen": "/catalogo/cordura/lista/ridex-mujer-black.webp",
                             "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#BBFF00",
+                            "precio": 125
                         },
                         {
                             "id": 31,
@@ -290,7 +321,8 @@
                             "slug": "cazadora-cordura-ridex-mujer-fluor",
                             "imagen": "/catalogo/cordura/lista/ridex-mujer-fluor.webp",
                             "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF5D00",
+                            "precio": 125
                         },
                         {
                             "id": 32,
@@ -299,7 +331,8 @@
                             "slug": "cazadora-cordura-ridex-mujer-pink",
                             "imagen": "/catalogo/cordura/lista/ridex-mujer-pink.webp",
                             "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF00F0",
+                            "precio": 125
                         }
                     ],
                     "Pantalones":[
@@ -310,7 +343,8 @@
                             "slug": "pantalon-cordura-trob",
                             "imagen": "/catalogo/cordura/lista/trob.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#009EFF",
+                            "precio": 95
                         },
                         {
                             "id": 34,
@@ -319,7 +353,8 @@
                             "slug": "pantalon-cordura-corline",
                             "imagen": "/catalogo/cordura/lista/corline.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#00FF1B",
+                            "precio": 60
                         },
                         {
                             "id": 35,
@@ -328,7 +363,8 @@
                             "slug": "pantalon-cordura-pancor",
                             "imagen": "/catalogo/cordura/lista/pancor.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF0000",
+                            "precio": 60
                         }
                     ],
                     "Verano":[
@@ -337,18 +373,20 @@
                             "nombre": "darko black",
                             "clase": "verCord",
                             "slug": "cazadora-cordura-verano-darko-black",
-                            "imagen": "/catalogo/cordura/lista/darko-black.webp",
+                            "imagen": "/catalogo/cordura/lista/darkoBlack.webp",
                             "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#BBFF00",
+                            "precio": 95
                         },
                         {
                             "id": 37,
                             "nombre": "darko fluor",
                             "clase": "verCord",
                             "slug": "cazadora-cordura-verano-darko-fluor",
-                            "imagen": "/catalogo/cordura/lista/darko-fluor.webp",
+                            "imagen": "/catalogo/cordura/lista/darkoFluor.webp",
                             "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
-                            "color": "#BBFF00"
+                            "color": "#FF5D00",
+                            "precio": 95
                         }
                     ]
                 }

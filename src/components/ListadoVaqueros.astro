@@ -1,8 +1,9 @@
 ---
-const {producto:{nombre, color, imagen, slug, descripcion}} = Astro.props
+const {producto:{nombre, color, imagen, slug, descripcion, precio}} = Astro.props
 ---
 
 <a href=`/${slug}` class="m-auto hover:scale-110 transition-all duration-700">
   <img src={imagen} alt={descripcion} class="m-auto w-auto h-96 drop-shadow-xl"/>
+  <p class="text-xs py-1 px-2 left-20 lg:left-32 -top-[360px] max-w-fit relative bg-[--rojo] text-white font-semibold">{precio}€</p>
   <h3 class=`font-atomic text-6xl relative -top-[4rem] uppercase text-center [text-shadow:_0px_0px_15px_rgb(0_0_0_/_100%)]` style=`color:${color}`>{nombre}</h3>
 </a>

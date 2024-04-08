@@ -1,5 +1,5 @@
 ---
-import ListadoCustom from "@/components/ListadoCustom.astro"
+import ListadoCordura from "@/components/ListadoCordura.astro"
 import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
@@ -34,15 +34,15 @@ const verano = categorias.categoria[0].Cordura[0].Verano
 
       <main class="md:col-span-3 lg:col-span-5 grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
           { cazadoras.map((modelos) =>{
-              return <ListadoCustom modelos={modelos} />       
+              return <ListadoCordura modelos={modelos} />       
             }) 
           }
           { pantalones.map((modelos) =>{
-          return <ListadoCustom modelos={modelos} />       
+          return <ListadoCordura modelos={modelos} />       
             }) 
           }
           { verano.map((modelos) =>{
-            return <ListadoCustom modelos={modelos} />       
+            return <ListadoCordura modelos={modelos} />       
             }) 
           }        
       </main>
