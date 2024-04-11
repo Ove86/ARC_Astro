@@ -424,7 +424,7 @@
                     "id": 41,
                     "nombre": "exl negro",
                     "slug": "guantes-exl-negro",
-                    "imagen": "/catalogo/guantes/lista/exl-negro.webp",
+                    "imagen": "/catalogo/guantes/lista/exl-black.webp",
                     "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
                     "color": "#009EFF",
                     "precio": 50
@@ -433,7 +433,7 @@
                     "id": 42,
                     "nombre": "exl blanco",
                     "slug": "guantes-exl-blanco",
-                    "imagen": "/catalogo/guantes/lista/exl-blanco.webp",
+                    "imagen": "/catalogo/guantes/lista/exl-white.webp",
                     "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
                     "color": "#00FF1B",
                     "precio": 50
@@ -442,7 +442,7 @@
                     "id": 43,
                     "nombre": "Masai",
                     "slug": "guantes-masai",
-                    "imagen": "/catalogo/guantes/lista/masai.webp",
+                    "imagen": "/catalogo/guantes/lista/masai-fluor.webp",
                     "descripcion": "Guantes cortos de cordura para entretiempo reforzados. Varios colores.",
                     "color": "#FF0000",
                     "precio": 30
@@ -466,7 +466,35 @@
                     "precio": 15
                 }
             ],
-            "accesorios":[{}]
+            "accesorios":[
+                {
+                    "id": 46,
+                    "nombre": "Sotomono de neopreno para invierno",
+                    "slug": "sotomono-neopreno",
+                    "imagen": "/catalogo/accesorios/lista/sotoNeo.webp",
+                    "descripcion": "Sotomono de dos piezas que mezcla lycra y neopreno. Ideal para invierno.",
+                    "color": "#BBFF00",
+                    "precio": 45
+                },
+                {
+                    "id": 47,
+                    "nombre": "Sotomono transpirable adulto",
+                    "slug": "sotomono",
+                    "imagen": "/catalogo/accesorios/lista/sotomono.webp",
+                    "descripcion": "Sotomono de una pieza perforado, transpirable y elástico. Ideal para recoger el sudor y para una mejor colocación del mono.",
+                    "color": "#BBFF00",
+                    "precio": 45
+                },
+                {
+                    "id": 48,
+                    "nombre": "Sotomono transpirable niño",
+                    "slug": "sotomono",
+                    "imagen": "/catalogo/accesorios/lista/sotomono.webp",
+                    "descripcion": "Sotomono de una pieza perforado, transpirable y elástico. Ideal para recoger el sudor y para una mejor colocación del mono.",
+                    "color": "#BBFF00",
+                    "precio": 40
+                }
+            ]
         }
     ]
 }
