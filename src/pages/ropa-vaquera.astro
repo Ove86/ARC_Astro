@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
 const categorias = await response.json()
-const productos = categorias.categoria[0].vaquero
+const productos = categorias.catalogo[0].vaquero
 ---
 
 <Layout title="Ropa Vaquera para moto a medida" description='Cazadoras y pantalones vaqueros con kevlar y protecciones homologadas' mainImage="catalogo/vaquero/lista/cazVaq.webp">

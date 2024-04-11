@@ -1,6 +1,21 @@
 ---
-import Layout from "@/layouts/Layout.astro";
+import ListadoGuantes from "@/components/ListadoGuantes.astro"
+import Layout from "../layouts/Layout.astro"
+
+const response = await fetch("http://localhost:4321/productos.json")
+const categorias = await response.json()
+const guantes = categorias.catalogo[0].guantes
+
+
 ---
 
-<Layout title="Accesorios para motoristas" description="Accesorios para motoristas." mainImage="">
+<Layout title="Guantes para moto" description="Guantes para moto con protecciones." mainImage="catalogo/guantes/lista/evo-fluor.webp">
+  <div class="top-0 z-[-2] bg-dibujos bg-repeat">
+    <main class="grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+      { guantes.map((guante) =>{
+          return <ListadoGuantes guante={guante}/>       
+        }) 
+      }
+    </main>
+  </div>
 </Layout>

@@ -1,5 +1,5 @@
 {
-    "categoria":[
+    "catalogo":[
         {
             "monos":[
                 {
@@ -241,7 +241,7 @@
                     "precio": 130
                 }
             ],
-            "Cordura":[
+            "cordura":[
                 {
                     "Cazadoras":[
                         {
@@ -391,7 +391,82 @@
                     ]
                 }
             ],
-            "Accesorios":[{}]
+            "guantes":[
+                {
+                    "id": 38,
+                    "nombre": "Evo Fluor",
+                    "slug": "guantes-evo-fluor",
+                    "imagen": "/catalogo/guantes/lista/evo-fluor.webp",
+                    "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
+                    "color": "#BBFF00",
+                    "precio": 59
+                },
+                {
+                    "id": 39,
+                    "nombre": "Evo red",
+                    "slug": "guantes-evo-red",
+                    "imagen": "/catalogo/guantes/lista/evo-red.webp",
+                    "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
+                    "color": "#FF5D00",
+                    "precio": 59
+                },
+                {
+                    "id": 40,
+                    "nombre": "winglo",
+                    "slug": "guantes-winglo",
+                    "imagen": "/catalogo/guantes/lista/winglo.webp",
+                    "descripcion": "Guantes de invierno impermeables.",
+                    "color": "#FF00F0",
+                    "precio": 55
+                }
+                ,
+                {
+                    "id": 41,
+                    "nombre": "exl negro",
+                    "slug": "guantes-exl-negro",
+                    "imagen": "/catalogo/guantes/lista/exl-negro.webp",
+                    "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
+                    "color": "#009EFF",
+                    "precio": 50
+                },
+                {
+                    "id": 42,
+                    "nombre": "exl blanco",
+                    "slug": "guantes-exl-blanco",
+                    "imagen": "/catalogo/guantes/lista/exl-blanco.webp",
+                    "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
+                    "color": "#00FF1B",
+                    "precio": 50
+                },
+                {
+                    "id": 43,
+                    "nombre": "Masai",
+                    "slug": "guantes-masai",
+                    "imagen": "/catalogo/guantes/lista/masai.webp",
+                    "descripcion": "Guantes cortos de cordura para entretiempo reforzados. Varios colores.",
+                    "color": "#FF0000",
+                    "precio": 30
+                },
+                {
+                    "id": 44,
+                    "nombre": "custom",
+                    "slug": "guantes-custom",
+                    "imagen": "/catalogo/guantes/lista/custom.webp",
+                    "descripcion": "Guantes cortos con dedos cortados.",
+                    "color": "#BBFF00",
+                    "precio": 15
+                },
+                {
+                    "id": 45,
+                    "nombre": "custom flecos",
+                    "slug": "guantes-custom-flecos",
+                    "imagen": "/catalogo/guantes/lista/custom-flecos.webp",
+                    "descripcion": "Guantes cortos con dedos cortados.",
+                    "color": "#FF5D00",
+                    "precio": 15
+                }
+            ],
+            "accesorios":[{}]
         }
     ]
 }

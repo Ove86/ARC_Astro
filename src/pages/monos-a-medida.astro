@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
 const categorias = await response.json()
-const monos = categorias.categoria[0].monos
+const monos = categorias.catalogo[0].monos
 
 
 ---

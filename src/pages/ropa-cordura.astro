@@ -4,12 +4,12 @@ import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
 const categorias = await response.json()
-const cazadoras = categorias.categoria[0].Cordura[0].Cazadoras
-const pantalones = categorias.categoria[0].Cordura[0].Pantalones
-const verano = categorias.categoria[0].Cordura[0].Verano
+const cazadoras = categorias.catalogo[0].cordura[0].Cazadoras
+const pantalones = categorias.catalogo[0].cordura[0].Pantalones
+const verano = categorias.catalogo[0].cordura[0].Verano
 ---
 
-<Layout title="Ropa Custom a medida" description="Cazadoras, chalecos, pantalones de piel a medida y totalmente personalizado." mainImage="catalogo/custom/lista/cazStreet.webp">
+<Layout title="Ropa de cordura" description="Cazadoras y pantalones de cordura impermeables y con protecciones homologadas." mainImage="catalogo/cordura/lista/four.webp">
   <div class="top-0 z-[-2] bg-dibujos bg-repeat lg:min-h-[81vh]">
     <div class="grid md:grid-cols-4 lg:grid-cols-6 gap-4">
       <aside class="border-r-white p-4 lg:p-8 bg-[#111] text-center md:border-r-2 md:border-white/10 max-sm:border-b-2 max-sm:border-white/10">
