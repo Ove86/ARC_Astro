@@ -469,7 +469,7 @@
             "accesorios":[
                 {
                     "id": 46,
-                    "nombre": "Sotomono de neopreno para invierno",
+                    "nombre": "Sotomono de neopreno",
                     "slug": "sotomono-neopreno",
                     "imagen": "/catalogo/accesorios/lista/sotoNeo.webp",
                     "descripcion": "Sotomono de dos piezas que mezcla lycra y neopreno. Ideal para invierno.",
@@ -478,20 +478,128 @@
                 },
                 {
                     "id": 47,
-                    "nombre": "Sotomono transpirable adulto",
+                    "nombre": "Sotomono transpirable",
                     "slug": "sotomono",
                     "imagen": "/catalogo/accesorios/lista/sotomono.webp",
                     "descripcion": "Sotomono de una pieza perforado, transpirable y elástico. Ideal para recoger el sudor y para una mejor colocación del mono.",
-                    "color": "#BBFF00",
+                    "color": "#FF5D00",
                     "precio": 45
                 },
                 {
                     "id": 48,
                     "nombre": "Sotomono transpirable niño",
                     "slug": "sotomono",
-                    "imagen": "/catalogo/accesorios/lista/sotomono.webp",
+                    "imagen": "/catalogo/accesorios/lista/sotomono-nino.webp",
                     "descripcion": "Sotomono de una pieza perforado, transpirable y elástico. Ideal para recoger el sudor y para una mejor colocación del mono.",
+                    "color": "#FF00F0",
+                    "precio": 40
+                },
+                {
+                    "id": 49,
+                    "nombre": "Traje impermeable",
+                    "slug": "traje-impermeable",
+                    "imagen": "/catalogo/accesorios/lista/impermeable.webp",
+                    "descripcion": "Traje impermeable para moto.2 piezas. Incluye funda para guardarlo.",
+                    "color": "#009EFF",
+                    "precio": 45
+                },
+                {
+                    "id": 50,
+                    "nombre": "Collar térmico",
+                    "slug": "collar",
+                    "imagen": "/catalogo/accesorios/lista/collar.webp",
+                    "descripcion": "Sotomono de una pieza perforado, transpirable y elástico. Ideal para recoger el sudor y para una mejor colocación del mono.",
+                    "color": "#00FF1B",
+                    "precio": 15
+                },
+                {
+                    "id": 51,
+                    "nombre": "Sotocasco térmico",
+                    "slug": "sotocasco",
+                    "imagen": "/catalogo/accesorios/lista/sotocasco.webp",
+                    "descripcion": "Sotocasco térmico que mezcla lycra en la parte superior y tejido térmico de aluminio en la mitad inferior hasta el pecho.",
+                    "color": "#FF0000",
+                    "precio": 18
+                },
+                {
+                    "id": 52,
+                    "nombre": "Pernera adaptable",
+                    "slug": "pernera",
+                    "imagen": "/catalogo/accesorios/lista/pernera.webp",
+                    "descripcion": "Bolsa portadocumentos para la pierna. Sujeción en la cintura y muslo.",
                     "color": "#BBFF00",
+                    "precio": 15
+                },
+                {
+                    "id": 53,
+                    "nombre": "Espaldera articulada",
+                    "slug": "espaldera",
+                    "imagen": "/catalogo/accesorios/lista/espaldera.webp",
+                    "descripcion": "Protección de espalda ergonómica con sujección de tirantes y faja.",
+                    "color": "#FF5D00",
+                    "precio": 65
+                },
+                {
+                    "id": 54,
+                    "nombre": "Espaldera interior",
+                    "slug": "espaldera-interior",
+                    "imagen": "/catalogo/accesorios/lista/espaldera-interior.webp",
+                    "descripcion": "Protector para la espalda ergonómico. La espaldera se coloca dentro del saco que lleva el forro de la cazadora.",
+                    "color": "#FF00F0",
+                    "precio": 28
+                },
+                {
+                    "id": 55,
+                    "nombre": "Espaldera articulada niño",
+                    "slug": "espaldera-nino",
+                    "imagen": "/catalogo/accesorios/lista/espaldera-nino.webp",
+                    "descripcion": "Protección de espalda para niño ergonómica con sujección de tirantes y faja.",
+                    "color": "#009EFF",
+                    "precio": 40
+                },
+                {
+                    "id": 56,
+                    "nombre": "Tacos de deslizamiento",
+                    "slug": "tacos-deslizamiento",
+                    "imagen": "/catalogo/accesorios/lista/tacos-deslizamiento.webp",
+                    "descripcion": "Pastillas de deslizamiento de gran dureza. Colores disponibles: Rojo, Negro y Amarillo Fluorescente.",
+                    "color": "#00FF1B",
+                    "precio": 25
+                },
+                {
+                    "id": 57,
+                    "nombre": "Protecciones de codos",
+                    "slug": "protecciones-codos",
+                    "imagen": "/catalogo/accesorios/lista/protecciones-codos.webp",
+                    "descripcion": "Protector homologado para los codos. Las protecciones se colocan dentro de los sacos que llevan las mangas.",
+                    "color": "#FF0000",
+                    "precio": 21
+                },
+                {
+                    "id": 58,
+                    "nombre": "Protecciones de hombros",
+                    "slug": "protecciones-hombros",
+                    "imagen": "/catalogo/accesorios/lista/protecciones-hombros.webp",
+                    "descripcion": "Protector homologado para los hombros. Las protecciones se colocan dentro de los sacos que llevan las mangas.",
+                    "color": "#BBFF00",
+                    "precio": 21
+                },
+                {
+                    "id": 59,
+                    "nombre": "Protecciones de rodillas",
+                    "slug": "protecciones-rodillas",
+                    "imagen": "/catalogo/accesorios/lista/protecciones-rodillas.webp",
+                    "descripcion": "Protector homologado para las rodillas. Las protecciones se colocan dentro de los sacos que llevan las piernas.",
+                    "color": "#FF5D00",
+                    "precio": 21
+                },
+                {
+                    "id": 60,
+                    "nombre": "Peto de protecciones",
+                    "slug": "peto-protecciones",
+                    "imagen": "/catalogo/accesorios/lista/peto-protecciones.webp",
+                    "descripcion": "Malla con protecciones ajustables en hombros, codos y espaldera.",
+                    "color": "#FF00F0",
                     "precio": 40
                 }
             ]

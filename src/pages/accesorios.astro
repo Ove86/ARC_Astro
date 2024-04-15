@@ -1,6 +1,19 @@
 ---
-import Layout from "@/layouts/Layout.astro";
+import ListadoAccesorios from "@/components/ListadoAccesorios.astro"
+import Layout from "../layouts/Layout.astro"
+
+const response = await fetch("http://localhost:4321/productos.json")
+const categorias = await response.json()
+const accesorios = categorias.catalogo[0].accesorios
 ---
 
-<Layout title="Accesorios para motoristas" description="Accesorios para motoristas." mainImage="">
+<Layout title="Accesorios para el motorista" description="Protecciones, deslizaderas, sotomonos, ropa térmica, ..." mainImage="catalogo/guantes/lista/evo-fluor.webp">
+  <div class="top-0 z-[-2] bg-dibujos bg-repeat">
+    <main class="grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+      { accesorios.map((accesorio) =>{
+          return <ListadoAccesorios accesorio={accesorio}/>       
+        }) 
+      }
+    </main>
+  </div>
 </Layout>
