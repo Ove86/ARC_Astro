@@ -7,7 +7,7 @@ const categorias = await response.json()
 const accesorios = categorias.catalogo[0].accesorios
 ---
 
-<Layout title="Accesorios para el motorista" description="Protecciones, deslizaderas, sotomonos, ropa térmica, ..." mainImage="catalogo/guantes/lista/evo-fluor.webp">
+<Layout title="Accesorios para el motorista" description="Protecciones, deslizaderas, sotomonos, ropa térmica, ..." mainImage="catalogo/accesorios/lista/sotomono.webp">
   <div class="top-0 z-[-2] bg-dibujos bg-repeat">
     <main class="grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
       { accesorios.map((accesorio) =>{
