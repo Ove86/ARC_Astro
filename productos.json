@@ -6,7 +6,8 @@
                     "id": 1,
                     "slug": "mono-a-medida-le-mans",
                     "nombre": "Le Mans",
-                    "imagenLista": "/catalogo/monos/lista/le-mans.webp",
+                    "imagen": "/catalogo/monos/lista/le-mans.webp",
+                    "imagen2": "/catalogo/monos/lista/sepang.webp",
                     "color": "#BBFF00",
                     "precio": 650
                 },
@@ -14,7 +15,7 @@
                     "id": 2,
                     "nombre": "Sepang",
                     "slug": "mono-a-medida-sepang",
-                    "imagenLista": "/catalogo/monos/lista/sepang.webp",
+                    "imagen": "/catalogo/monos/lista/sepang.webp",
                     "color": "#FF5D00",
                     "precio": 650
                 },
@@ -22,7 +23,7 @@
                     "id": 3,
                     "nombre": "Cheste",
                     "slug": "mono-a-medida-cheste",
-                    "imagenLista": "/catalogo/monos/lista/cheste.webp",
+                    "imagen": "/catalogo/monos/lista/cheste.webp",
                     "color":"#FF00F0",
                     "precio": 650
                 },
@@ -30,7 +31,7 @@
                     "id": 4,
                     "nombre": "Boxes",
                     "slug": "mono-a-medida-boxes",
-                    "imagenLista": "/catalogo/monos/lista/boxes.webp",
+                    "imagen": "/catalogo/monos/lista/boxes.webp",
                     "color":"#009EFF",
                     "precio": 650
                 },
@@ -38,7 +39,7 @@
                     "id": 5,
                     "nombre": "Monza",
                     "slug": "mono-a-medida-monza",
-                    "imagenLista": "/catalogo/monos/lista/monza.webp",
+                    "imagen": "/catalogo/monos/lista/monza.webp",
                     "color":"#00FF1B",
                     "precio": 650
                 },
@@ -46,7 +47,7 @@
                     "id": 6,
                     "nombre": "Assen",
                     "slug": "mono-a-medida-assen",
-                    "imagenLista": "catalogo/monos/lista/assen.webp",
+                    "imagen": "catalogo/monos/lista/assen.webp",
                     "color":"#FF0000",
                     "precio": 650
                 }

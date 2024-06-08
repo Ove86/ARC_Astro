@@ -1,9 +1,9 @@
 ---
-const {mono:{nombre, color, imagenLista, slug, precio}} = Astro.props
+const {mono:{nombre, color, imagen, slug, precio}} = Astro.props
 ---
 
-<a href=`/${slug}` class="m-auto hover:scale-110 transition-all duration-700">
-  <img src={imagenLista} alt=`Mono a medida personalizado ${nombre}` class="m-auto w-auto h-80 drop-shadow-xl"/>
+<a href=`/monos/${slug}` class="m-auto hover:scale-110 transition-all duration-700">
+  <img src={imagen} alt=`Mono a medida personalizado ${nombre}` class="m-auto w-auto h-80 drop-shadow-xl"/>
   <p class="text-[10px] py-1 px-2 left-0 -top-72 max-w-fit relative bg-[--rojo] text-white font-semibold">Desde {precio}€</p>
   <h3 class=`font-atomic text-6xl relative -top-[4rem] uppercase text-center [text-shadow:_0px_0px_15px_rgb(0_0_0_/_100%)]` style=`color:${color}`>{nombre}</h3>
 </a>

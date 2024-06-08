@@ -1,0 +1,188 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Reverso from "@/icons/reverso.astro";
+import Piel from "@/icons/monos/piel.astro";
+import Hilo from "@/icons/monos/hilo.astro";
+import Cremallera from "@/icons/monos/cremallera.astro";
+
+export async function getStaticPaths(){
+  const response = await fetch("http://localhost:4321/productos.json")
+  const categorias = await response.json()  
+  const monosProd = categorias.catalogo[0].monos
+  
+  
+  return monosProd.map(mono => {
+    return {
+      params: {slug:mono.slug},
+      props: {precio:mono.precio,
+              nombre:mono.nombre,
+              imagen:mono.imagen,
+              descripcion:mono.descripcion
+             }
+    }    
+  })
+}
+const {precio, nombre, descripcion, imagen, imagen2} = Astro.props
+---
+
+<Layout title=`Mono a medida ${nombre}` description=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` mainImage={imagen}>
+  <div class="grid grid-cols-3 grid-rows-1 bg-gray-200">
+    <div class="m-auto flex">
+      <img src={imagen} alt=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` class="py-6 max-h-[90vh] w-auto drop-shadow-lg" id="imagenMono"/>
+      <button id="buttonReverso" class=" relative h-10 w-10 top-10">
+        <Reverso class="size-8 fill-[--rojo] hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+      </button>
+    </div>
+    <div class="col-span-2">
+      <div class="m-6 rounded">
+        <div class="grid grid-cols-2 grid-rows-1 bg-gray-100 rounded">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg">Características principales</h3>
+            <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-3 mt-4">
+              <Piel class="h-6 stroke-[#444]" />
+              <p class="col-span-3 text-sm">Piel vacuno de 1'3mm tratada para que sea ignífuga e hidrófuga.</p>
+              <Hilo class="row-start-2 h-6 fill-[#444]" />
+              <p class="col-span-3 row-start-2 text-sm">Doble costura en las «zonas de impacto» (como por ejemplo en codos, muslos, trasero, ...)</p>
+              <Cremallera class="row-start-3 h-6 fill-[#444]" />
+              <p class="col-span-3 row-start-3 text-sm">Cremalleras fuertes de nylon de la marca YKK en el delantero, bragueta, mangas, cintura y gemelos.</p>
+              <div class="row-start-4">Logo</div>
+              <p class="col-span-3 row-start-4 text-sm">Zonas elásticas en axilas, brazos, cintura, entrepierna, rodillas y gemelos.</p>
+              <div class="row-start-5">Logo</div>
+              <div class="col-span-3 row-start-5 text-sm">Protecciones rígidas en hombros, codos y rodillas. Semi-rígidas en caderas.</div>
+              <div class="row-start-6">Logo</div>
+              <div class="col-span-3 row-start-6 text-sm">Fabricación a medida y con los colores que más te gusten.</div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-right text-lg">Configura tu mono</h3>
+            <form id="formPrecios" class="flex flex-col mt-4">
+              <p class="text-sm">¿Qué necesitas?</p>
+              <select id="piezas" class="rounded my-2 bg-gray-300">
+                <option value="650">Dos piezas </option>
+                <option value="670">Una pieza </option>
+                <option value="370">Sólo cazadora </option>
+                <option value="330">Sólo pantalón </option>
+              </select>
+              <p class="text-sm">Protección de espalda:</p>
+              <select id="espaldera" class="rounded my-2 bg-gray-300">
+                <option value="0">Sin espaldera interior</option>
+                <option value="28">Con espaldera interior</option>
+              </select>
+              <p class="text-sm">Joroba aerodinámica:</p>
+              <select id="joroba" class="rounded my-2 bg-gray-300">
+                <option value="0">Sin joroba aerodinámica</option>
+                <option value="50">Con joroba aerodinámica </option>
+              </select>
+              <p class="text-sm">Protecciones de titanio:</p>
+              <select id="titanio" class="rounded my-2 bg-gray-300">
+                <option value="0">Sin protecciones de titanio</option>
+                <option value="0">Titanio en hombros</option>
+                <option value="0">Titanio en hombros y codos </option>
+                <option value="28">Titanio en hombros y sliders en codos</option>
+              </select>
+              <p class="text-sm">Piel micro-perforada:</p>
+              <select id="perforado" class="rounded my-2 bg-gray-300">
+                <option value="0">Sin perforar </option>
+                <option value="15">Piel micro-perforada </option>
+              </select>
+            </form>
+            <h2 class="text-2xl font-semibold text-gray-900 mt-4">Precio: <span class="text-[--rojo]" id="precioTotal">650</span><span class="text-[--rojo]">€</span></h2>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 grid-rows-1 gap-4 mt-6 mb-10">
+            <div class="bg-[#333] hover:bg-gray-500 text-white text-center rounded p-4 font-semibold transition-colors">Diseña tu mono de 1 pieza</div>
+            <div class="bg-[#333] hover:bg-gray-500 text-white text-center rounded p-4 font-semibold transition-colors">Diseña tu mono de 2 piezas</div>
+            <div class="bg-[--rojo] hover:bg-red-600 text-white text-center rounded p-4 font-semibold transition-colors">Hoja de medidas</div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    const boton = document.querySelector('#buttonReverso')
+    boton.addEventListener('click', function(){
+      var imagen = document.getElementById('imagenMono')
+      var src = imagen.src;
+
+            // Encontrar la posición de la última aparición de '.webp'
+            var indexWebp = src.lastIndexOf('.webp');
+
+            if (indexWebp !== -1) {
+                // Extraer la parte de la URL antes de '.webp'
+                var baseUrl = src.substring(0, indexWebp);
+
+                // Verificar si el carácter antes de '.webp' es un '2'
+                if (baseUrl.endsWith('2')) {
+                    // Eliminar el '2'
+                    baseUrl = baseUrl.slice(0, -1);
+                } else {
+                    // Añadir '2' antes de '.webp'
+                    baseUrl += '2';
+                }
+                // Construir la nueva URL
+                var newSrc = baseUrl + src.substring(indexWebp);
+
+                // Asignar la nueva URL a la imagen
+                imagen.src = newSrc;
+            }
+    })
+    const selects = document.querySelectorAll('#formPrecios select');
+    const precioTotalSpan = document.getElementById('precioTotal');
+    const piezasSelect = document.getElementById('piezas');
+    const jorobaSelect = document.getElementById('joroba');
+    const titanioSelect = document.getElementById('titanio');
+    const espalderaSelect = document.getElementById('espaldera');
+
+        // Función para actualizar el precio total
+        function actualizarPrecioTotal() {
+            let precioTotal = 0;
+            selects.forEach(select => {
+                precioTotal += parseInt(select.value, 10);
+            });
+
+            // Verificar el valor de #piezas
+            if (piezasSelect.value == 330) {
+              jorobaSelect.value = 0;
+              jorobaSelect.disabled = true;
+              titanioSelect.value = 0;
+              espalderaSelect.value = 0;
+              titanioSelect.disabled = true;
+              espalderaSelect.disabled = true;
+      
+            }else{
+                jorobaSelect.disabled = false;
+                titanioSelect.disabled = false;
+                espalderaSelect.disabled = false;
+            } 
+            
+            if (piezasSelect.value == 670) {
+              jorobaSelect.options[1].value = 0;
+              jorobaSelect.selectedIndex = 1;
+              jorobaSelect.disabled = true;
+            }else {
+              jorobaSelect.options[1].value = 50;
+              jorobaSelect.disabled = false;
+            }
+
+            // Volver a calcular el precio total después de cambiar el valor de joroba
+            precioTotal = 0;
+            selects.forEach(select => {
+                precioTotal += parseInt(select.value, 10);
+            });
+
+            precioTotalSpan.textContent = precioTotal;
+        }
+
+        // Añadir evento de cambio a cada select para actualizar el precio total
+        selects.forEach(select => {
+            select.addEventListener('change', actualizarPrecioTotal);
+        });
+
+        // Inicializar el precio total al cargar la página
+        actualizarPrecioTotal();
+  </script>
+
+
+
+</Layout>

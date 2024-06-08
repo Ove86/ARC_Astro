@@ -7,7 +7,7 @@ interface Props {
 const { titulo, descripcion, posicion } = Astro.props;
 ---
 
-<div class=`bg-[#222] rounded shadow-md shadow-black p-6 border-2 border-[--rojo] max-md:[height:_fit-content] ${posicion}`>
-  <h1 class="text-3xl font-semibold text-white/80 text-center underline mb-4">{titulo}</h1>
-  <p class="text-white text-pretty">{descripcion}</p>
+<div class=`bg-[#222] rounded shadow-md shadow-black p-6 max-md:[height:_fit-content] ${posicion}`>
+  <h1 class="text-3xl font-semibold text-white text-center underline mb-4">{titulo}</h1>
+  <p class="text-white/80 text-pretty">{descripcion}</p>
 </div>
