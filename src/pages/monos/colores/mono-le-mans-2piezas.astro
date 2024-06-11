@@ -1,0 +1,27 @@
+---
+import Layout from "@/layouts/Layout.astro";
+
+export async function getStaticPaths(){
+  const response = await fetch("http://localhost:4321/productos.json")
+  const categorias = await response.json()  
+  const monosProd = categorias.catalogo[0].monos
+  
+  
+  return monosProd.map(mono => {
+    return {
+      params: {slug:mono.colorea},
+      props: {nombre:mono.nombre,
+              imagen:mono.imagen,
+              slug:mono.slug,
+              colorea:mono.colorea,
+              coloreaDos:mono.coloreaDos
+             }
+    }    
+  })
+}
+const {nombre, imagen, colorea, coloreaDos} = Astro.props
+---
+
+<Layout title="" description="" mainImage="">
+  HOLA
+</Layout>

@@ -5,11 +5,13 @@
                 {
                     "id": 1,
                     "slug": "mono-a-medida-le-mans",
+                    "slugDos": "colorea-le-mans",
                     "nombre": "Le Mans",
                     "imagen": "/catalogo/monos/lista/le-mans.webp",
-                    "imagen2": "/catalogo/monos/lista/sepang.webp",
                     "color": "#BBFF00",
-                    "precio": 650
+                    "precio": 650,
+                    "colorea": "mono-le-mans-1pieza",
+                    "coloreaDos" : "mono-le-mans-2piezas"                
                 },
                 {
                     "id": 2,
@@ -17,7 +19,9 @@
                     "slug": "mono-a-medida-sepang",
                     "imagen": "/catalogo/monos/lista/sepang.webp",
                     "color": "#FF5D00",
-                    "precio": 650
+                    "precio": 650,
+                    "colorea": "mono-sepang-1pieza",
+                    "coloreaDos" : "mono-sepang-2piezas" 
                 },
                 {
                     "id": 3,
@@ -25,7 +29,9 @@
                     "slug": "mono-a-medida-cheste",
                     "imagen": "/catalogo/monos/lista/cheste.webp",
                     "color":"#FF00F0",
-                    "precio": 650
+                    "precio": 650,
+                    "colorea": "mono-cheste-1pieza",
+                    "coloreaDos" : "mono-cheste-2piezas" 
                 },
                 {
                     "id": 4,
@@ -33,7 +39,9 @@
                     "slug": "mono-a-medida-boxes",
                     "imagen": "/catalogo/monos/lista/boxes.webp",
                     "color":"#009EFF",
-                    "precio": 650
+                    "precio": 650,
+                    "colorea": "mono-boxes-1pieza",
+                    "coloreaDos" : "mono-boxes-2piezas" 
                 },
                 {
                     "id": 5,
@@ -41,7 +49,9 @@
                     "slug": "mono-a-medida-monza",
                     "imagen": "/catalogo/monos/lista/monza.webp",
                     "color":"#00FF1B",
-                    "precio": 650
+                    "precio": 650,
+                    "colorea": "mono-monza-1pieza",
+                    "coloreaDos" : "mono-monza-2piezas" 
                 },
                 {
                     "id": 6,
@@ -49,7 +59,9 @@
                     "slug": "mono-a-medida-assen",
                     "imagen": "catalogo/monos/lista/assen.webp",
                     "color":"#FF0000",
-                    "precio": 650
+                    "precio": 650,
+                    "colorea": "mono-assen-1pieza",
+                    "coloreaDos" : "mono-assen-2piezas" 
                 }
             ],
             "custom":[
