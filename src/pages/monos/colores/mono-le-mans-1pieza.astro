@@ -3,9 +3,38 @@ import Layout from "@/layouts/Layout.astro";
 ---
 
 <Layout title="Diseña tu mono Le Mans de 1 pieza" description="Mono a medida de 1 o 2 piezas totalmente personalizado." mainImage="">
-  <div class="bg-gray-200">
+  <div class="bg-gray-200  w-full lg:h-full mt-14 md:mt-0 pb-12 lg:pb-0">
+    <nav class="flex bg-[--rojo] py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
+      <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+        <li class="inline-flex items-center">
+          <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
+            <svg class="w-3 h-3 me-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+              <path d="m19.707 9.293-2-2-7-7a1 1 0 0 0-1.414 0l-7 7-2 2a1 1 0 0 0 1.414 1.414L2 10.414V18a2 2 0 0 0 2 2h3a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h3a2 2 0 0 0 2-2v-7.586l.293.293a1 1 0 0 0 1.414-1.414Z"/>
+            </svg>
+            Inicio
+          </a>
+        </li>
+        <li>
+          <div class="flex items-center">
+            <svg class="rtl:rotate-180 w-3 h-3 text-gray-200 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+            </svg>
+            <a href="/monos-a-medida" class="ms-1 text-sm font-medium text-white hover:text-black md:ms-2">Monos</a>
+          </div>
+        </li>
+        <li aria-current="page">
+          <div class="flex items-center">
+            <svg class="rtl:rotate-180 w-3 h-3 text-gray-200 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+            </svg>
+            <span class="ms-1 text-sm text-black md:ms-2 font-semibold">Le Mains</span>
+          </div>
+        </li>
+      </ol>
+    </nav>  
+    <p class="text-center font-semibold text-lg lg:text-xl p-6">Selecciona <span class="text-[--rojo]">color</span> y luego <span class="text-[--rojo]">haz click</span> en la parte del mono.</p>
     <svg version="1.1" id="leMains" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 720 500" style="enable-background:new 0 0 720 500;" xml:space="preserve" class="h-[100vh] m-auto">
+	 viewBox="0 0 720 500" style="enable-background:new 0 0 720 500;" xml:space="preserve" class="max-md:w-[95vw] lg:h-[100vh] m-auto">
       <style type="text/css">
         .fondo{fill-rule:evenodd;clip-rule:evenodd;fill:#BABABA;}
         .st1{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;stroke:#828282;stroke-width:0.5;stroke-miterlimit:10;}
@@ -34,25 +63,25 @@ import Layout from "@/layouts/Layout.astro";
           c-42.7,1.4-45.4-50.7,0.2-53.3h85.3c9.9-4.6,9.9-6.2,0-10.8l-112.2,0.3C195.9,221.8,197.5,212.8,204.3,209.1L204.3,209.1z
           M323.9,255.1l-72.4,0.1c-18.4,0-16.9,17.4,0.4,17.4h72V255.1z"/>
       </g>
-      <g class="piernaDer" id="grupo">
+      <g class="piernaDer cursor-pointer" id="grupo">
         <path class="st1" d="M142.6,361.5c-7.2,26.9-4,122.4-4,122.4s6.2,4.7,17,6.2c3.2,0.4,11.3-2.3,11.3-2.3s7.5-77.9,11.3-103.7
           c1.1-7.2,5.3-28.6,5.3-28.6S157.5,345.3,142.6,361.5z"/>
         <path class="st1" d="M572.5,496.6c0,0,4.9-2,5.7-3.7c3-65,3-83.1,3-83.1s-2.7-11.3-4.8-20C577.6,419.4,572.5,496.6,572.5,496.6z"/>
         <path class="st1" d="M534.8,409c3.7,34.2,10.9,64.1,8.6,81.2c1.7,2.1,7.5,5.3,9.1,6.1C548.6,476.8,536.9,430.7,534.8,409z"/>
       </g>
-      <g class="piernaIzq" id="grupo">
+      <g class="piernaIzq cursor-pointer" id="grupo">
         <path class="st1" d="M296.8,361.5c7.2,26.9,4,122.4,4,122.4s-6.2,4.7-17,6.2c-3.2,0.4-11.3-2.3-11.3-2.3s-7.5-77.9-11.3-103.7
           c-1.1-7.2-5.3-28.6-5.3-28.6S281.9,345.3,296.8,361.5z"/>
-        <path class="st2" d="M423.1,494.9c0,0-4.9-2-5.7-3.7c-3-65-3-83.1-3-83.1s2.7-11.3,4.8-20C418,417.7,423.1,494.9,423.1,494.9z"/>
-        <path class="st2" d="M460.8,407.3c-3.7,34.2-10.9,64.1-8.6,81.2c-1.7,2.1-7.5,5.3-9.1,6.1C447,475.1,458.7,429,460.8,407.3z"/>
+        <path class="st1" d="M423.1,494.9c0,0-4.9-2-5.7-3.7c-3-65-3-83.1-3-83.1s2.7-11.3,4.8-20C418,417.7,423.1,494.9,423.1,494.9z"/>
+        <path class="st1" d="M460.8,407.3c-3.7,34.2-10.9,64.1-8.6,81.2c-1.7,2.1-7.5,5.3-9.1,6.1C447,475.1,458.7,429,460.8,407.3z"/>
       </g>
-      <g class="muslos" id="grupo">
+      <g class="muslos cursor-pointer" id="grupo">
         <path class="st1" d="M161.9,206.6c0,0-2.3,11-4.3,18.3c-5.8,27.7-9.3,67.9-11.1,115.7c24.2-12.3,41.8-6.2,41.8-6.2l10.4-54.7
           c0,0,1.9-13.3-2.3-22c-3.5-11.2-19-32.5-23.6-38.5C167.7,211.9,161.9,206.6,161.9,206.6z"/>
         <path class="st1" d="M252.1,216.3l23-21c0,0,4.9,22.3,6.8,29.7c5.8,27.7,9.3,67.9,11.1,115.7c-24.2-12.3-41.8-6.2-41.8-6.2
           l-10.4-54.7c0,0-1.9-13.3,2.3-22c3.5-11.2,17.2-32.4,19.2-41.5C256.8,215.5,252.1,216.3,252.1,216.3z"/>
       </g>
-      <g class="logoRodillas" id="grupo">
+      <g class="logoRodillas cursor-pointer" id="grupo">
         <path class="st1" d="M154.6,361.6c-2,3.2-3.6,6.8-4.8,10.8c-0.5,3.1,0.4,4.5,4.2,4.1c5.8-1.1,11.1-3.5,15.5-7.1
           c1.7-1.5,1.8-3.3-0.9-5.2c-2.6-1.8-5.8-2.7-8.7-4.1C157.4,359.1,155.8,359.8,154.6,361.6L154.6,361.6z M154.5,366.4
           c-1.1,0.7-1.1,0.3-0.6-0.5c1.6-2.4,2.9-3.6,3.9-4.1c0.8-0.4,1.6-0.5,2.5,0l2.5,1.2c0.3,0.2,0.2,0.2-0.2,0.2
@@ -70,17 +99,17 @@ import Layout from "@/layouts/Layout.astro";
           C271.7,368,272,368.1,272.8,367.6L272.8,367.6z M280.1,372.3c1.7-2.4,2.6-4.8,2.8-7.6c0.1-0.7,3,1.4,3.4,1.8c1,0.7,1.4,1.6,0.9,2.5
           c-1.2,1.7-3.3,3-6.4,3.9C280.1,373,279.5,373,280.1,372.3z"/>
       </g>
-      <g class="cuello" id="grupo">
+      <g class="cuello cursor-pointer" id="grupo">
         <path class="st1" d="M193.8,7.9c-1,1.3-5.5,5.9-5.5,5.9s-0.5,6.1,8.9,12.5c10.7,7,19.4,6.4,19.4,6.4s-1.4-7.8-4.9-10.4
           C206.3,19.9,196.8,16.6,193.8,7.9z"/>
         <path class="st1" d="M245.3,8c1,1.3,5.5,5.9,5.5,5.9s0.5,6.1-8.9,12.5c-10.7,7-19.4,6.4-19.4,6.4s1.4-7.8,4.9-10.4
           C232.8,20,242.3,16.7,245.3,8z"/>
       </g>
-      <g class="elasticoCintura" id="grupo">
-        <path class="st2" d="M444.2,171c51,0,91.4-0.1,107.2-0.1c-1,12.4,2.2,17.8,2.6,22c-56.3,31.4-112.4,0.1-112.4,0.1
+      <g class="elasticoCintura cursor-pointer" id="grupo">
+        <path class="st1" d="M444.2,171c51,0,91.4-0.1,107.2-0.1c-1,12.4,2.2,17.8,2.6,22c-56.3,31.4-112.4,0.1-112.4,0.1
           S444.8,181.5,444.2,171z"/>
       </g>
-      <g class="logoCintura" id="grupo">
+      <g class="logoCintura cursor-pointer" id="grupo">
         <path class="st1" d="M492.2,178.5c-3,4.8-5.4,10.2-7.1,16.1c-0.7,4.6,0.5,6.7,6.3,6.1c8.7-1.7,16.6-5.3,23.2-10.6
           c2.6-2.3,2.8-4.9-1.3-7.8c-3.9-2.7-8.6-4-12.9-6.1C496.4,174.7,494,175.8,492.2,178.5L492.2,178.5z M492.1,185.6
           c-1.6,1-1.6,0.4-0.9-0.8c2.5-3.7,4.3-5.4,5.8-6.2c1.2-0.6,2.4-0.7,3.7,0l3.7,1.8c0.5,0.3,0.3,0.4-0.3,0.3c-2.5-0.4-4.4,0.5-6.3,1.4
@@ -90,33 +119,33 @@ import Layout from "@/layouts/Layout.astro";
           M501.9,194.4c2.6-3.5,3.9-7.2,4.2-11.4c0.2-1.1,4.5,2.1,5.1,2.6c1.5,1,2.1,2.4,1.4,3.8c-1.9,2.5-4.9,4.5-9.6,5.8
           C501.8,195.4,500.9,195.4,501.9,194.4z"/>
       </g>
-      <g class="espalda" id="grupo">
+      <g class="espalda cursor-pointer" id="grupo">
         <path class="st1" d="M430.2,56.2c0,0,22.1-29.7,67.6-29.7c44.7,0,68.2,29.7,68.2,29.7c-5.1,30.7-15.7,87.7-14.4,114.8
           c-12,0-95.8,0.1-107.2,0.1C446,149.2,435,87.7,430.2,56.2z"/>
       </g>
-      <g class="joroba" id="grupo">
+      <g class="joroba cursor-pointer" id="grupo">
         <path class="st1" d="M463.2,32.9c0,0,14.1,91.2,34.9,91.2c19.2,0,34-91.2,34-91.2s-14.7-6.4-34.3-6.4
           C477.6,26.5,463.2,32.9,463.2,32.9z"/>
       </g>
-      <g class="canesu" id="grupo">
+      <g class="canesu cursor-pointer" id="grupo">
         <path class="st1" d="M434.3,51.5c0,0-10.5-11.5-15-16.6c6.7-9.3,44.4-13.5,47.4-17c2.4-1.7,62.2-2.1,64.1,0.1
           c2.3,4.3,38.1,7.2,45.7,16.9c-4.4,5-15,16.6-15,16.6s-22.6-25-63.8-25C457.2,26.5,434.3,51.5,434.3,51.5z"/>
       </g>
-      <g class="trasero" id="grupo">
-        <path class="st2" d="M441.7,193.1c-8.7,34.5-17.1,85.4-17.1,145.2c2.7,0.1,10.2,0,10.2,0s21.2-0.7,29-19.7
+      <g class="trasero cursor-pointer" id="grupo">
+        <path class="st1" d="M441.7,193.1c-8.7,34.5-17.1,85.4-17.1,145.2c2.7,0.1,10.2,0,10.2,0s21.2-0.7,29-19.7
           c6.8-10.7,17.3-63,33.8-61.9c0.2-12.9,0.2-49.7,0.2-49.7S467.6,207,441.7,193.1z"/>
-        <path class="st2" d="M554,193.3c7.6,45.9,16.6,63.4,17.1,145.2c-2.7,0.2-10.2,0-10.2,0s-21.2-0.7-29-19.7
+        <path class="st1" d="M554,193.3c7.6,45.9,16.6,63.4,17.1,145.2c-2.7,0.2-10.2,0-10.2,0s-21.2-0.7-29-19.7
           c-6.8-10.7-17.3-63-33.8-61.9c-0.2-12.9-0.2-49.7-0.2-49.7S528.1,207.2,554,193.3z"/>
       </g>
-      <g class="elasticosRodillas" id="grupo">
+      <g class="elasticosRodillas cursor-pointer" id="grupo">
         <path class="st1" d="M142.6,361.5c1.9-6.1,2.6-15.7,3.9-20.9c22.8-12.3,41.8-6.2,41.8-6.2l-4.8,21.1
           C183.5,355.5,158.3,344.8,142.6,361.5z"/>
         <path class="st1" d="M296.8,361.5c-1.9-6.1-2.6-15.7-3.9-20.9c-22.8-12.3-41.8-6.2-41.8-6.2l4.8,21.1
           C256,355.5,281.2,344.8,296.8,361.5z"/>
-        <path class="st2" d="M430,338.3c0,0-3.4,0.2-5.4,0c0.1,4.9,0,21.6,0,21.6L430,338.3z"/>
-        <path class="st2" d="M565.6,338.6c0,0,3.6-0.1,5.6-0.3c-0.1,4.9-0.1,22.5-0.1,22.5L565.6,338.6z"/>
+        <path class="st1" d="M430,338.3c0,0-3.4,0.2-5.4,0c0.1,4.9,0,21.6,0,21.6L430,338.3z"/>
+        <path class="st1" d="M565.6,338.6c0,0,3.6-0.1,5.6-0.3c-0.1,4.9-0.1,22.5-0.1,22.5L565.6,338.6z"/>
       </g>
-      <g class="delantero" id="grupo">
+      <g class="delantero cursor-pointer" id="grupo">
         <path class="st1" d="M278.4,109.8c-1.7,12.1-4.7,38.1-5,50.9c0.1,25.4,1.5,34.7,1.5,34.7s-10.3,9.3-21.7,19.8
           c-14.5,13.4-28.7,28.2-33,28.2c-0.1-25.3,0-210.5,0-210.5c3.2,0.5,18.1-0.6,27.7-11.8c1-1.2,3.1-4.4,3-7.2
           c21.4,10.2,40.7,8.2,47,17.2c-5.6,7-17.5,24.6-20.4,29.1C267.7,72.4,273.2,94.1,278.4,109.8z"/>
@@ -142,7 +171,7 @@ import Layout from "@/layouts/Layout.astro";
           c0.1-1.3,0.2-2.7,0.3-4.1c0.2-2.5,0.4-5.1,0.7-7.7c0.1-1.3,0.3-2.5,0.4-3.8c1-8.3,2.4-16.6,3.8-22.1c2.1-12.2,7.9-19.4,7.9-19.4
           s5.3-9.3,6.6-12.6c2.4-9.7,5.9-26.5,8.8-35.1c2.4-7.3,8.1-23.8,11.6-28.3C148.6,38.6,162.7,60.2,162.7,60.2z"/>
       </g>
-      <g class="mangasInt" id="grupo">
+      <g class="mangasInt cursor-pointer" id="grupo">
         <path class="st1" d="M430.5,58.5c0,0,4.9,30.6,6.5,40.9c-2.1,13.4-18.3,38.7-24.4,48.4c2.4,14.9,1.4,59.3-0.6,78.7
           c-2.8,4.1-14.4,4.9-19.1,2.6c-1.6-11.9-4.6-50.5-6.1-67.4c0.4-8.7,2.4-24,6.1-34.5C402.2,111,430.5,58.5,430.5,58.5z"/>
         <path class="st1" d="M565.4,58.4c0,0-4.9,30.6-6.5,40.9c2.1,13.4,18.3,38.7,24.4,48.4c-2.4,14.9-1.4,59.3,0.6,78.7
@@ -152,14 +181,14 @@ import Layout from "@/layouts/Layout.astro";
         <path class="st1" d="M156.6,109.5c0,0-9.2,23.9-17,30.4c1.1,13.3-3.8,30.2-6.2,39.8c-3.2,9.3-8,36.9-8,36.9l-5.2-2.2
           c0,0,10.2-59.5,15.3-79.5C137.4,119.6,156.6,109.5,156.6,109.5z"/>
       </g>
-      <g class="pecho" id="grupo">
+      <g class="pecho cursor-pointer" id="grupo">
         <path class="st1" d="M220,95l46.9-14.6l5.6-27.2l-6.7-9.1c-1.1-2.5-1.4-5.2-0.9-8l4.7-15.5c-6.2-1.7-12.5-3.9-18.9-6.7
           c0.3,2-0.9,4.5-2.9,7.2c-7.5,8.4-18.8,12.3-27.7,11.8L220,95z"/>
         <path class="st1" d="M220,95l-46.9-14.6l-5.6-27.2l6.7-9.1c1.1-2.5,1.4-5.2,0.9-8l-4.7-15.5c6.2-1.7,12.5-3.9,18.9-6.7
           c-0.3,2,0.9,4.5,2.9,7.2c7.5,8.4,18.8,12.3,27.7,11.8L220,95z"/>
         <polygon class="st1" points="215.2,39.6 212.2,42 215.2,44.4 224.6,44.4 227.4,42 224.6,39.6 	"/>
       </g>
-      <g class="logoPecho" id="grupo">
+      <g class="logoPecho cursor-pointer" id="grupo">
         <path class="st1" d="M209.9,53.3c-4.3,6.9-7.7,14.5-10.2,22.9c-1,6.5,0.8,9.5,8.9,8.7c12.4-2.4,23.7-7.5,33.1-15.1
           c3.7-3.2,3.9-7-1.9-11c-5.6-3.9-12.3-5.8-18.4-8.7C216,48,212.5,49.5,209.9,53.3L209.9,53.3z M209.9,63.5c-2.3,1.5-2.3,0.6-1.3-1.2
           c3.5-5.2,6.1-7.7,8.2-8.8c1.7-0.8,3.4-1,5.3,0l5.3,2.6c0.7,0.4,0.4,0.5-0.4,0.4c-3.6-0.5-6.3,0.7-8.9,1.9
@@ -169,16 +198,16 @@ import Layout from "@/layouts/Layout.astro";
           L208,66.2z M223.7,76.1c3.7-5,5.6-10.3,6-16.2c0.3-1.5,6.4,3,7.2,3.8c2.1,1.5,3,3.4,1.9,5.4c-2.6,3.5-7,6.4-13.7,8.3
           C223.6,77.5,222.4,77.5,223.7,76.1z"/>
       </g>
-      <g class="chepa1" id="grupo">
+      <g class="chepa1 cursor-pointer" id="grupo">
         <path class="st1" d="M463.2,33.1c2.5-1.1,5.3-2,8.3-2.9l13.1,16.1c1.1,1.7,1.3,4.2,1.3,6.8l0.4,60.9
           C476,98.7,468.8,69.5,463.2,33.1z"/>
         <path class="st1" d="M532.2,32.9c-2.5-1.1-5.3-2-8.3-2.9l-13.1,16.1c-1.1,1.7-1.3,4.2-1.3,6.8l-0.4,60.9
           C519.3,98.5,526.5,69.3,532.2,32.9z"/>
       </g>
-      <g class="jorobaInf" id="grupo">
+      <g class="jorobaInf cursor-pointer" id="grupo">
         <path class="st1" d="M486,69.1l11.9,9.4l11.6-9.4l-0.3,44.8c-3.6,7.3-7.4,10.1-11.1,10.2c-4,0-8-3.4-11.9-10L486,69.1z"/>
       </g>
-      <g class="hombros" id="grupo">
+      <g class="hombros cursor-pointer" id="grupo">
         <path class="st1" d="M162.6,60.2l11.6-16.1c1.1-1.8,1.5-5.2,0.9-8l-4.7-15.5c-7.1,2-24.4,4-28.1,10.6
           C148.7,39.5,155.5,49.4,162.6,60.2z"/>
         <path class="st1" d="M277.4,60.2L265.8,44c-1.1-1.8-1.5-5.2-0.9-8l4.7-15.5c7.1,2,24.4,4,28.1,10.6
@@ -194,7 +223,7 @@ import Layout from "@/layouts/Layout.astro";
           C572,39.7,561.4,51.6,561.4,51.6z"/>
         <path class="st1" d="M570.4,68l-5.2-9.5l0.4-2.3l-4.2-4.7l15-16.6c3.8,5.1,7.8,14.8,11.7,25.4L570.4,68z"/>
       </g>
-      <g class="elasticoAxila" id="grupo">
+      <g class="elasticoAxila cursor-pointer" id="grupo">
         <path class="st1" d="M450.4,39.3c-0.6,16,1.8,38.4,4.5,54.2c0.8,2.5-17,11.7-17,11.7l-7.8-49C436,49.4,442.6,43.6,450.4,39.3z"/>
         <path class="st1" d="M545.3,39.3c0.6,16-1.8,38.4-4.5,54.2c-0.8,2.5,17,11.7,17,11.7l7.8-49C559.7,49.4,553.1,43.6,545.3,39.3z"/>
       </g>
@@ -205,31 +234,31 @@ import Layout from "@/layouts/Layout.astro";
           c9.9-0.7,16-7.3,16-7.3S300.8,487.8,300.8,484z"/>
         <path class="st3" d="M137.9,440.9c0,0,0.2,1.9,7.6,1.8c9,0.6,18.3-19.9,18.3-30.7c0-7.6-1-22.2-13.5-29.4c-1.5-1-8.8-3.2-10.6-2.2
           C137.9,401.1,137.9,440.9,137.9,440.9z"/>
-        <path class="st4" d="M134.8,426.3c-0.6,3.2-0.9,5.8,3.4,9.5c1.2,0.4,4-1.8,4-1.8s1.7,4.6,3.1,5.2c1,0.5,3.3-0.9,4.2-1.5
+        <path class="st3" d="M134.8,426.3c-0.6,3.2-0.9,5.8,3.4,9.5c1.2,0.4,4-1.8,4-1.8s1.7,4.6,3.1,5.2c1,0.5,3.3-0.9,4.2-1.5
           c2.3-1.6,5.8-7.6,6.4-9c1.2-2.3-3.6-7.5-3.6-7.5s3.4-1.9,6.9-4c1.5-3.4,1-12.2-0.9-15.4c-1.1-1.5-4.5-2.8-6.5-3.1
           c-0.8-1.2-1.9-2.4-1.9-2.4l-0.2-6.3c0,0-3.6-4.4-5.3-4.8c-1.3-0.2-4.9,1.8-4.9,1.8l-0.4,3.6c0,0,1.3-0.6,1.9-0.6
           c4.6,0.3,12.2,9.2,12.6,12.6c0.6,5.2-0.9,15.8-0.9,15.8s-1.9,14.5-4.8,15.7c-2.5,1.2-8-2.3-8-2.3S136.9,429.6,134.8,426.3z"/>
         <path class="st3" d="M301.5,440.9c0,0-0.2,1.9-7.6,1.8c-9,0.6-18.3-19.9-18.3-30.7c0-7.6,1-22.2,13.5-29.4c1.5-1,8.8-3.2,10.6-2.2
           C301.5,401.1,301.5,440.9,301.5,440.9z"/>
-        <path class="st4" d="M304.5,426.3c0.6,3.2,0.9,5.8-3.4,9.5c-1.2,0.4-4-1.8-4-1.8s-1.7,4.6-3.1,5.2c-1,0.5-3.3-0.9-4.2-1.5
+        <path class="st3" d="M304.5,426.3c0.6,3.2,0.9,5.8-3.4,9.5c-1.2,0.4-4-1.8-4-1.8s-1.7,4.6-3.1,5.2c-1,0.5-3.3-0.9-4.2-1.5
           c-2.3-1.6-5.8-7.6-6.4-9c-1.2-2.3,3.6-7.5,3.6-7.5s-3.4-1.9-6.9-4c-1.5-3.4-1-12.2,0.9-15.4c1.1-1.5,4.5-2.8,6.5-3.1
           c0.8-1.2,1.9-2.4,1.9-2.4l0.2-6.3c0,0,3.6-4.4,5.3-4.8c1.3-0.2,4.9,1.8,4.9,1.8l0.4,3.6c0,0-1.3-0.6-1.9-0.6
           c-4.6,0.3-12.2,9.2-12.6,12.6c-0.6,5.2,0.9,15.8,0.9,15.8s1.9,14.5,4.8,15.7c2.5,1.2,8-2.3,8-2.3S302.4,429.6,304.5,426.3z"/>
         <path class="st3" d="M339.3,214.4c-16.3-2.5-20.9,0.6-24.5,2.2c-0.1,1.6,1.9,5.1,1.9,5.1s8-7,23-2.6
           C339.7,217.9,339.4,215.5,339.3,214.4z"/>
-        <path class="st4" d="M193.8,7.9c4-3.8,19.4-2.6,25.7-2.6c7,0.2,22.4-1.2,25.7,2.7c-2.3,7.5-12,12.4-17.9,14.4
+        <path class="st3" d="M193.8,7.9c4-3.8,19.4-2.6,25.7-2.6c7,0.2,22.4-1.2,25.7,2.7c-2.3,7.5-12,12.4-17.9,14.4
           c-3.2,2.1-4.9,10.4-4.9,10.4l-5.9-0.1c0,0-1.5-8.4-4.9-10.4C207.4,20.8,196.7,16.2,193.8,7.9z"/>
         <path class="st3" d="M466.7,17.9c1.1-3.1,4.5-7.1,6.7-8.8c1.6-1.8,7.4-3.6,10.1-4.1c7.7-1.4,23.7-1.4,31.4,0
           c2.4,0.4,6.9,2.6,8.8,4.1c2.2,1.8,4.9,5.5,7.1,8.9C527.7,15.7,469.5,16.5,466.7,17.9z"/>
         <path class="st3" d="M390.8,228.1c0.2,1.1,0.4,2.5,0.6,3.1c9.9,6.2,20.6-1.1,20.6-1.1v-3.7C412,226.4,402.9,233.8,390.8,228.1z"/>
-        <path class="st5" d="M423.1,494.9c-0.9-20.9-5.2-72.5-4.1-97.6c-0.1-11.8,4.8-34.4,4.8-34.4l6.1-24.5c0,0,24.6,2.2,33.8-19.7
+        <path class="st3" d="M423.1,494.9c-0.9-20.9-5.2-72.5-4.1-97.6c-0.1-11.8,4.8-34.4,4.8-34.4l6.1-24.5c0,0,24.6,2.2,33.8-19.7
           c9.5-16.5,16.6-61.9,33.8-61.9c18.4,0,26.2,49.7,33.9,61.5c9.3,22.2,34,20.4,34,20.4s3.3,19,6.3,24.3c3.4,7.7,4.8,25.1,4.8,33.5
           c0.2,25.3-4.2,100.2-4.2,100.2s-11.1,2.1-20.1-0.3c-4.1-19.4-15.2-64.9-17.6-87.3c-0.2-13.3-0.5-18.3-1.6-25.1
           c-1.8-6.1-7.8-21-7.8-21s-22.7-101-27.5-100.7c-4.9-0.1-21.4,71.3-27.1,99.8c-1.3,5.6-6.9,14.5-7.8,20.6
           c-2.7,6.5-1.6,18.5-2.2,24.7c-1.9,22.2-17.6,87.3-17.6,87.3S436.6,498,423.1,494.9z"/>
         <path class="st3" d="M605.1,228.3c-0.2,1.1-0.4,2.5-0.6,3.1c-9.9,6.2-20.6-1.1-20.6-1.1v-3.7C583.9,226.6,593,233.9,605.1,228.3z"
           />
-        <path class="st5" d="M424.6,359.9c0,0-4.3,4-5.1,5.7c0.2,10.1-5.1,43.3-5.1,43.3s4.3-17.8,5.6-23.7
+        <path class="st3" d="M424.6,359.9c0,0-4.3,4-5.1,5.7c0.2,10.1-5.1,43.3-5.1,43.3s4.3-17.8,5.6-23.7
           C421,375.9,424.6,359.9,424.6,359.9z"/>
         <path class="st3" d="M166.9,487.8c0,0,7.8-77.5,11.3-103.7c1.1-7.2,3.9-21.5,5.3-28.6c4.9-19.2,12.1-56.4,15.2-75.7
           c1.3-7.8-0.3-17-2.3-22c-3.3-11.4-24.4-42.2-34.5-51.1c0.4-1.5,2.2-9.6,2.5-11.3c1.7,1.5,29.9,27.5,29.9,27.5s14.5,13.4,19.6,17.5
@@ -263,10 +292,10 @@ import Layout from "@/layouts/Layout.astro";
           c-1-2-0.1-6.9-0.9-9c-0.2-0.6-2.3-0.7-1.8-1C577.8,29.5,580.5,41.6,585.9,49.7z"/>
         <path class="st7" d="M584.8,48c0,0-4.5-7.2-6.9-8.4c-0.8-0.4-2.7-0.1-3.5-0.4c-1-0.3-2.9-1.6-3.6-2.4c-1.2-1.6-0.8-6.6-0.3-7.8
           C578.2,31.4,584.8,48,584.8,48z"/>
-        <path class="st5" d="M571,360.8c0,0,4.3,4,5.1,5.7c-0.2,10.1,5.1,43.3,5.1,43.3s-4.3-17.8-5.6-23.7
+        <path class="st3" d="M571,360.8c0,0,4.3,4,5.1,5.7c-0.2,10.1,5.1,43.3,5.1,43.3s-4.3-17.8-5.6-23.7
           C574.6,376.9,571,360.8,571,360.8z"/>
       </g>
-      <g class="tacos" id="grupo">
+      <g class="tacos cursor-pointer" id="grupo">
         <path class="st8" d="M141,390c3.8,0,11.6,8,12.6,12.6c0.8,8.3-2.4,30.3-5.7,31.5c-1.8,1.1-6.2-1.2-8-2.3c-3.2-2-7.4-8.6-8.8-12.1
           c-1.2-2.9-1.2-9.3-1.3-12.4c-0.1-3,1.1-8.3,3.6-11.6C135.2,394,138.3,390,141,390z"/>
         <path class="st8" d="M298.4,390c-3.8,0-11.6,8-12.6,12.6c-0.8,8.3,2.4,30.3,5.7,31.5c1.8,1.1,6.2-1.2,8-2.3c3.2-2,7.4-8.6,8.8-12.1
@@ -278,7 +307,7 @@ import Layout from "@/layouts/Layout.astro";
         <path class="st8" d="M137.1,396c0,0,7.3,2.6,8.5,7.1c0.4,3.7,0.5,10.9-0.3,14.5c-0.8,3.7-5.3,14.3-5.3,14.3"/>
         <path class="st8" d="M302.2,396c0,0-7.3,2.6-8.5,7.1c-0.4,3.7-0.5,10.9,0.3,14.5c0.8,3.7,5.3,14.3,5.3,14.3"/>
       </g>
-      <g class="laterales" id="grupo">
+      <g class="laterales cursor-pointer" id="grupo">
         <path class="st1" d="M245.1,222.7l0.1-86.6l11.1-4.9l16.3-78.1l4.9,7c0,0-6,5.3-5.6,18.4c-0.9,12.5,6.4,31.3,6.4,31.3
           s-4.6,38.1-4.9,50.9c-0.2,8.7,1.5,34.7,1.5,34.7L245.1,222.7z"/>
         <path class="st1" d="M194.9,222.7l-0.1-86.6l-11.1-4.9l-16.3-78.1l-4.9,7c-0.5,0.2,4.9,5.6,5.6,18.4c-1.1,15.8-6.4,31.3-6.4,31.3
@@ -296,7 +325,7 @@ import Layout from "@/layouts/Layout.astro";
         <path class="st1" d="M557.7,105.2c-5.1-2.7-10-5.5-14.3-8.4c0,0-3,38.2-10.8,47.6c-0.6,0.8-2.5,1.1-2.5,1.1l-32.3,0V171l53.6,0
           c-0.2-6.2,0-12.3,0.4-18.3C553.1,138.7,555.2,122.5,557.7,105.2z"/>
       </g>
-      <g class="piezasColor" id="grupo">
+      <g class="piezasColor cursor-pointer" id="grupo">
         <path class="st1" d="M325.5,213.6l-3.3-50.1l14.5-12.9c1.4,8.3,2.3,44.2,2.6,63.9C334.2,213.5,329.6,213.2,325.5,213.6z"/>
         <path class="st1" d="M114.6,213.6l3.4-50.1l-14.6-13c-1.4,8-2.3,44.1-2.6,64C105.9,213.5,110.5,213.2,114.6,213.6z"/>
         <path class="st1" d="M388.6,145.2L379,154c-0.4,13,0.3,25,2.9,35.8c2.3,12.6,5.2,25.4,8.9,38.3l2.1,0.9
@@ -310,7 +339,7 @@ import Layout from "@/layouts/Layout.astro";
         <path class="st1" d="M569.5,288.2l-14.1-7.9c2.1,17.9,3.7,41.4,4.1,57.8c3.4,0.5,7.3,0.5,11.6,0.2
           C571.7,324.4,570.8,303.3,569.5,288.2z"/>
       </g>
-      <g class="tiras" id="grupo">
+      <g class="tiras cursor-pointer" id="grupo">
         <path class="st1" d="M451.5,67.1l21.2,70.4l-5.4-1.4l-13-45.9C453.2,83.3,452,73.7,451.5,67.1z"/>
         <path class="st1" d="M544.3,67.1l-21.2,70.4l5.4-1.4l13-45.9C542.5,83.3,543.8,73.7,544.3,67.1z"/>
         <path class="st1" d="M319.5,131.1l14.1,65.5l-2.8,3.4l-9.4-45.7C321.1,149.1,320.1,135,319.5,131.1z"/>
@@ -324,7 +353,7 @@ import Layout from "@/layouts/Layout.astro";
         <polygon class="st1" points="269.3,49 252.9,126.5 239.7,133 239.3,171.9 234.2,168.8 234.6,129.2 248.9,122.2 265.5,42.7 	"/>
         <polygon class="st1" points="170.6,49.1 187.1,126.5 200.3,133 200.6,171.9 205.7,168.8 205.4,129.2 191.1,122.2 174.4,42.7 	"/>
       </g>
-      <g class="logosMangas" id="grupo">
+      <g class="logosMangas cursor-pointer" id="grupo">
         <path class="st1" d="M337.3,179.3l1.2,6.9c0,0,0,0,0,0.1c-0.1-3.7-0.2-7.4-0.3-10.7c-1.5,0.2-3.7,0.1-3.5,2.5l1.9,10.7
           c0.4,0.5,1.1,0.5,1.5-0.2l-1.6-9C336.7,178.5,336.8,178.5,337.3,179.3z M338.1,172.9c0-1-0.1-1.9-0.1-2.7c-3.4,0.6-3.1,0.9-4.7-8.6
           c1.9,0,3.4-0.5,4.2-1.3c-0.3-3.7-0.7-7.6-1.2-11.5c-0.1-0.6-0.2-1.2-0.3-1.8c-0.7-1-1.3-0.9-1.6,0.3l1.4,8.3c0.7,4-3.1,3.4-3.6,0.6
@@ -339,17 +368,17 @@ import Layout from "@/layouts/Layout.astro";
       </g>
     </svg>
 
-    <div class="flex relative lg:-top-[50vh] lg:left-[20vh] bottom-4 lg:bottom-0 max-md:m-auto gap-x-2 bg-white border-gray-500 border-2 rounded p-2 w-[300px] shadow-md lg:rotate-90">
-      <button class="bg-black size-4 border-gray-500 border-[1px] rounded-sm" value="#000000" id="color"></button>
-      <button class="bg-[#4f4f4f] size-4 border-gray-500 border-[1px] rounded-sm" value="#4f4f4f" id="color"></button>
-      <button class="size-4 bg-[#b8b8b8] border-gray-500 border-[1px] rounded-sm" value="#b8b8b8" id="color"></button>
-      <button class="size-4 bg-white border-gray-500 border-[1px] rounded-sm" value="#ffffff" id="color"></button>
-      <button class="size-4 bg-[#0000b6] border-gray-500 border-[1px] rounded-sm" value="#0000b6" id="color"></button>
-      <button class="size-4 bg-[#0091ff] border-gray-500 border-[1px] rounded-sm" value="#0091ff" id="color"></button>
-      <button class="size-4 bg-[#00ff06] border-gray-500 border-[1px] rounded-sm" value="#00ff06" id="color"></button>
-      <button class="size-4 bg-[#db001e] border-gray-500 border-[1px] rounded-sm" value="#db001e" id="color"></button>
-      <button class="size-4 bg-[#ff0000] border-gray-500 border-[1px] rounded-sm" value="#ff0000" id="color"></button>
-      <button class="size-4 bg-[#fc4b08] border-gray-500 border-[1px] rounded-sm" value="#ff9700" id="color"></button>
+    <div class="flex relative lg:-top-[60vh] lg:left-[20vh] lg:bottom-0 bottom-[25%]  max-md:m-auto gap-x-2 bg-white border-gray-500 border-2 rounded p-2 w-[300px] shadow-md lg:rotate-90">
+      <button class="bg-black size-4 border-gray-500 border-[1px] rounded-sm" value="#000000" id="color" title="Color Negro"></button>
+      <button class="bg-[#4f4f4f] size-4 border-gray-500 border-[1px] rounded-sm" value="#4f4f4f" id="color" title="Color Gris Oscuro"></button>
+      <button class="size-4 bg-[#b8b8b8] border-gray-500 border-[1px] rounded-sm" value="#b8b8b8" id="color" title="Color Gris Claro"></button>
+      <button class="size-4 bg-white border-gray-500 border-[1px] rounded-sm" value="#ffffff" id="color" title="Color Blanco"></button>
+      <button class="size-4 bg-[#0000b6] border-gray-500 border-[1px] rounded-sm" value="#0000b6" id="color" title="Color Azul nº 9"></button>
+      <button class="size-4 bg-[#0091ff] border-gray-500 border-[1px] rounded-sm" value="#0091ff" id="color" title="Color Azul Claro"></button>
+      <button class="size-4 bg-[#00ff06] border-gray-500 border-[1px] rounded-sm" value="#00ff06" id="color" title="Color Verde Fluorecente"></button>
+      <button class="size-4 bg-[#db001e] border-gray-500 border-[1px] rounded-sm" value="#db001e" id="color" title="Color Rojo"></button>
+      <button class="size-4 bg-[#ff0000] border-gray-500 border-[1px] rounded-sm" value="#ff0000" id="color" title="Color Rojo Fluorescente"></button>
+      <button class="size-4 bg-[#fc4b08] border-gray-500 border-[1px] rounded-sm" value="#fc4b08" id="color"></button>
       <button class="size-4 bg-[#e4ff00] border-gray-500 border-[1px] rounded-sm" value="#e4ff00" id="color"></button>
       <button class="size-4 bg-[#FF1493] border-gray-500 border-[1px] rounded-sm" value="#FF1493" id="color"></button>
     </div>
@@ -357,14 +386,15 @@ import Layout from "@/layouts/Layout.astro";
 </Layout>
 
 <script>
+
+  // Al hacer click en uno de los botones, memorizar el value en la variable color
   let color;
-  const colorClick = document.querySelector('.color')
-  colorClick.addEventListener('click', clickColor)
-  function clickColor(e){
-        color = e.target.value
-        return (color)
-    }
-    console.log(color);
+  const buttons = document.querySelectorAll('#color');
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      color = button.value;
+    });
+  });
 
   // Función para cambiar el fill de todos los paths en el grupo clicado
   function changeFill(event) {
