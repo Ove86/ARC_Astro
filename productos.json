@@ -57,7 +57,7 @@
                     "id": 6,
                     "nombre": "Assen",
                     "slug": "mono-a-medida-assen",
-                    "imagen": "catalogo/monos/lista/assen.webp",
+                    "imagen": "/catalogo/monos/lista/assen.webp",
                     "color":"#FF0000",
                     "precio": 650,
                     "colorea": "mono-assen-1pieza",
@@ -75,6 +75,7 @@
                             "imagen": "/catalogo/custom/lista/caz207.webp",
                             "color":"#FF0000",
                             "descripcion": "Cazadora a medida personalizada 207",
+                            "categoria": "cazadora",
                             "precio": 280
                         },
                         {
@@ -85,6 +86,7 @@
                             "imagen": "/catalogo/custom/lista/cazStreet.webp",
                             "color":"#00FF1B",
                             "descripcion": "Cazadora a medida personalizada Street",
+                            "categoria": "cazadora",
                             "precio": 280
                         },
                         {
@@ -95,6 +97,7 @@
                             "imagen": "/catalogo/custom/lista/caz210.webp",
                             "color":"#009EFF",
                             "descripcion": "Cazadora a medida personalizada 210",
+                            "categoria": "cazadora",
                             "precio": 280
                         },
                         {
@@ -105,6 +108,7 @@
                             "imagen": "/catalogo/custom/lista/cazClassic.webp",
                             "color":"#FF00F0",
                             "descripcion": "Cazadora a medida personalizada Classic",
+                            "categoria": "cazadora",
                             "precio": 280
                         },
                         {
@@ -115,6 +119,7 @@
                             "imagen": "/catalogo/custom/lista/caz214.webp",
                             "color":"#FF5D00",
                             "descripcion": "Cazadora a medida personalizada 214",
+                            "categoria": "cazadora",
                             "precio": 280
                         },
                         {
@@ -125,6 +130,7 @@
                             "imagen": "/catalogo/custom/lista/cazBultaco.webp",
                             "color":"#BBFF00",
                             "descripcion": "Cazadora a medida personalizada Bultaco",
+                            "categoria": "cazadora",
                             "precio": 280
                         }  
                     ],
@@ -137,6 +143,7 @@
                             "slug": "pantalon-a-medida-310",
                             "color": "#FF0000",
                             "descripcion": "Pantalón a medida personalizado 310",
+                            "categoria": "pantalon",
                             "precio": 150
                         },
                         {
@@ -147,6 +154,7 @@
                             "slug": "pantalon-a-medida-321",
                             "color": "#00FF1B",
                             "descripcion": "Pantalón a medida con cordones personalizado 321",
+                            "categoria": "pantalon",
                             "precio": 175
                         },
                         {
@@ -157,6 +165,7 @@
                             "slug": "pantalon-a-medida-327",
                             "color": "#009EFF",
                             "descripcion": "Pantalón a medida personalizado 327",
+                            "categoria": "pantalon",
                             "precio": 285
                         }
                     ],
@@ -169,6 +178,7 @@
                             "slug": "chaleco-a-medida-ocho",
                             "color": "#BBFF00",
                             "descripcion": "Chaleco a medida personalizado 8",
+                            "categoria": "chaleco",
                             "precio": 135
                         },
                         {
@@ -179,6 +189,7 @@
                             "slug": "chaleco-a-medida-32",
                             "color": "#FF5D00",
                             "descripcion": "Chaleco a medida personalizado 32",
+                            "categoria": "chaleco",
                             "precio": 110
                         },
                         {
@@ -189,6 +200,7 @@
                             "slug": "chaleco-a-medida-530",
                             "color": "#FF00F0",
                             "descripcion": "Chaleco a medida personalizado 530",
+                            "categoria": "chaleco",
                             "precio": 110
                         },
                         {
@@ -199,6 +211,7 @@
                             "slug": "chaleco-a-medida-cinco",
                             "color": "#009EFF",
                             "descripcion": "Chaleco a medida personalizado 5",
+                            "categoria": "chaleco",
                             "precio": 110
                         },
                         {
@@ -209,6 +222,7 @@
                             "slug": "chaleco-a-medida-tres",
                             "color": "#00FF1B",
                             "descripcion": "Chaleco a medida personalizado 3",
+                            "categoria": "chaleco",
                             "precio": 110
                         },
                         {
@@ -219,6 +233,7 @@
                             "slug": "chaleco-a-medida-cuatro",
                             "color": "#FF0000",
                             "descripcion": "Chaleco a medida personalizado 4",
+                            "categoria": "chaleco",
                             "precio": 110
                         },
                         {
@@ -229,6 +244,7 @@
                             "slug": "chaleco-a-medida-seis",
                             "color": "#BBFF00",
                             "descripcion": "Chaleco a medida personalizado 6",
+                            "categoria": "chaleco",
                             "precio": 110
                         }
                     ]

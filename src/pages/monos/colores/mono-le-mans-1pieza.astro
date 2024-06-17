@@ -2,8 +2,8 @@
 import Layout from "@/layouts/Layout.astro";
 ---
 
-<Layout title="Diseña tu mono Le Mans de 1 pieza" description="Mono a medida de 1 o 2 piezas totalmente personalizado." mainImage="">
-  <div class="bg-gray-200  w-full lg:h-full mt-14 md:mt-0 pb-12 lg:pb-0">
+<Layout title="Diseña tu mono Le Mans de 1 pieza" description="Mono a medida de 1 o 2 piezas totalmente personalizado." mainImage="catalogo/monos/lista/le-mans.webp">
+  <div class="bg-gray-200 max-md:h-[80vh] w-full lg:h-full mt-14 md:mt-0 pb-12 lg:pb-0">
     <nav class="flex bg-[--rojo] py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
@@ -34,7 +34,7 @@ import Layout from "@/layouts/Layout.astro";
     </nav>  
     <p class="text-center font-semibold text-lg lg:text-xl p-6">Selecciona <span class="text-[--rojo]">color</span> y luego <span class="text-[--rojo]">haz click</span> en la parte del mono.</p>
     <svg version="1.1" id="leMains" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 720 500" style="enable-background:new 0 0 720 500;" xml:space="preserve" class="max-md:w-[95vw] lg:h-[100vh] m-auto">
+	 viewBox="0 0 720 500" style="enable-background:new 0 0 720 500;" xml:space="preserve" class="w-full lg:h-[100vh] m-auto">
       <style type="text/css">
         .fondo{fill-rule:evenodd;clip-rule:evenodd;fill:#BABABA;}
         .st1{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;stroke:#828282;stroke-width:0.5;stroke-miterlimit:10;}
@@ -368,7 +368,7 @@ import Layout from "@/layouts/Layout.astro";
       </g>
     </svg>
 
-    <div class="flex relative lg:-top-[60vh] lg:left-[20vh] lg:bottom-0 bottom-[25%]  max-md:m-auto gap-x-2 bg-white border-gray-500 border-2 rounded p-2 w-[300px] shadow-md lg:rotate-90">
+    <div class="flex relative top-0 lg:-top-[400px] left-0 lg:-left-[40%] m-auto gap-x-2 bg-white border-gray-500 border-2 rounded p-2 w-[300px] shadow-md lg:rotate-90">
       <button class="bg-black size-4 border-gray-500 border-[1px] rounded-sm" value="#000000" id="color" title="Color Negro"></button>
       <button class="bg-[#4f4f4f] size-4 border-gray-500 border-[1px] rounded-sm" value="#4f4f4f" id="color" title="Color Gris Oscuro"></button>
       <button class="size-4 bg-[#b8b8b8] border-gray-500 border-[1px] rounded-sm" value="#b8b8b8" id="color" title="Color Gris Claro"></button>
