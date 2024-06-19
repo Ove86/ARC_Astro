@@ -1,0 +1,117 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Reverso from "@/icons/reverso.astro";
+import Viento from "@/icons/monos/viento.astro";
+import Cremallera from "@/icons/monos/cremallera.astro";
+import Espaldera from "@/icons/monos/espaldera.astro";
+import Elastico from "@/icons/monos/elastico.astro";
+import Costuras from "@/icons/monos/costuras.astro";
+import Velcro from "@/icons/monos/velcro.astro";
+
+export async function getStaticPaths(){
+  const response = await fetch("http://localhost:4321/productos.json")
+  const categorias = await response.json()  
+  const accesProd = categorias.catalogo[0].cordura[0].cazadoras
+  
+  return accesProd.map(accesorio => {
+    return {
+      params: {slug:accesorio.slug},
+      props: {precio:accesorio.precio,
+              nombre:accesorio.nombre,
+              imagen:accesorio.imagen,
+              descripcion:accesorio.descripcion
+             }
+    }
+  })
+}
+const {precio, nombre, descripcion, imagen} = Astro.props
+---
+
+<Layout title=`Cazadora de cordura ${nombre}` description={descripcion} mainImage={imagen}>
+    <nav class="flex bg-[--rojo] py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
+      <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+        <li class="inline-flex items-center">
+          <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
+            <svg class="w-3 h-3 me-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+              <path d="m19.707 9.293-2-2-7-7a1 1 0 0 0-1.414 0l-7 7-2 2a1 1 0 0 0 1.414 1.414L2 10.414V18a2 2 0 0 0 2 2h3a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h3a2 2 0 0 0 2-2v-7.586l.293.293a1 1 0 0 0 1.414-1.414Z"/>
+            </svg>
+            Inicio
+          </a>
+        </li>
+        <li>
+          <div class="flex items-center">
+            <svg class="rtl:rotate-180 w-3 h-3 text-gray-200 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+            </svg>
+            <a href="/ropa-cordura" class="ms-1 text-sm font-medium text-white hover:text-black md:ms-2">Cordura</a>
+          </div>
+        </li>      
+        <li aria-current="page">
+          <div class="flex items-center">
+            <svg class="rtl:rotate-180 w-3 h-3 text-gray-200 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+            </svg>
+            <span class="ms-1 text-sm text-black md:ms-2 font-semibold capitalize">{nombre}</span>
+          </div>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="flex flex-col lg:flex-row justify-center gap-8 py-8 items-center lg:items-stretch bg-gray-200">
+      <picture class="p-8 bg-gray-100 md:rounded shadow">
+        <button id="buttonReverso" class=" relative top-10 -right-60 md:-right-12 max-md:p-4">
+          <Reverso class="size-8 fill-[--rojo] hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+        </button>
+        <img src={imagen} alt={descripcion} class="max-h-[70vh]" id="imagenMono">      
+      </picture>
+      <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96">
+        <h1 class="text-gray-800 font-bold text-xl uppercase">{nombre}</h1>
+        <p class="text-gray-600 text-balance font-semibold">{descripcion}</p>
+        <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4">
+          <Costuras class="h-6 fill-[#444] ml-0" />
+          <div class="col-span-3 text-sm text-pretty">Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos.</div>
+          <Velcro class="row-start-2 h-6 fill-[#444] ml-0" />
+          <p class="col-span-3 row-start-2 text-sm text-pretty">Tensores dobles en brazos y cintura para un mejor ajuste.</p>
+          <Viento class="row-start-3 h-6 fill-[#444] ml-0" />
+          <p class="col-span-3 row-start-3 text-sm text-pretty">Entradas de aire en la zona pectoral y salida de aire en la espalda para una óptima circulación del flujo de aire.</p>
+          <Cremallera class="row-start-4 h-6 fill-[#444] ml-0" />
+          <p class="col-span-3 row-start-4 text-sm text-pretty">Cremallera en la cintura para poder acoplar al pantalón.</p>
+          <Elastico class="row-start-5 h-6 fill-[#444] ml-0" />
+          <p class="col-span-3 row-start-5 text-sm text-pretty">Forro térmico desmontable unido con cremallera de nylon.</p>
+          <Espaldera class="row-start-6 h-6 fill-[#444] stroke-[#444] ml-0" />
+          <div class="col-span-3 row-start-6 text-sm text-pretty">Protecciones semi-rígidas en hombros, codos y espalda.</div>
+        </div>
+        <p class="mt-8 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-[--rojo] font-semibold">{precio}€</span></p>
+      </div>
+    </div>
+</Layout>
+
+<script>
+  const boton = document.querySelector('#buttonReverso')
+    boton.addEventListener('click', function(){
+      var imagen = document.getElementById('imagenMono')
+      var src = imagen.src;
+
+            // Encontrar la posición de la última aparición de '.webp'
+            var indexWebp = src.lastIndexOf('.webp');
+
+            if (indexWebp !== -1) {
+                // Extraer la parte de la URL antes de '.webp'
+                var baseUrl = src.substring(0, indexWebp);
+
+                // Verificar si el carácter antes de '.webp' es un '2'
+                if (baseUrl.endsWith('2')) {
+                    // Eliminar el '2'
+                    baseUrl = baseUrl.slice(0, -1);
+                } else {
+                    // Añadir '2' antes de '.webp'
+                    baseUrl += '2';
+                }
+                // Construir la nueva URL
+                var newSrc = baseUrl + src.substring(indexWebp);
+
+                // Asignar la nueva URL a la imagen
+                imagen.src = newSrc;
+            }
+    })
+</script>

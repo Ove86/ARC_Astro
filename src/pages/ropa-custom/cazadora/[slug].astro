@@ -52,7 +52,7 @@ const {nombre, imagen, descripcion, precio} = Astro.props
           <svg class="rtl:rotate-180 w-3 h-3 text-gray-200 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
           </svg>
-          <span class="ms-1 text-sm text-black md:ms-2 font-semibold">{nombre}</span>
+          <span class="ms-1 text-sm text-black md:ms-2 font-semibold capitalize">{nombre}</span>
         </div>
       </li>
     </ol>
@@ -162,7 +162,5 @@ const {nombre, imagen, descripcion, precio} = Astro.props
         // Inicializar el precio total al cargar la página
         actualizarPrecioTotal();
   </script>
-
-
 
 </Layout>

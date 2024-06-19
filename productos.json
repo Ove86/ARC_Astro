@@ -272,7 +272,7 @@
             ],
             "cordura":[
                 {
-                    "Cazadoras":[
+                    "cazadoras":[
                         {
                             "id": 24,
                             "nombre": "Four",
@@ -281,6 +281,7 @@
                             "imagen": "/catalogo/cordura/lista/four.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
                             "color": "#FF5D00",
+                            "categoria": "cazadoras",
                             "precio": 159
                         },
                         {
@@ -291,6 +292,7 @@
                             "imagen": "/catalogo/cordura/lista/milan.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
                             "color": "#BBFF00",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -301,6 +303,7 @@
                             "imagen": "/catalogo/cordura/lista/fair-red.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
                             "color": "#FF00F0",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -311,6 +314,7 @@
                             "imagen": "/catalogo/cordura/lista/fair-fluor.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
                             "color": "#009EFF",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -321,6 +325,7 @@
                             "imagen": "/catalogo/cordura/lista/torento-red.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
                             "color": "#00FF1B",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -331,6 +336,7 @@
                             "imagen": "/catalogo/cordura/lista/torento-fluor.webp",
                             "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
                             "color": "#FF0000",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -341,6 +347,7 @@
                             "imagen": "/catalogo/cordura/lista/ridex-mujer-black.webp",
                             "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
                             "color": "#BBFF00",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -351,6 +358,7 @@
                             "imagen": "/catalogo/cordura/lista/ridex-mujer-fluor.webp",
                             "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
                             "color": "#FF5D00",
+                            "categoria": "cazadoras",
                             "precio": 125
                         },
                         {
@@ -361,10 +369,11 @@
                             "imagen": "/catalogo/cordura/lista/ridex-mujer-pink.webp",
                             "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
                             "color": "#FF00F0",
+                            "categoria": "cazadoras",
                             "precio": 125
                         }
                     ],
-                    "Pantalones":[
+                    "pantalones":[
                         {
                             "id": 33,
                             "nombre": "trob",
@@ -373,6 +382,7 @@
                             "imagen": "/catalogo/cordura/lista/trob.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
                             "color": "#009EFF",
+                            "categoria": "pantalones",
                             "precio": 95
                         },
                         {
@@ -383,6 +393,7 @@
                             "imagen": "/catalogo/cordura/lista/corline.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
                             "color": "#00FF1B",
+                            "categoria": "pantalones",
                             "precio": 60
                         },
                         {
@@ -393,10 +404,11 @@
                             "imagen": "/catalogo/cordura/lista/pancor.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
                             "color": "#FF0000",
+                            "categoria": "pantalones",
                             "precio": 60
                         }
                     ],
-                    "Verano":[
+                    "verano":[
                         {
                             "id": 36,
                             "nombre": "darko black",
@@ -405,6 +417,7 @@
                             "imagen": "/catalogo/cordura/lista/darkoBlack.webp",
                             "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
                             "color": "#BBFF00",
+                            "categoria": "verano",
                             "precio": 95
                         },
                         {
@@ -415,6 +428,7 @@
                             "imagen": "/catalogo/cordura/lista/darkoFluor.webp",
                             "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
                             "color": "#FF5D00",
+                            "categoria": "verano",
                             "precio": 95
                         }
                     ]

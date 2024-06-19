@@ -4,9 +4,9 @@ import Layout from "../layouts/Layout.astro"
 
 const response = await fetch("http://localhost:4321/productos.json")
 const categorias = await response.json()
-const cazadoras = categorias.catalogo[0].cordura[0].Cazadoras
-const pantalones = categorias.catalogo[0].cordura[0].Pantalones
-const verano = categorias.catalogo[0].cordura[0].Verano
+const cazadoras = categorias.catalogo[0].cordura[0].cazadoras
+const pantalones = categorias.catalogo[0].cordura[0].pantalones
+const verano = categorias.catalogo[0].cordura[0].verano
 ---
 
 <Layout title="Ropa de cordura" description="Cazadoras y pantalones de cordura impermeables y con protecciones homologadas." mainImage="catalogo/cordura/lista/four.webp">
