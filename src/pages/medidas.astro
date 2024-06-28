@@ -2,30 +2,11 @@
 import FlechaArriba from "@/icons/flecha_arriba.astro";
 import Layout from "@/layouts/Layout.astro";
 ---
-
 <Layout title="¿Qué medidas debo tomarme?" description="Qué medidas necesitamos tomarnos para la fabricación de ropa motera" mainImage="medidas/hojaMedidas.webp">
-  <div class="flex flex-col lg:flex-row bg-gray-100 justify-between">
-    <main class="md:px-8 flex flex-col gap-4 pb-10 m-auto" id="#top">
-      <h1 class="text-3xl font-bold text-center text-gray-900 p-4 max-sm:pt-20">¿Qué <span class="text-[--rojo]">medidas</span> debo tomarme?</h1>
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso1.webp" alt="Paso 1 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso2.webp" alt="Paso 2 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso3.webp" alt="Paso 3 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso4.webp" alt="Paso 4 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso5.webp" alt="Paso 5 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso6.webp" alt="Paso 6 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso7.webp" alt="Paso 7 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso8.webp" alt="Paso 8 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso9.webp" alt="Paso 9 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso10.webp" alt="Paso 10 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso11.webp" alt="Paso 11 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso12.webp" alt="Paso 12 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso13.webp" alt="Paso 13 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso14.webp" alt="Paso 14 para tomarse medidas" />          
-    </main>
-    
+  <div class="flex flex-col-reverse lg:flex-row-reverse bg-gray-100 justify-between">
     <aside class="lg:w-[300px] bg-[#444] px-8 pt-8 lg:pt-0 pb-12">
       <div class="lg:fixed m-auto flex justify-center">
-        <form class="relative lg:-top-[23px]">
+        <form class="relative lg:-top-[23px]" id="form-medidas">
           <h3 class="lg:text-[#111] text-white pb-3 font-semibold ">Escribe tus medidas:</h3>
           <div class="grid grid-cols-2 gap-3 text-center">
             <div class="flex gap-2 text-white">
@@ -88,7 +69,6 @@ import Layout from "@/layouts/Layout.astro";
               <label for="altura" class="text-sm">Altura: </label>
               <input type="number" id="altura" name="altura" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm" required/>
             </div>
-          </div>
 
             <div class="grid mt-6 w-60">
               <label class="text-white text-sm">Elige tu tipo de prenda:</label>
@@ -98,19 +78,41 @@ import Layout from "@/layouts/Layout.astro";
                   <option value="Cazadora">Cazadora de piel</option>
                   <option value="Pantalon">Pantalón de piel</option>
                   <option value="Chaleco">Chaleco de piel</option>
-                  <option value="Ropa-Vaquera">Ropa Vaquera</option>
+                  <option value="Ropa Vaquera">Ropa Vaquera</option>
               </select>
               <label class="text-white mt-2 text-sm">Elige el modelo:</label>
               <select>
               </select>
             </div>
-            <button type="submit" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Descargar formulario</button>
-        </form>
-      </div>      
-    </aside>
+            <button type="submit" id="submit-button" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Descargar formulario</button>
+          </form>
+        </div>      
+      </aside>
+    <main class="md:px-8 flex flex-col gap-4 pb-10 m-auto" id="#top">
+      <h1 class="text-3xl font-bold text-center text-gray-900 p-4 max-sm:pt-20">¿Qué <span class="text-[--rojo]">medidas</span> debo tomarme?</h1>
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso1.webp" alt="Paso 1 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso2.webp" alt="Paso 2 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso3.webp" alt="Paso 3 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso4.webp" alt="Paso 4 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso5.webp" alt="Paso 5 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso6.webp" alt="Paso 6 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso7.webp" alt="Paso 7 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso8.webp" alt="Paso 8 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso9.webp" alt="Paso 9 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso10.webp" alt="Paso 10 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso11.webp" alt="Paso 11 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso12.webp" alt="Paso 12 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso13.webp" alt="Paso 13 para tomarse medidas" />
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso14.webp" alt="Paso 14 para tomarse medidas" />  
+    </main>
+  <div class="modal-overlay">
+    <div class="modal-content">
+      
+    </div>
   </div>
   <a href="#top" class="size-8 bg-[--rojo] hover:bg-red-500 text-white fixed max-md:top-20 lg:bottom-20 lg:left-6 right-4 lg:right-0 rounded-lg shadow-md opacity-50 lg:opacity-100" id="boton"><FlechaArriba class="size-8 fill-white stroke-white m-auto" /></a>        
 </Layout>
+
 
 <style>
   html{
@@ -138,5 +140,68 @@ import Layout from "@/layouts/Layout.astro";
       animation-range: entry 25% cover 30%;
       animation-fill-mode: both;
   }
-  
+
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100dvh;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .modal-content {
+    height: 500px;
+    width: 50%;
+    background: white;
+    padding: 2rem;
+  }
 </style>
+
+<script>
+
+  document.getElementById('form-medidas').addEventListener('submit', async  (event) => {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+    const data = Object.fromEntries(formData);
+    console.log(data);
+    // Mostar data en un modal
+    const modalCapa = document.querySelector('.modal-overlay');
+    modalCapa.style.display = 'flex';
+    const modalContent = document.querySelector('.modal-content');
+
+    modalContent.innerHTML = `
+    <div class="">
+      <h2 class="text-2xl font-semibold text-gray-900">Datos del Formulario</h2>
+      <p class="font-semibold text-gray-900">Paso 1: <span class="text-[--rojo]">${data.paso1} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 2: <span class="text-[--rojo]">${data.paso2} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 3: <span class="text-[--rojo]">${data.paso3} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 4: <span class="text-[--rojo]">${data.paso4} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 5: <span class="text-[--rojo]">${data.paso5} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 6: <span class="text-[--rojo]">${data.paso6} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 7: <span class="text-[--rojo]">${data.paso7} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 8: <span class="text-[--rojo]">${data.paso8} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 9: <span class="text-[--rojo]">${data.paso9} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 10: <span class="text-[--rojo]">${data.paso10} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 11: <span class="text-[--rojo]">${data.paso11} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 12: <span class="text-[--rojo]">${data.paso12} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 13: <span class="text-[--rojo]">${data.paso13} cm.</span></p>
+      <p class="font-semibold text-gray-900">Paso 14: <span class="text-[--rojo]">${data.paso14} cm.</span></p>
+      <p class="font-semibold text-gray-900">Altura: <span class="text-[--rojo]">${data.altura} cm.</span></p>
+    </div>´
+    <button id="submit-button" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Descargar</button>
+    <button id="imprimir" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Imprimir</button>
+      <button id="close" class="fixed top-[5rem] right-[28%] text-white font-semibold mt-6 bg-[--rojo] hover:bg-gray-700 rounded-full size-6 p-2 flex justify-center items-center mt-0 transition-color">X</button>
+      
+    `
+    
+
+    // Cerrar modal
+    const closeButton = document.getElementById('close');
+    closeButton.addEventListener('click', () => {
+      modalCapa.style.display = 'none';
+    });
+  });
+</script>
