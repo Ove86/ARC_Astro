@@ -3,113 +3,112 @@ import FlechaArriba from "@/icons/flecha_arriba.astro";
 import Layout from "@/layouts/Layout.astro";
 ---
 <Layout title="¿Qué medidas debo tomarme?" description="Qué medidas necesitamos tomarnos para la fabricación de ropa motera" mainImage="medidas/hojaMedidas.webp">
-  <div class="flex flex-col-reverse lg:flex-row-reverse bg-gray-100 justify-between">
-    <aside class="lg:w-[300px] bg-[#444] px-8 pt-8 lg:pt-0 pb-12">
-      <div class="lg:fixed m-auto flex justify-center">
-        <form class="relative lg:-top-[23px]" id="form-medidas">
-          <h3 class="lg:text-[#111] text-white pb-3 font-semibold ">Escribe tus medidas:</h3>
-          <div class="grid grid-cols-2 gap-3 text-center">
-            <div class="flex gap-2 text-white">
-              <label for="paso1" class="text-sm">Paso 1:</label>
-              <input type="number" id="paso1" name="paso1" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso2" class="text-sm">Paso 2:</label>
-              <input  type="number" id="paso2" name="paso2" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso3" class="text-sm">Paso 3:</label>
-              <input type="number" id="paso3" name="paso3" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso4" class="text-sm">Paso 4:</label>
-              <input type="number" id="paso4" name="paso4" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso5" class="text-sm">Paso 5:</label>
-              <input type="number" id="paso5" name="paso5" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso6" class="text-sm">Paso 6:</label>
-              <input type="number" id="paso6" name="paso6" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso7" class="text-sm">Paso 7: </label>
-              <input type="number" id="paso7" name="paso7" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso8" class="text-sm">Paso 8: </label>
-              <input type="number" id="paso8" name="paso8" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso9" class="text-sm">Paso 9: </label>
-              <input type="number" id="paso9" name="paso9" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso10" class="text-sm">Paso 10: </label>
-              <input type="number" id="paso10" name="paso10" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso11" class="text-sm">Paso 11: </label>
-              <input type="number" id="paso11" name="paso11" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso12" class="text-sm">Paso 12: </label>
-              <input type="number" id="paso12" name="paso12" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso13" class="text-sm">Paso 13: </label>
-              <input type="number" id="paso13" name="paso13" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="paso14" class="text-sm">Paso 14: </label>
-              <input type="number" id="paso14" name="paso14" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm"/>
-            </div>
-            <div class="flex gap-2 text-white">
-              <label for="altura" class="text-sm">Altura: </label>
-              <input type="number" id="altura" name="altura" max="250" placeholder="Cm" class="w-12 h-6 text-gray-800 text-center text-sm" required/>
-            </div>
-
-            <div class="grid mt-6 w-60">
-              <label class="text-white text-sm">Elige tu tipo de prenda:</label>
-              <select>
-                  <option value="">Selecciona una opción</option>
-                  <option value="Mono">Mono</option>
-                  <option value="Cazadora">Cazadora de piel</option>
-                  <option value="Pantalon">Pantalón de piel</option>
-                  <option value="Chaleco">Chaleco de piel</option>
-                  <option value="Ropa Vaquera">Ropa Vaquera</option>
-              </select>
-              <label class="text-white mt-2 text-sm">Elige el modelo:</label>
-              <select>
-              </select>
-            </div>
-            <button type="submit" id="submit-button" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Descargar formulario</button>
-          </form>
-        </div>      
-      </aside>
-    <main class="md:px-8 flex flex-col gap-4 pb-10 m-auto" id="#top">
+  <div class="bg-white h-full w-full">
+    <main class="md:px-8 flex flex-col gap-4 pb-10 m-auto max-w-4xl" id="#top">
       <h1 class="text-3xl font-bold text-center text-gray-900 p-4 max-sm:pt-20">¿Qué <span class="text-[--rojo]">medidas</span> debo tomarme?</h1>
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso1.webp" alt="Paso 1 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 1: </label>
+        <input id="input1" type="number" placeholder="36" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div>   
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso2.webp" alt="Paso 2 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 2: </label>
+        <input id="input2" type="number" placeholder="47" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div>   
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso3.webp" alt="Paso 3 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 3: </label>
+        <input id="input3" type="number" placeholder="96" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div>  
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso4.webp" alt="Paso 4 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 4: </label>
+        <input id="input4" type="number" placeholder="80" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso5.webp" alt="Paso 5 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 5: </label>
+        <input id="input5" type="number" placeholder="97" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso6.webp" alt="Paso 6 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 6: </label>
+        <input id="input6" type="number" placeholder="57" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso7.webp" alt="Paso 7 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 7: </label>
+        <input id="input7" type="number" placeholder="28" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso8.webp" alt="Paso 8 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 8: </label>
+        <input id="input8" type="number" placeholder="18" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso9.webp" alt="Paso 9 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 9: </label>
+        <input id="input9" type="number" placeholder="39" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso10.webp" alt="Paso 10 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 10: </label>
+        <input id="input10" type="number" placeholder="51" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso11.webp" alt="Paso 11 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 11: </label>
+        <input id="input11" type="number" placeholder="37" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso12.webp" alt="Paso 12 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 12: </label>
+        <input id="input12" type="number" placeholder="56" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso13.webp" alt="Paso 13 para tomarse medidas" />
-      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso14.webp" alt="Paso 14 para tomarse medidas" />  
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 13: </label>
+        <input id="input13" type="number" placeholder="38" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div> 
+      <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso14.webp" alt="Paso 14 para tomarse medidas" />
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Paso 14: </label>
+        <input id="input14" type="number" placeholder="96" min="20" max="200" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" />
+        <label class="text-gray-900">cm</label>
+      </div>
+      <div class="flex gap-4 justify-center">
+        <label class="text-gray-900 font-semibold">Altura: </label>
+        <input id="inputAltura" type="number" placeholder="96" min="20" max="220" maxlength="2" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" required/>
+        <label class="text-gray-900">cm</label>
+      </div>
+      <button type="button" class="w-full text-white bg-[--rojo] hover:bg-red-500 font-medium rounded-lg text-sm px-5 py-2.5 text-center" id="btnResumen">Resumen de tus medidas</button>   
     </main>
-  <div class="modal-overlay">
-    <div class="modal-content">
-      
+    <div class="modal-overlay fixed top-0 mt-16 md:mt-0 w-full h-full bg-black bg-opacity-70 hidden justify-center items-center">
+      <div class="modal-content w-[80%] md:w-[65%] lg:[w-50%] bg-white rounded-lg p-4">             
+        <div class="flex justify-between" id="modal-resumen">
+          <div id="options" class="flex flex-col relative top-0 -right-10 gap-4 z-20">
+            <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="close">X</button>          
+            <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="btnImprimir"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M18 7H6V3h12zm0 5.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zm2 2H6v-4H2v-6q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v6h-4z"/></svg></button>
+            <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="btnDescargar"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M4 22v-2h16v2zm8-4L5 9h4V2h6v7h4z"/></svg></button>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
+
   <a href="#top" class="size-8 bg-[--rojo] hover:bg-red-500 text-white fixed max-md:top-20 lg:bottom-20 lg:left-6 right-4 lg:right-0 rounded-lg shadow-md opacity-50 lg:opacity-100" id="boton"><FlechaArriba class="size-8 fill-white stroke-white m-auto" /></a>        
 </Layout>
 
@@ -140,68 +139,88 @@ import Layout from "@/layouts/Layout.astro";
       animation-range: entry 25% cover 30%;
       animation-fill-mode: both;
   }
-
-  .modal-overlay {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    height: 100dvh;
-    background: rgba(0, 0, 0, 0.5);
-    display: none;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .modal-content {
-    height: 500px;
-    width: 50%;
-    background: white;
-    padding: 2rem;
-  }
 </style>
 
 <script>
-
-  document.getElementById('form-medidas').addEventListener('submit', async  (event) => {
-    event.preventDefault();
-    const formData = new FormData(event.target);
-    const data = Object.fromEntries(formData);
-    console.log(data);
-    // Mostar data en un modal
-    const modalCapa = document.querySelector('.modal-overlay');
-    modalCapa.style.display = 'flex';
-    const modalContent = document.querySelector('.modal-content');
-
-    modalContent.innerHTML = `
-    <div class="">
-      <h2 class="text-2xl font-semibold text-gray-900">Datos del Formulario</h2>
-      <p class="font-semibold text-gray-900">Paso 1: <span class="text-[--rojo]">${data.paso1} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 2: <span class="text-[--rojo]">${data.paso2} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 3: <span class="text-[--rojo]">${data.paso3} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 4: <span class="text-[--rojo]">${data.paso4} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 5: <span class="text-[--rojo]">${data.paso5} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 6: <span class="text-[--rojo]">${data.paso6} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 7: <span class="text-[--rojo]">${data.paso7} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 8: <span class="text-[--rojo]">${data.paso8} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 9: <span class="text-[--rojo]">${data.paso9} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 10: <span class="text-[--rojo]">${data.paso10} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 11: <span class="text-[--rojo]">${data.paso11} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 12: <span class="text-[--rojo]">${data.paso12} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 13: <span class="text-[--rojo]">${data.paso13} cm.</span></p>
-      <p class="font-semibold text-gray-900">Paso 14: <span class="text-[--rojo]">${data.paso14} cm.</span></p>
-      <p class="font-semibold text-gray-900">Altura: <span class="text-[--rojo]">${data.altura} cm.</span></p>
-    </div>´
-    <button id="submit-button" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Descargar</button>
-    <button id="imprimir" class="px-4 py-2 bg-[--rojo] mt-2 text-white hover:bg-red-900">Imprimir</button>
-      <button id="close" class="fixed top-[5rem] right-[28%] text-white font-semibold mt-6 bg-[--rojo] hover:bg-gray-700 rounded-full size-6 p-2 flex justify-center items-center mt-0 transition-color">X</button>
-      
-    `
-    
-
-    // Cerrar modal
-    const closeButton = document.getElementById('close');
-    closeButton.addEventListener('click', () => {
-      modalCapa.style.display = 'none';
-    });
+  // Al hacer click en el boton #btnResumen, mostrar el modal
+  const btnResumen = document.getElementById('btnResumen');
+  btnResumen.addEventListener('click', () => {
+    const modalOverlay = document.querySelector('.modal-overlay');
+    modalOverlay.style.display = 'flex';
   });
+
+  // Mostrar el value de los inputs en el modal
+  const input1 = document.getElementById('input1');
+  const input2 = document.getElementById('input2');
+  const input3 = document.getElementById('input3');
+  const input4 = document.getElementById('input4');
+  const input5 = document.getElementById('input5');
+  const input6 = document.getElementById('input6');
+  const input7 = document.getElementById('input7');
+  const input8 = document.getElementById('input8');
+  const input9 = document.getElementById('input9');
+  const input10 = document.getElementById('input10');
+  const input11 = document.getElementById('input11');
+  const input12 = document.getElementById('input12');
+  const input13 = document.getElementById('input13');
+  const input14 = document.getElementById('input14');
+  const inputAltura = document.getElementById('inputAltura');
+  const modalResumen = document.getElementById('modal-resumen');
+
+
+  btnResumen.addEventListener('click', () => {
+    const valueInput1 = input1.value;
+    const valueInput2 = input2.value;
+    const valueInput3 = input3.value;
+    const valueInput4 = input4.value;
+    const valueInput5 = input5.value;
+    const valueInput6 = input6.value;
+    const valueInput7 = input7.value;
+    const valueInput8 = input8.value;
+    const valueInput9 = input9.value;
+    const valueInput10 = input10.value;
+    const valueInput11 = input11.value;
+    const valueInput12 = input12.value;
+    const valueInput13 = input13.value;
+    const valueInput14 = input14.value;
+    const valueInputAltura = inputAltura.value;
+    modalResumen.innerHTML = `
+    <div class="flex flex-col">
+      <h1 class="text-2xl font-bold text-center text-gray-900"><span class="text-[--rojo]">Resumen</span> de tus medidas</h1>
+      <p class="text-gray-900 font-semibold text-sm mt-4">- Ancho de espalda de hombro a hombro:<span class="text-gray-500"> ${valueInput1} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Largo de cuello a cintura:<span class="text-gray-500"> ${valueInput2} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno de pecho por debajo de las axilas:<span class="text-gray-500"> ${valueInput3} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno de cintura:<span class="text-gray-500"> ${valueInput4} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno de cadera:<span class="text-gray-500"> ${valueInput5} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Largo desde final del hombro a muñeca:<span class="text-gray-500"> ${valueInput6} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno brazo:<span class="text-gray-500"> ${valueInput7} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno muñeca:<span class="text-gray-500"> ${valueInput8} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno cuello: <span class="text-gray-500"> ${valueInput9} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Largo de cintura a rodilla:<span class="text-gray-500"> ${valueInput10} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Largo de rodilla a tobillo: <span class="text-gray-500">${valueInput11} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno muslo: <span class="text-gray-500">${valueInput12} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Contorno gemelo: <span class="text-gray-500">${valueInput13} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Largo de ombligo a cintura: <span class="text-gray-500">${valueInput14} cm.</span></p>
+      <p class="text-gray-900 font-semibold text-sm">- Altura: <span class="text-gray-500">${valueInputAltura} cm.</span></p>
+    </div>
+    <div id="options" class="flex flex-col gap-4 z-20">
+      <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="close">X</button>          
+      <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="btnImprimir"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M18 7H6V3h12zm0 5.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zm2 2H6v-4H2v-6q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v6h-4z"/></svg></button>
+      <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="btnDescargar"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M4 22v-2h16v2zm8-4L5 9h4V2h6v7h4z"/></svg></button>
+    </div>
+    `;
+    // Al hacer click en el boton #close, ocultar el modal
+    const close = document.getElementById('close');
+    close.addEventListener('click', () => {
+      const modalOverlay = document.querySelector('.modal-overlay');
+      modalOverlay.style.display = 'none';
+    });
+    //HACER UN print() con el contenido de .modal-resumen en una sola página
+  });
+
+    //HACER UN download() con el contenido de .modal-resumen en una página
+
+
+
+  
 </script>
