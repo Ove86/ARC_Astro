@@ -1,0 +1,23 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+env:
+  NODE_ENV: production
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: run deploy command
+        uses: appleboy/ssh-action@v0.1.7
+        with:
+          host: 51.91.99.149
+          username: ubuntu
+          key: ${{ secrets.KEY }}
+          port: 22
+          script: /home/ubuntu/arc/deploy.sh
