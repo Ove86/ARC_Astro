@@ -7,11 +7,10 @@ import Espaldera from "@/icons/monos/espaldera.astro";
 import Elastico from "@/icons/monos/elastico.astro";
 import Costuras from "@/icons/monos/costuras.astro";
 import Velcro from "@/icons/monos/velcro.astro";
+import productos from "@/components/productos.json";
 
 export async function getStaticPaths(){
-  const response = await fetch("http://localhost:4321/productos.json")
-  const categorias = await response.json()  
-  const accesProd = categorias.catalogo[0].cordura[0].pantalones
+  const accesProd = productos.catalogo[0].cordura[0].pantalones
   
   return accesProd.map(accesorio => {
     return {

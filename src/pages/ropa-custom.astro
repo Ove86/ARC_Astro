@@ -1,12 +1,11 @@
 ---
 import ListadoCustom from "@/components/ListadoCustom.astro"
 import Layout from "../layouts/Layout.astro"
+import productos from "@/components/productos.json"
 
-const response = await fetch("http://localhost:4321/productos.json")
-const categorias = await response.json()
-const cazadoras = categorias.catalogo[0].custom[0].Cazadoras
-const pantalones = categorias.catalogo[0].custom[0].Pantalones
-const chalecos = categorias.catalogo[0].custom[0].Chalecos
+const cazadoras = productos.catalogo[0].custom[0].Cazadoras
+const pantalones = productos.catalogo[0].custom[0].Pantalones
+const chalecos = productos.catalogo[0].custom[0].Chalecos
 ---
 
 <Layout title="Ropa Custom a medida" description="Cazadoras, chalecos, pantalones de piel a medida y totalmente personalizado." mainImage="catalogo/custom/lista/cazStreet.webp">

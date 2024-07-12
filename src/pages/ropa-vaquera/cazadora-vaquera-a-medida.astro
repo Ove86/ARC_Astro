@@ -1,16 +1,14 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import Reverso from "@/icons/reverso.astro";
-import Piel from "@/icons/monos/piel.astro";
 import Hilo from "@/icons/monos/hilo.astro";
 import Cremallera from "@/icons/monos/cremallera.astro";
 import Espaldera from "@/icons/monos/espaldera.astro";
 import Elastico from "@/icons/monos/elastico.astro";
 import Costuras from "@/icons/monos/costuras.astro";
+import productos from "@/components/productos.json"
 
-const response = await fetch("http://localhost:4321/productos.json")
-const categorias = await response.json()
-const producto = categorias.catalogo[0].vaquero[1]
+const producto = productos.catalogo[0].vaquero[1]
 const {nombre, imagen, descripcion,precio} = producto
 ---
 

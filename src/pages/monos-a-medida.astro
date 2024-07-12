@@ -1,12 +1,9 @@
 ---
 import ListadoMonos from "@/components/ListadoMonos.astro"
 import Layout from "../layouts/Layout.astro"
+import productos from "@/components/productos.json"
 
-const response = await fetch("http://localhost:4321/productos.json")
-const categorias = await response.json()
-const monos = categorias.catalogo[0].monos
-
-
+const monos = productos.catalogo[0].monos
 ---
 
 <Layout title="Monos a medida totalmente personalizados" description="Monos a medida de 1 o 2 piezas totalmente personalizados." mainImage="catalogo/monos/lista/sepang.webp">

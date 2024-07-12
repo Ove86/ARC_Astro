@@ -1,16 +1,15 @@
 ---
 import ListadoVaquero from "@/components/ListadoVaqueros.astro"
 import Layout from "../layouts/Layout.astro"
+import productos from "@/components/productos.json"
 
-const response = await fetch("http://localhost:4321/productos.json")
-const categorias = await response.json()
-const productos = categorias.catalogo[0].vaquero
+const producto = productos.catalogo[0].vaquero
 ---
 
 <Layout title="Ropa Vaquera para moto a medida" description='Cazadoras y pantalones vaqueros con kevlar y protecciones homologadas' mainImage="catalogo/vaquero/lista/cazVaq.webp">
   <div class="top-0 z-[-2] bg-dibujosAzul bg-repeat">
     <main class="grid max-md:grid-rows-2 lg:grid-cols-2 gap-4 items-center pt-20 lg:pt-20s">
-      { productos.map((producto) =>{
+      { producto.map((producto) =>{
           return <ListadoVaquero producto={producto}/>       
         }) 
       }

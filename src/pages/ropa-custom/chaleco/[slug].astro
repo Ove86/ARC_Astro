@@ -3,13 +3,11 @@ import Layout from "@/layouts/Layout.astro";
 import Piel from "@/icons/monos/piel.astro";
 import Hilo from "@/icons/monos/hilo.astro";
 import Cremallera from "@/icons/monos/cremallera.astro";
-import Espaldera from "@/icons/monos/espaldera.astro";
 import Costuras from "@/icons/monos/costuras.astro";
+import productos from "@/components/productos.json"
 
-export async function getStaticPaths(){
-  const response = await fetch("http://localhost:4321/productos.json")
-  const categorias = await response.json()  
-  const chalecos = categorias.catalogo[0].custom[0].Chalecos
+export async function getStaticPaths(){ 
+  const chalecos = productos.catalogo[0].custom[0].Chalecos
   
   return chalecos.map(chaleco => {
     return {

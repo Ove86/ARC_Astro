@@ -1,9 +1,9 @@
 ---
 import Layout from "@/layouts/Layout.astro";
-export async function getStaticPaths(){
-  const response = await fetch("http://localhost:4321/productos.json")
-  const categorias = await response.json()  
-  const guantesProd = categorias.catalogo[0].guantes
+import productos from "@/components/productos.json"
+
+export async function getStaticPaths(){ 
+  const guantesProd = productos.catalogo[0].guantes
   
   
   return guantesProd.map(guante => {

@@ -1,10 +1,9 @@
 ---
 import ListadoAccesorios from "@/components/ListadoAccesorios.astro"
 import Layout from "../layouts/Layout.astro"
+import productos from "@/components/productos.json"
 
-const response = await fetch("http://localhost:4321/productos.json")
-const categorias = await response.json()
-const accesorios = categorias.catalogo[0].accesorios
+const accesorios = productos.catalogo[0].accesorios
 ---
 
 <Layout title="Accesorios para el motorista" description="Protecciones, deslizaderas, sotomonos, ropa térmica, ..." mainImage="catalogo/accesorios/lista/sotomono.webp">
