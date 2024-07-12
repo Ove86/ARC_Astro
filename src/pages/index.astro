@@ -5,25 +5,25 @@ import emailjs from '@emailjs/browser';
 
 if (Astro.request.method === 'POST') {
   try {
-    const form = await Astro.request.formData()
-    
+    const form = await Astro.request.formData()    
     const name = form.get('name')
     const email = form.get('email')
     const phone = form.get('phone')
     const message = form.get('message')
-    const serviceID = import.meta.env.PUBLIC_SERVICE_ID
-    const templateID = import.meta.env.PUBLIC_TEMPLATE_ID
-    const publicKey = import.meta.env.PUBLIC_PUBLIC_KEY
+    const serviceID = import.meta.env.SECRET_serviceID
+    const templateID = import.meta.env.SECRET_templateID
     const params = {
       name: name,
       email: email,
       phone: phone,
       message: message
     }
-    
-    emailjs.send(serviceID, templateID, params, publicKey)
+
+    emailjs.send(serviceID, templateID, params)
     console.log('Enviado');
-    
+
+    Astro.redirect('/#reparacion')
+
   } catch (error) {
     console.error(error);
   }
@@ -76,7 +76,7 @@ if (Astro.request.method === 'POST') {
             <CardIndex 
               titulo='Presupuesto sin compromiso'
               posicion='lg:row-span-2'
-              descripcion='Si tu prenda ha quedado dañada o has cambiado de talla, desde ARC podemos ver la posibilidad de ajustarla o repararla. Es de suma importancia viajar siempre con un equipo que pueda garantizar tu máxima seguridad. Un traje dañado puede poner en riesgo tu salud. Utilice nuestro formulario de reparación a continuación para obtener un presupuesto gratuito y sin compromisos.' 
+              descripcion='Si tu prenda ha quedado dañada o has cambiado de talla, desde ARC podemos ver la posibilidad de ajustarla o repararla. Es de suma importancia viajar siempre con un equipo que pueda garantizar tu máxima seguridad. Un traje dañado puede poner en riesgo tu salud. Utilice nuestro formulario de reparación a continuación para obtener un presupuesto gratuito y sin compromiso.' 
             />
             <div class="bg-[#222] rounded shadow-md shadow-black p-6 max-md:[height:_fit-content] lg:row-span-2">
                 <h1 class="text-3xl font-semibold text-white text-center underline mb-4">Tipos de reparaciones habituales</h1>
