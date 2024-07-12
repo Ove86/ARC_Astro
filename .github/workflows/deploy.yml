@@ -20,4 +20,4 @@ jobs:
           username: ubuntu
           key: ${{ secrets.KEY }}
           port: 22
-          script: /home/ubuntu/arc/deploy.sh
+          script: /home/ubuntu/ARC_Astro/deploy.sh
