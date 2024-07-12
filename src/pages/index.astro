@@ -1,32 +1,6 @@
 ---
 import CardIndex from '@/components/CardIndex.astro';
 import Layout from '@/layouts/Layout.astro';
-import emailjs from '@emailjs/browser';
-
-if (Astro.request.method === 'POST') {
-    const form = await Astro.request.formData()    
-    const name = form.get('name')
-    const email = form.get('email')
-    const phone = form.get('phone')
-    const message = form.get('message')
-    const serviceID = "service_8qvgx1g"
-    const templateID = "template_uer48zb"
-    const params = {
-      name: name,
-      email: email,
-      phone: phone,
-      message: message
-    }
-
-    emailjs.send(serviceID, templateID, params)
-    .then((res) => {
-      console.log("Enviado!", res.status);
-    }, (err) => {
-      console.log("Error!", err);
-    })
-
-    Astro.redirect('/#reparacion')
-}
 ---
 
 <Layout title="Fabricación y reparación de ropa motera." description='Ropa a medida totalmente personalizada' mainImage='index/header.webp'>
@@ -164,22 +138,18 @@ if (Astro.request.method === 'POST') {
     </section>
 </Layout>
 
-<!--
+<script
+  type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
  <script type="text/javascript">
-    (function() {
-        emailjs.init({
-          publicKey: "_Avl_iSklEV77WDW6",
-        });
-    })();
-
-
     const form = document.getElementById("contact-form");
     const status = document.getElementById("status");
     form.addEventListener("submit", function(event) {
       event.preventDefault();
 
-      const serviceID = import.meta.env.SERVICE_ID;
-      const templateID = import.meta.env.TEMPLATE_ID;
+      const serviceID = "service_8qvgx1g"
+      const templateID = "template_uer48zb";
       const params = {
         nombre: form.nombre.value,
         email: form.email.value,
@@ -195,9 +165,8 @@ if (Astro.request.method === 'POST') {
           console.log("Fail:", err);
         });
     });
-
 </script>
--->
+
 <style>
   html{
     scroll-behavior: smooth;
