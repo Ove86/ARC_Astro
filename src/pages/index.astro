@@ -4,7 +4,6 @@ import Layout from '@/layouts/Layout.astro';
 import emailjs from '@emailjs/browser';
 
 if (Astro.request.method === 'POST') {
-  try {
     const form = await Astro.request.formData()    
     const name = form.get('name')
     const email = form.get('email')
@@ -20,13 +19,13 @@ if (Astro.request.method === 'POST') {
     }
 
     emailjs.send(serviceID, templateID, params)
-    console.log('Enviado');
+    .then((res) => {
+      console.log("Enviado!", res.status);
+    }, (err) => {
+      console.log("Error!", err);
+    })
 
     Astro.redirect('/#reparacion')
-
-  } catch (error) {
-    console.error(error);
-  }
 }
 ---
 
