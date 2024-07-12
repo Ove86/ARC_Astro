@@ -1,5 +1,4 @@
 ---
-import { ViewTransitions } from 'astro:transitions';
 import '@fontsource-variable/jost';
 import Header from '@/components/Header.astro'
 import Footer from '@/components/Footer.astro'
@@ -29,7 +28,6 @@ const { title, description, mainImage } = Astro.props;
 		<meta property="og:image" content=`https://www.arcmoto.com/${mainImage}` />
 		<meta name='robots' content='index, follow'/>
 		<title>ARC | {title}</title>
-		<ViewTransitions />
 	</head>
 	<body>
 	  <Header />

@@ -1,6 +1,33 @@
 ---
 import CardIndex from '@/components/CardIndex.astro';
 import Layout from '@/layouts/Layout.astro';
+import emailjs from '@emailjs/browser';
+
+if (Astro.request.method === 'POST') {
+  try {
+    const form = await Astro.request.formData()
+    
+    const name = form.get('name')
+    const email = form.get('email')
+    const phone = form.get('phone')
+    const message = form.get('message')
+    const serviceID = import.meta.env.PUBLIC_SERVICE_ID
+    const templateID = import.meta.env.PUBLIC_TEMPLATE_ID
+    const publicKey = import.meta.env.PUBLIC_PUBLIC_KEY
+    const params = {
+      name: name,
+      email: email,
+      phone: phone,
+      message: message
+    }
+    
+    emailjs.send(serviceID, templateID, params, publicKey)
+    console.log('Enviado');
+    
+  } catch (error) {
+    console.error(error);
+  }
+}
 ---
 
 <Layout title="Fabricación y reparación de ropa motera." description='Ropa a medida totalmente personalizada' mainImage='index/header.webp'>
@@ -64,7 +91,7 @@ import Layout from '@/layouts/Layout.astro';
                 </ul>
             </div>
             <div class="max-lg:row-start-5 lg:row-span-3">
-                <form class="mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-md shadow-black" id="contact-form">
+                <form class="mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-md shadow-black" id="contact-form" method="POST" >
                     <div class="mb-5">
                         <label for="nombre" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Nombre y apellidos:</label>
                         <input type="text" id="nombre" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Nombre1 Apellido1" required />
@@ -137,8 +164,9 @@ import Layout from '@/layouts/Layout.astro';
           </div>
     </section>
 </Layout>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" />
-<script type="text/javascript">
+
+<!--
+ <script type="text/javascript">
     (function() {
         emailjs.init({
           publicKey: "_Avl_iSklEV77WDW6",
@@ -170,3 +198,10 @@ import Layout from '@/layouts/Layout.astro';
     });
 
 </script>
+-->
+<style>
+  html{
+    scroll-behavior: smooth;
+  }
+</style>
+
