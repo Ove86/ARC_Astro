@@ -149,27 +149,21 @@ import Layout from '@/layouts/Layout.astro';
 <script type="text/javascript">
     const form = document.getElementById("contact-form");
     const btn = document.getElementById("btnSubmit");
-    const status = document.getElementById("status");
+
     form.addEventListener("submit", function(e) {
       e.preventDefault();
       btn.value = "Enviando...";
-      const params = {
-        nombre: form.nombre.value,
-        email: form.email.value,
-        phone: form.phone.value,
-        mensaje: form.mensaje.value
-      }
 
       emailjs.sendForm('service_8qvgx1g', 'template_uer48zb', this)
         .then((res) => {
           btn.value = "¡Enviado!";
-          setTimeout(() => {
-            btn.display.none;
-          }, 1000);
           console.log("Enviado!", res.status);
         }, (err) => {
           console.log("Fail:", err);
         });
+      btn.value = "¡Mensaje enviado!";
+      btn.disabled = true
+      form.reset();
     });
 </script>
 
