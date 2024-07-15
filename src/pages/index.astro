@@ -152,9 +152,7 @@ import Layout from '@/layouts/Layout.astro';
     form.addEventListener("submit", function(event) {
       event.preventDefault();
       console.log(form.nombre.value);
-
-      const serviceID = "service_8qvgx1g"
-      const templateID = "template_uer48zb";
+      
       const params = {
         nombre: form.nombre.value,
         email: form.email.value,
@@ -162,11 +160,9 @@ import Layout from '@/layouts/Layout.astro';
         mensaje: form.mensaje.value
       }
 
-      emailjs.sendForm(serviceID, templateID, params)
+      emailjs.sendForm('service_8qvgx1g', 'template_uer48zb', params)
         .then((res) => {
-          status.innerHTML = "Enviado";
           console.log("Enviado!", res.status);
-          Astro.redirect("#reparacion")
         }, (err) => {
           console.log("Fail:", err);
         });
