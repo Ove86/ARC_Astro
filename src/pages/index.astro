@@ -82,7 +82,7 @@ import Layout from '@/layouts/Layout.astro';
                     <textarea id="mensaje" name="mensaje" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-[--rojo] focus:border-red-900" placeholder="Pon aquí tu mensaje..." required />
                     </div>
                     <button type="submit" class="text-white bg-[--rojo] hover:bg-red-900 focus:ring-4 focus:outline-none focus:ring-red-900 font-medium rounded-lg text-sm px-6 py-2.5 text-center" id="btnSubmit">Enviar</button>
-                    <div id="status" class="text-white text-center"></div>  
+                    <p id="status" class="text-[--rojo] text-center font-semibold text-lg my-2 hidden"></p>  
                 </form>
             </div>
             <CardIndex 
@@ -149,6 +149,7 @@ import Layout from '@/layouts/Layout.astro';
 <script type="text/javascript">
     const form = document.getElementById("contact-form");
     const btn = document.getElementById("btnSubmit");
+    const status = document.getElementById("status");
 
     form.addEventListener("submit", function(e) {
       e.preventDefault();
@@ -156,13 +157,14 @@ import Layout from '@/layouts/Layout.astro';
 
       emailjs.sendForm('service_8qvgx1g', 'template_uer48zb', this)
         .then((res) => {
-          btn.value = "¡Enviado!";
+          btn.value = "¡Mensaje enviado!";
+          btn.disabled = true
           console.log("Enviado!", res.status);
+          status.style.display = "block";
+          status.innerHTML = "¡Mensaje enviado!";
         }, (err) => {
           console.log("Fail:", err);
         });
-      btn.value = "¡Mensaje enviado!";
-      btn.disabled = true
       form.reset();
     });
 </script>
