@@ -151,6 +151,7 @@ import Layout from '@/layouts/Layout.astro';
     const status = document.getElementById("status");
     form.addEventListener("submit", function(event) {
       event.preventDefault();
+      console.log(form.nombre.value);
 
       const serviceID = "service_8qvgx1g"
       const templateID = "template_uer48zb";
@@ -165,6 +166,7 @@ import Layout from '@/layouts/Layout.astro';
         .then((res) => {
           status.innerHTML = "Enviado";
           console.log("Enviado!", res.status);
+          Astro.redirect("#reparacion")
         }, (err) => {
           console.log("Fail:", err);
         });
