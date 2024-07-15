@@ -1,5 +1,3 @@
-import animations from '@midudev/tailwind-animations'
-
 
 /** @type {import('tailwindcss').Config} */
 export default {
@@ -37,6 +35,5 @@ export default {
 				'medida14': "url('/medidas/Paso14.webp')"
       }
 		},
-	},
-	plugins: [animations],
+	}
 }
