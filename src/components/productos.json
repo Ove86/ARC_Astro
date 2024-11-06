@@ -258,7 +258,7 @@
                     "imagen": "/catalogo/vaquero/lista/pantVaquero.webp",
                     "descripcion": "Pantalón vaquero a medida con refuerzo en kevlar y protecciones.",
                     "color": "#BBFF00",
-                    "precio": 125
+                    "precio": 130
                 },
                 {
                     "id": 24,
@@ -267,7 +267,7 @@
                     "imagen": "/catalogo/vaquero/lista/cazVaquera.webp",
                     "descripcion": "Cazadora vaquera con protecciones y con posibilidad de hacer a medida.",
                     "color": "#00FF1B",
-                    "precio": 130
+                    "precio": 135
                 }
             ],
             "cordura":[
@@ -639,11 +639,20 @@
                 },
                 {
                     "id": 60,
+                    "nombre": "Pechera",
+                    "slug": "proteccion-pechera",
+                    "imagen": "/catalogo/accesorios/lista/proteccion-pechera.webp",
+                    "descripcion": "Protector de pecho desarrollado en dos piezas. Ventilación mediante pequeños orificios. Fabricado en espuma ViscoFlex.",
+                    "color": "#FF00F0",
+                    "precio": 21
+                },
+                {
+                    "id": 61,
                     "nombre": "Peto de protecciones",
                     "slug": "peto-protecciones",
                     "imagen": "/catalogo/accesorios/lista/peto-protecciones.webp",
                     "descripcion": "Malla con protecciones ajustables en hombros, codos y espaldera.",
-                    "color": "#FF00F0",
+                    "color": "#009EFF",
                     "precio": 40
                 }
             ]
