@@ -18,7 +18,7 @@ import Bars from '@/icons/Bars.astro'
 	<nav>
 		<ul class="flex flex-col md:flex-row [&>li>a]:text-gray-100 [&>li>a]:inline-block md:[&>li>a]:px-4 [&>li>a]:py-2 [&>li>a]:font-medium">
 			<li><a class="hover:text-[--rojo] max-md:text-center m-auto" href="/#catalogo">Catálogo</a></li>
-			<li><a class="hover:text-[--rojo] max-md:text-center" href="/#reparacion">Reparación de prendas</a></li>
+			<li><a class="hover:text-[--rojo] max-md:text-center" href="/#reparacion">Arreglos de ropa motera</a></li>
 			<li><a class="hover:text-[--rojo] max-md:text-center" href="/#contacto">Contacto</a></li>
 		</ul>
 	</nav>
@@ -26,22 +26,22 @@ import Bars from '@/icons/Bars.astro'
 	<nav class="flex flex-grow justify-end basis-0">
 		<ul class="flex [&>li>a]:inline-block [&>li>a]:px-4 [&>li>a]:py-2">
 			<li>
-				<a href="tel:644401875" rel="noreferrer">
+				<a href="tel:644401875" rel="noreferrer" title="¡Llámanos!">
 					<Phone class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>
 			<li>
-				<a href="https://wa.me/34644401875" rel="noreferrer" target="_blank">
+				<a href="https://wa.me/34644401875" rel="noreferrer" target="_blank" title="Escríbenos por WhatsApp">
 					<Whatsapp class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>
 			<li>
-				<a href="https://www.instagram.com/arcmoto1" rel="noreferrer" target="_blank">
+				<a href="https://www.instagram.com/arcmoto1" rel="noreferrer" target="_blank" title="Instagram">
 					<Instagram class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>			
 			<li>
-				<a href="https://www.facebook.com/arcmoto1" rel="noreferrer" target="_blank">
+				<a href="https://www.facebook.com/arcmoto1" rel="noreferrer" target="_blank" title="Facebook">
 					<Facebook class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>
@@ -61,28 +61,28 @@ import Bars from '@/icons/Bars.astro'
 	<nav id="menu" class="bg-[#111] w-full absolute top-16 flex-col justify-between hidden">
 		<ul class="py-8 px-6 flex flex-col text-center gap-8 text-gray-100">
 			<li><a class="hover:text-[--rojo]" href="/#catalogo">Catálogo</a></li>
-			<li><a class="hover:text-[--rojo]" href="/#reparacion">Reparación de prendas</a></li>
+			<li><a class="hover:text-[--rojo]" href="/#reparacion">Arreglos de ropa motera</a></li>
 			<li><a class="hover:text-[--rojo]" href="/#contacto">Contacto</a></li>
 		</ul>
 
 		<ul class="flex justify-around py-4 pb-6">
 			<li>
-				<a href="tel:644401875" rel="noreferrer">
+				<a href="tel:644401875" rel="noreferrer" title="¡Llámanos!">
 					<Phone class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>
 			<li>
-				<a href="https://wa.me/34644401875" rel="noreferrer" target="_blank">
+				<a href="https://wa.me/34644401875" rel="noreferrer" target="_blank" title="Escríbenos por WhatsApp">
 					<Whatsapp class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>
 			<li>
-				<a href="https://www.instagram.com/arcmoto1" rel="noreferrer" target="_blank">
+				<a href="https://www.instagram.com/arcmoto1" rel="noreferrer" target="_blank" title="Instagram">
 					<Instagram class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>			
 			<li>
-				<a href="https://www.facebook.com/arcmoto1" rel="noreferrer" target="_blank">
+				<a href="https://www.facebook.com/arcmoto1" rel="noreferrer" target="_blank" title="Facebook">
 					<Facebook class="fill-gray-100 size-4 hover:fill-[--rojo]" />
 				</a>
 			</li>
@@ -103,6 +103,14 @@ const Menu = document.getElementById('menu')
 	} else {
 			Menu.classList.add('hidden')
 			Menu.classList.remove('flex')
+	}
+ })
+
+ // cerrar Menu al hacer mouseup en cualquier parte del nav
+ Menu.addEventListener('mouseup', () => {
+ 	if (Menu.classList.contains('flex')){
+		Menu.classList.add('hidden')
+		Menu.classList.remove('flex')
 	}
  })
 </script>
