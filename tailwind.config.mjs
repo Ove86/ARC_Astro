@@ -19,6 +19,7 @@ export default {
 				'reparacion': "url('/index/reparacion.avif')",
 				'dibujos': "url('/catalogo/fondoDibujos.webp')",
 				'dibujosAzul': "url('/catalogo/fondoDibujosAzul.webp')",
+				'dibujosGris': "url('/catalogo/fondoDibujosGrisClaro.webp')",
 				'medida1': "url('/medidas/Paso1.webp')",
 				'medida2': "url('/medidas/Paso2.webp')",
 				'medida3': "url('/medidas/Paso3.webp')",

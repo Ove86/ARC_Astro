@@ -6,8 +6,8 @@ import productos from "@/components/productos.json"
 const monos = productos.catalogo[0].monos
 ---
 
-<Layout title="Monos a medida totalmente personalizados" description="Monos a medida de 1 o 2 piezas totalmente personalizados." mainImage="catalogo/monos/lista/sepang.webp">
-  <div class="top-0 z-[-2] bg-dibujos bg-repeat">
+<Layout title="Monos a medida totalmente personalizados" description="Monos a medida de 1 o 2 piezas totalmente personalizados." mainImage="index/header.webp">
+  <div class="top-0 z-[-2] bg-dibujos border-none bg-repeat">
     <main class="grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
       { monos.map((mono) =>{
           return <ListadoMonos mono={mono}/>       

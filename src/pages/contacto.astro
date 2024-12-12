@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Arc from '@/icons/arc.astro';
+import ArcLargo from '@/icons/arcLargoNegro.astro';
+import Whatsapp from '@/icons/Whatsapp.astro';
+import Instagram from '@/icons/Instagram.astro';
+import Facebook from '@/icons/Facebook.astro';
+---
+
+<Layout title="Contacto" description="Contacta con nosotros a traves de nuestras redes sociales, en nuestra tienda en Segorbe (Castellón) o a través de nuestro formulario." mainImage='index/header.webp'>
+  <main class="flex flex-col lg:justify-around bg-white pt-20 md:pt-10 pb-10 px-4 items-center gap-8 md:gap-4 lg:flex-row">
+    <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+      <ArcLargo class="h-10 mb-6 m-auto md:mx-0" />
+      <h1 class="text-3xl font-bold">Contacto</h1>
+      <p class="text-gray-600"> C/ Altura, 66</p>
+      <p class="text-gray-600"> 12400 Segorbe (Castellón)</p>
+      <a href="mailto:info@arcmoto.com" class="text-gray-600 hover:text-[--rojo]">info@arcmoto.com</a>
+      <a href="tel:644401875" class="text-gray-600 hover:text-[--rojo] font-semibold">644 401 875</a>
+      <div class="max-w-96">
+        <h1 class="text-lg font-bold mt-4">Horario</h1>
+        <p class="text-gray-600"><span class="font-medium underline">Lunes a Viernes:</span> De 8 a 13'30 y de 15 a 18.</p>
+        <p class="text-gray-600"><span class="font-medium underline">Sábado:</span> De 10 a 13'30. Tardes abierto con cita previa.</p>
+        <h1 class="text-lg font-bold mt-4">Accesos</h1>
+        <p class="text-gray-600">- Desde la autovía A7 toma la salida 31 y sube hacia la parte alta del pueblo.</p>
+        <p class="text-gray-600">- Accede a nuestra fábrica a través del camino que te indica el cartel.</p>
+      </div>
+
+      <h1 class="text-lg font-bold mt-4">Redes sociales</h1>
+      <div class="flex gap-6 mt-4">
+        <a href="https://wa.me/34644401875" class="text-gray-600 hover:text-green-500 font-semibold" title="Escríbenos por WhatsApp">
+          <Whatsapp class="h-6 fill-green-500 hover:fill-green-600" />
+        </a>
+        <a href="https://www.instagram.com/arcmoto1" class="text-gray-600 hover:text-[--rojo] font-semibold">
+          <Instagram class="h-6 fill-[--rojo] hover:fill-red-800" />
+        </a>
+        <a href="https://www.facebook.com/arcmoto1" class="text-gray-600 hover:text-[--rojo] font-semibold">
+          <Facebook class="h-6 fill-blue-600 hover:fill-blue-800" />
+        </a>
+      </div>
+    </div>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
+      class="left-0 top-0 h-[400px] w-full lg:h-96 lg:w-[500px] lg:rounded-lg shadow-lg"
+      allowfullscreen>
+    </iframe>
+  </main>
+</Layout>
