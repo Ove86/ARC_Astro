@@ -274,6 +274,18 @@
                 {
                     "cazadoras":[
                         {
+                            "id": 65,
+                            "nombre": "Jarama Plus",
+                            "marca": "Rainers",
+                            "clase": "cazCord",
+                            "slug": "cazadora-jarama-plus",
+                            "imagen": "/catalogo/cordura/lista/jarama.webp",
+                            "descripcion": "Cazadora de cordura impermeable con protecciones homologadas.",
+                            "color": "#BBFF00",
+                            "categoria": "cazadoras",
+                            "precio": 125
+                        },
+                        {
                             "id": 24,
                             "nombre": "Four",
                             "clase": "cazCord",
@@ -375,12 +387,37 @@
                     ],
                     "pantalones":[
                         {
+                            "id": 62,
+                            "nombre": "Oxford light",
+                            "marca": "Rainers",
+                            "clase": "pantCord",
+                            "slug": "pantalon-cordura-oxford-light",
+                            "imagen": "/catalogo/cordura/lista/oxford.webp",
+                            "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "caracteristica1": "Fabricado en nylon 600-D",
+                            "caracteristica2": "Cinturón de ajuste en cintura",
+                            "caracteristica3": "Tomas de aire sobre el fémur",
+                            "caracteristica4": "Cremalleras laterales para ensanchar camal y cierre de pantalón",
+                            "caracteristica5": "Membrana impermeable desmontable",
+                            "caracteristica6": "Protecciones homologadas rodillas y caderas extraíbles",
+                            "color": "#FF00F0",
+                            "categoria": "pantalones",
+                            "precio": 125
+                        },
+                        {
                             "id": 33,
                             "nombre": "trob",
+                            "marca": "MotardZone",
                             "clase": "pantCord",
                             "slug": "pantalon-cordura-trob",
                             "imagen": "/catalogo/cordura/lista/trob.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "caracteristica1": "Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos",
+                            "caracteristica2": "Tensores dobles de velcro en muslos y gemelos para un mejor ajuste",
+                            "caracteristica3": "Tejido tratado para hacer de cortavientos y ser totalmente impermeable",
+                            "caracteristica4": "Cremallera en la cintura para poder acoplar a la cazadora",
+                            "caracteristica5": "Forro térmico desmontable unido con cremallera de nylon",
+                            "caracteristica6": "Protecciones semi-rígidas en caderas y rodillas",
                             "color": "#009EFF",
                             "categoria": "pantalones",
                             "precio": 95
@@ -388,10 +425,17 @@
                         {
                             "id": 34,
                             "nombre": "corline",
+                            "marca": "MotardZone",
                             "clase": "pantCord",
                             "slug": "pantalon-cordura-corline",
                             "imagen": "/catalogo/cordura/lista/corline.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "caracteristica1": "Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos",
+                            "caracteristica2": "Tensores dobles de velcro en muslos y gemelos para un mejor ajuste",
+                            "caracteristica3": "Tejido tratado para hacer de cortavientos y ser totalmente impermeable",
+                            "caracteristica4": "Cremallera en la cintura para poder acoplar a la cazadora",
+                            "caracteristica5": "Forro térmico desmontable unido con cremallera de nylon",
+                            "caracteristica6": "Protecciones semi-rígidas en caderas y rodillas",
                             "color": "#00FF1B",
                             "categoria": "pantalones",
                             "precio": 60
@@ -399,10 +443,17 @@
                         {
                             "id": 35,
                             "nombre": "pancor",
+                            "marca": "MotardZone",
                             "clase": "pantCord",
                             "slug": "pantalon-cordura-pancor",
                             "imagen": "/catalogo/cordura/lista/pancor.webp",
                             "descripcion": "Pantalón de cordura impermeable con protecciones homologadas.",
+                            "caracteristica1": "Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos",
+                            "caracteristica2": "Tensores dobles de velcro en muslos y gemelos para un mejor ajuste",
+                            "caracteristica3": "Tejido tratado para hacer de cortavientos y ser totalmente impermeable",
+                            "caracteristica4": "Cremallera en la cintura para poder acoplar a la cazadora",
+                            "caracteristica5": "Forro térmico desmontable unido con cremallera de nylon",
+                            "caracteristica6": "Protecciones semi-rígidas en caderas y rodillas",
                             "color": "#FF0000",
                             "categoria": "pantalones",
                             "precio": 60
@@ -436,18 +487,29 @@
             ],
             "guantes":[
                 {
+                    "id": 64,
+                    "nombre": "SPV6-F",
+                    "marca": "Rainers",
+                    "slug": "guantes-spv6f",
+                    "imagen": "/catalogo/guantes/lista/SPV6-F.webp",
+                    "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
+                    "color": "#BBFF00",
+                    "precio": 95
+                },
+                {
                     "id": 38,
                     "nombre": "Evo Fluor",
+                    "marca": "MotardZone",
                     "slug": "guantes-evo-fluor",
                     "imagen": "/catalogo/guantes/lista/evo-fluor.webp",
                     "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
-                    "descripcionDos": "Prueba numero dos",
                     "color": "#BBFF00",
                     "precio": 59
                 },
                 {
                     "id": 39,
                     "nombre": "Evo red",
+                    "marca": "MotardZone",
                     "slug": "guantes-evo-red",
                     "imagen": "/catalogo/guantes/lista/evo-red.webp",
                     "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
@@ -457,16 +519,27 @@
                 {
                     "id": 40,
                     "nombre": "winglo",
+                    "marca": "MotardZone",
                     "slug": "guantes-winglo",
                     "imagen": "/catalogo/guantes/lista/winglo.webp",
                     "descripcion": "Guantes de invierno impermeables.",
                     "color": "#FF00F0",
                     "precio": 55
-                }
-                ,
+                },
+                {
+                    "id": 63,
+                    "nombre": "Sintra",
+                    "marca": "Rainers",
+                    "slug": "guantes-sintra",
+                    "imagen": "/catalogo/guantes/lista/sintra.webp",
+                    "descripcion": "Guantes de invierno impermeables.",
+                    "color": "#FF0000",
+                    "precio": 50
+                },
                 {
                     "id": 41,
                     "nombre": "exl negro",
+                    "marca": "MotardZone",
                     "slug": "guantes-exl-negro",
                     "imagen": "/catalogo/guantes/lista/exl-black.webp",
                     "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
@@ -476,6 +549,7 @@
                 {
                     "id": 42,
                     "nombre": "exl blanco",
+                    "marca": "MotardZone",
                     "slug": "guantes-exl-blanco",
                     "imagen": "/catalogo/guantes/lista/exl-white.webp",
                     "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
@@ -485,6 +559,7 @@
                 {
                     "id": 43,
                     "nombre": "Masai",
+                    "marca": "MotardZone",
                     "slug": "guantes-masai",
                     "imagen": "/catalogo/guantes/lista/masai-fluor.webp",
                     "descripcion": "Guantes cortos de cordura para entretiempo reforzados. Varios colores.",
@@ -494,6 +569,7 @@
                 {
                     "id": 44,
                     "nombre": "custom",
+                    "marca": "ARC",
                     "slug": "guantes-custom",
                     "imagen": "/catalogo/guantes/lista/custom.webp",
                     "descripcion": "Guantes cortos con dedos cortados.",
@@ -503,6 +579,7 @@
                 {
                     "id": 45,
                     "nombre": "custom flecos",
+                    "marca": "ARC",
                     "slug": "guantes-custom-flecos",
                     "imagen": "/catalogo/guantes/lista/custom-flecos.webp",
                     "descripcion": "Guantes cortos con dedos cortados.",

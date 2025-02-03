@@ -18,12 +18,18 @@ export async function getStaticPaths(){
       props: {precio:accesorio.precio,
               nombre:accesorio.nombre,
               imagen:accesorio.imagen,
-              descripcion:accesorio.descripcion
+              descripcion:accesorio.descripcion, 
+              caracteristica1:accesorio.caracteristica1,
+              caracteristica2:accesorio.caracteristica2,
+              caracteristica3:accesorio.caracteristica3,
+              caracteristica4:accesorio.caracteristica4,
+              caracteristica5:accesorio.caracteristica5,
+              caracteristica6:accesorio.caracteristica6
              }
     }
   })
 }
-const {precio, nombre, descripcion, imagen} = Astro.props
+const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteristica3, caracteristica4, caracteristica5, caracteristica6, imagen} = Astro.props
 ---
 
 <Layout title=`Pantalón de cordura ${nombre}` description={descripcion} mainImage={imagen}>
@@ -68,17 +74,17 @@ const {precio, nombre, descripcion, imagen} = Astro.props
         <p class="text-gray-600 text-balance font-semibold">{descripcion}</p>
         <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4">
           <Costuras class="h-6 fill-[#444] ml-0" />
-          <div class="col-span-3 text-sm text-pretty">Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos.</div>
+          <div class="col-span-3 text-sm text-pretty">{caracteristica1}.</div>
           <Velcro class="row-start-2 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-2 text-sm text-pretty">Tensores dobles de velcro en muslos y gemelos para un mejor ajuste.</p>
+          <p class="col-span-3 row-start-2 text-sm text-pretty">{caracteristica2}.</p>
           <Viento class="row-start-3 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-3 text-sm text-pretty">Tejido tratado para hacer de cortavientos y ser totalmente impermeable.</p>
+          <p class="col-span-3 row-start-3 text-sm text-pretty">{caracteristica3}.</p>
           <Cremallera class="row-start-4 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-4 text-sm text-pretty">Cremallera en la cintura para poder acoplar a la cazadora.</p>
+          <p class="col-span-3 row-start-4 text-sm text-pretty">{caracteristica4}.</p>
           <Elastico class="row-start-5 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-5 text-sm text-pretty">Forro térmico desmontable unido con cremallera de nylon.</p>
+          <p class="col-span-3 row-start-5 text-sm text-pretty">{caracteristica5}.</p>
           <Espaldera class="row-start-6 h-6 fill-[#444] stroke-[#444] ml-0" />
-          <div class="col-span-3 row-start-6 text-sm text-pretty">Protecciones semi-rígidas en caderas y rodillas.</div>
+          <div class="col-span-3 row-start-6 text-sm text-pretty">{caracteristica6}.</div>
         </div>
         <p class="mt-8 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-[--rojo] font-semibold">{precio}€</span></p>
       </div>
