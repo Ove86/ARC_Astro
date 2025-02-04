@@ -8,30 +8,25 @@ const pantalones = productos.catalogo[0].cordura[0].pantalones
 const verano = productos.catalogo[0].cordura[0].verano
 ---
 
-<Layout title="Ropa de cordura" description="Cazadoras y pantalones de cordura impermeables y con protecciones homologadas." mainImage="catalogo/cordura/lista/four.webp">
-  <div class="top-0 z-[-2] bg-dibujos bg-repeat lg:min-h-[81vh]">
-    <div class="grid md:grid-cols-4 lg:grid-cols-6 gap-4">
-      <aside class="border-r-white p-4 lg:p-8 bg-[#111] text-center md:border-r-2 md:border-white/10 max-sm:border-b-2 max-sm:border-white/10">
-
-        <h5 class="text-[--rojo] font-medium mt-16 lg:mt-0 mb-4 md:mb-6">Categorías:</h5>
-
-        <div class="flex flex-col text-white w-full justify-center items-center m-0">          
-          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+<Layout title="Ropa de cordura" description="Cazadoras y pantalones de cordura impermeables y con protecciones homologadas." mainImage="catalogo/cordura/lista/jarama.webp">
+  <div class="flex flex-col w-full">
+      <nav class="h-8 bg-white p-6 border-b border-gray-200 flex sticky top-0 z-10 w-full items-center max-md:pt-24 shadow-sm">        
+        <div class="flex text-black/90 w-full justify-center items-center gap-6 lg:gap-12">
+          <div class="flex gap-4 justify-right">
             <label for="CazCheck">Cazadoras</label>
-            <input type="checkbox" name="CazCheck" id="CazCheck" class="w-4" checked/>
+            <input type="checkbox" name="CazCheck" id="CazCheck" class="w-4 accent-red-500" checked/>
           </div>
-          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
+          <div class="flex gap-4 justify-right">
             <label for="PantCheck">Pantalones</label>
-            <input type="checkbox" name="Pantalones" id="PantCheck" class="w-4" checked />
+            <input type="checkbox" name="Pantalones" id="PantCheck" class="w-4 accent-red-500" checked />
           </div>
-          <div class="grid grid-cols-2 mb-2 gap-12 justify-right">
-            <label for="ChalCheck">Verano</label>
-            <input type="checkbox" name="Chalecos" id="VerCheck" class="w-4" checked />
+          <div class="flex gap-4 justify-right">
+            <label for="VerCheck">Verano</label>
+            <input type="checkbox" name="Verano" id="VerCheck" class="w-4 accent-red-500" checked />
           </div>  
-          
-      </aside>
+      </nav>
 
-      <main class="md:col-span-3 lg:col-span-5 grid max-md:grid-rows-6 lg:grid-cols-3 gap-4 items-center pt-20 lg:pt-10">
+      <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-4 pb-8 px-10 lg:pt-6 bg-gray-100 w-full relative">
           { cazadoras.map((modelos) =>{
               return <ListadoCordura modelos={modelos} />       
             }) 
@@ -45,7 +40,6 @@ const verano = productos.catalogo[0].cordura[0].verano
             }) 
           }        
       </main>
-    </div>
   </div>
 </Layout>
 
@@ -58,33 +52,48 @@ const verano = productos.catalogo[0].cordura[0].verano
   const verCheck = document.querySelector("input[id=VerCheck]") as HTMLInputElement
   const verCord = document.querySelectorAll('.verCord')
   
-  cazCheck.addEventListener('change', () => {    
-    for (let i = 0; i < cazCord.length; i++) {
-      if(!cazCheck.checked){
-        cazCord[i].classList.add('hidden')      
-      }else{
-        cazCord[i].classList.remove('hidden')
-      }
+  function checkCheckboxes() {
+    if (!cazCheck.checked && !pantCheck.checked && !verCheck.checked) {
+            cazCheck.checked = true;
+            cazCord.forEach(element => element.classList.remove('hidden'))
     }
-  })
+  }
 
-  pantCheck.addEventListener('change', () => {    
-    for (let i = 0; i < pantCord.length; i++) {
-      if(!pantCheck.checked){
-        pantCord[i].classList.add('hidden')      
-      }else{
-        pantCord[i].classList.remove('hidden')
-      }
-    }
-  })
+      cazCheck.addEventListener('change', () => {    
+        for (let i = 0; i < cazCord.length; i++) {
+          if(!cazCheck.checked){
+            cazCord[i].classList.add('hidden')      
+          }else{
+            cazCord[i].classList.remove('hidden')
+          }
+        }
+      })
 
-  verCheck.addEventListener('change', () => {    
-    for (let i = 0; i < verCord.length; i++) {
-      if(!verCheck.checked){
-        verCord[i].classList.add('hidden')      
-      }else{
-        verCord[i].classList.remove('hidden')
-      }
-    }
-  })
+      pantCheck.addEventListener('change', () => {    
+        for (let i = 0; i < pantCord.length; i++) {
+          if(!pantCheck.checked){
+            pantCord[i].classList.add('hidden')      
+          }else{
+            pantCord[i].classList.remove('hidden')
+          }
+        }
+      })
+    
+      verCheck.addEventListener('change', () => {    
+        for (let i = 0; i < verCord.length; i++) {
+          if(!verCheck.checked){
+            verCord[i].classList.add('hidden')      
+          }else{
+            verCord[i].classList.remove('hidden')
+          }
+        }
+      })
+      cazCheck.addEventListener('change', checkCheckboxes);
+      pantCheck.addEventListener('change', checkCheckboxes);
+      verCheck.addEventListener('change', checkCheckboxes);
+
+  checkCheckboxes();
+  
+
+
 </script>
