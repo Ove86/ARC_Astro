@@ -8,7 +8,7 @@ const guantes = productos.catalogo[0].guantes
 
 <Layout title="Guantes para moto" description="Guantes para moto con protecciones." mainImage="catalogo/guantes/lista/evo-fluor.webp">
   <div class="flex flex-col w-full">
-    <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-4 pb-8 px-10 lg:pt-6 bg-gray-100 w-full relative">
+    <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-24 pb-8 px-10 lg:pt-6 bg-gray-100 w-full relative">
       { guantes.map((guante) =>{
           return <ListadoGuantes guante={guante}/>       
         }) 

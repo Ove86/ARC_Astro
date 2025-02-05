@@ -492,7 +492,10 @@
                     "marca": "Rainers",
                     "slug": "guantes-spv6f",
                     "imagen": "/catalogo/guantes/lista/SPV6-F.webp",
-                    "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
+                    "descripcion": "Este es un guante que perfectamente puedes utilizar en circuito, porque cumple con todos los requisitos para ello.",
+                    "descripcion1": "· Protectores de TPU en nudillos y dedos.",
+                    "descripcion2": "· Gran protector para proteger el cúbito.",
+                    "descripcion3": "· Dedos meñique y anular unidos para evitar que se separen en caso de caída.",
                     "color": "#BBFF00",
                     "precio": 95
                 },
@@ -503,7 +506,10 @@
                     "slug": "guantes-evo-fluor",
                     "imagen": "/catalogo/guantes/lista/evo-fluor.webp",
                     "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
-                    "color": "#BBFF00",
+                    "descripcion1": "· Protectores de TPU en nudillos y dedos.",
+                    "descripcion2": "· Gran protector para proteger el cúbito.",
+                    "descripcion3": "· Anti-deslizante en las palmas.",
+                    "color": "#009EFF",
                     "precio": 59
                 },
                 {
@@ -513,18 +519,11 @@
                     "slug": "guantes-evo-red",
                     "imagen": "/catalogo/guantes/lista/evo-red.webp",
                     "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
+                    "descripcion1": "· Protectores de TPU en nudillos y dedos.",
+                    "descripcion2": "· Gran protector para proteger el cúbito.",
+                    "descripcion3": "· Anti-deslizante en las palmas.",
                     "color": "#FF5D00",
                     "precio": 59
-                },
-                {
-                    "id": 40,
-                    "nombre": "winglo",
-                    "marca": "MotardZone",
-                    "slug": "guantes-winglo",
-                    "imagen": "/catalogo/guantes/lista/winglo.webp",
-                    "descripcion": "Guantes de invierno impermeables.",
-                    "color": "#FF00F0",
-                    "precio": 55
                 },
                 {
                     "id": 63,
@@ -532,7 +531,10 @@
                     "marca": "Rainers",
                     "slug": "guantes-sintra",
                     "imagen": "/catalogo/guantes/lista/sintra.webp",
-                    "descripcion": "Guantes de invierno impermeables.",
+                    "descripcion": "Guante touring de invierno muy cómodo y sencillo fabricado en poliéster, este guante te protegerá ante el frio y la lluvia.",
+                    "descripcion1": "· Los nudillos están protegidos por un protector invisible de TPU que se encuentra entre el forro y el tejido.",
+                    "descripcion2": "· La palma de la mano está fabricada con diferentes tipos de materiales para que tengas un buen grip.",
+                    "descripcion3": "· Dedo índice táctil.",
                     "color": "#FF0000",
                     "precio": 50
                 },
@@ -543,6 +545,9 @@
                     "slug": "guantes-exl-negro",
                     "imagen": "/catalogo/guantes/lista/exl-black.webp",
                     "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
+                    "descripcion1": "· Nudillos protegidos por un protector de TPU.",
+                    "descripcion2": "· La palma de la mano está fabricada con diferentes tipos de materiales para que tengas un buen grip.",
+                    "descripcion3": "· Cierre con velcro para un mejor ajuste.",
                     "color": "#009EFF",
                     "precio": 50
                 },
@@ -553,6 +558,9 @@
                     "slug": "guantes-exl-blanco",
                     "imagen": "/catalogo/guantes/lista/exl-white.webp",
                     "descripcion": "Guantes de caña corta en piel para entretiempo reforzados.",
+                    "descripcion1": "· Nudillos protegidos por un protector de TPU.",
+                    "descripcion2": "· La palma de la mano está fabricada con diferentes tipos de materiales para que tengas un buen grip.",
+                    "descripcion3": "· Cierre con velcro para un mejor ajuste.",
                     "color": "#00FF1B",
                     "precio": 50
                 },
@@ -731,6 +739,21 @@
                     "descripcion": "Malla con protecciones ajustables en hombros, codos y espaldera.",
                     "color": "#009EFF",
                     "precio": 40
+                }
+            ],
+            "descatalogado":[                
+                {
+                    "id": 40,
+                    "nombre": "winglo",
+                    "marca": "MotardZone",
+                    "slug": "guantes-winglo",
+                    "imagen": "/catalogo/guantes/lista/winglo.webp",
+                    "descripcion": "Guantes de invierno impermeables.",
+                    "descripcion1": "· Forro ter.",
+                    "descripcion2": "· Gran protector para proteger el cúbito.",
+                    "descripcion3": "· Anti-deslizante en las palmas.",
+                    "color": "#FF00F0",
+                    "precio": 55
                 }
             ]
         }

@@ -71,8 +71,8 @@ const {nombre, imagen, descripcion,precio} = producto
             <form id="formPrecios" class="flex flex-col mt-4">
               <p class="text-sm">Tallaje extra:</p>
               <select id="proteccion" class="rounded my-2 bg-gray-300">
-                <option value={precio}>Sin tallaje extra</option>
-                <option value={precio+15}>Más de 105cm. de cintura</option>
+                <option value={precio}>Hasta 105 cm. de cintura</option>
+                <option value={precio+15}>Más de 105 cm. de cintura</option>
               </select>
             </form>
             <h2 class="text-2xl font-semibold text-gray-900 mt-4">Precio: <span class="text-[--rojo]" id="precioTotal">{precio}</span><span class="text-[--rojo]">€</span></h2>
