@@ -7,8 +7,8 @@ const producto = productos.catalogo[0].vaquero
 ---
 
 <Layout title="Ropa Vaquera para moto a medida" description='Cazadoras y pantalones vaqueros con kevlar y protecciones homologadas' mainImage="catalogo/vaquero/lista/cazVaq.webp">
-  <div class="top-0 z-[-2] bg-dibujosAzul bg-repeat">
-    <main class="grid max-md:grid-rows-2 lg:grid-cols-2 gap-4 items-center pt-20 lg:pt-20s">
+  <div class="top-0 z-[-2] bg-gray-100 md:h-full pb-10 lg:pb-20">
+    <main class="flex flex-col md:flex-row md:justify-center gap-4 items-center pt-20 lg:pt-10 mb-10">
       { producto.map((producto) =>{
           return <ListadoVaquero producto={producto}/>       
         }) 
