@@ -18,12 +18,19 @@ export async function getStaticPaths(){
       props: {precio:accesorio.precio,
               nombre:accesorio.nombre,
               imagen:accesorio.imagen,
-              descripcion:accesorio.descripcion
+              descripcion:accesorio.descripcion,
+              descripcion1:accesorio.descripcion1,
+              descripcion2:accesorio.descripcion2,
+              descripcion3:accesorio.descripcion3,
+              descripcion4:accesorio.descripcion4,
+              descripcion5:accesorio.descripcion5,
+              descripcion6:accesorio.descripcion6,
+              medidas:accesorio.medidas
              }
     }
   })
 }
-const {precio, nombre, descripcion, imagen} = Astro.props
+const {precio, nombre, descripcion, descripcion1, descripcion2, descripcion3, descripcion4, descripcion5, descripcion6, imagen, medidas} = Astro.props
 ---
 
 <Layout title=`Cazadora de cordura ${nombre}` description={descripcion} mainImage={imagen}>
@@ -57,29 +64,32 @@ const {precio, nombre, descripcion, imagen} = Astro.props
     </nav>
 
     <div class="flex flex-col lg:flex-row justify-center gap-8 py-8 items-center lg:items-stretch bg-gray-200">
-      <picture class="p-8 bg-gray-100 md:rounded shadow">
+      <picture class="p-8 bg-gray-100 md:rounded shadow h-fit">
         <button id="buttonReverso" class=" relative top-10 -right-60 md:-right-12 max-md:p-4">
           <Reverso class="size-8 fill-[--rojo] hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
         </button>
         <img src={imagen} alt={descripcion} class="max-h-[70vh]" id="imagenMono">      
       </picture>
-      <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96">
+      <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96 mb-6 h-fit">
         <h1 class="text-gray-800 font-bold text-xl uppercase">{nombre}</h1>
         <p class="text-gray-600 text-balance font-semibold">{descripcion}</p>
         <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4">
           <Costuras class="h-6 fill-[#444] ml-0" />
-          <div class="col-span-3 text-sm text-pretty">Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos.</div>
+          <div class="col-span-3 text-sm text-pretty">{descripcion1}</div>
           <Velcro class="row-start-2 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-2 text-sm text-pretty">Tensores dobles en brazos y cintura para un mejor ajuste.</p>
+          <p class="col-span-3 row-start-2 text-sm text-pretty">{descripcion2}</p>
           <Viento class="row-start-3 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-3 text-sm text-pretty">Entradas de aire en la zona pectoral y salida de aire en la espalda para una óptima circulación del flujo de aire.</p>
+          <p class="col-span-3 row-start-3 text-sm text-pretty">{descripcion3}</p>
           <Cremallera class="row-start-4 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-4 text-sm text-pretty">Cremallera en la cintura para poder acoplar al pantalón.</p>
+          <p class="col-span-3 row-start-4 text-sm text-pretty">{descripcion4}</p>
           <Elastico class="row-start-5 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-5 text-sm text-pretty">Forro térmico desmontable unido con cremallera de nylon.</p>
+          <p class="col-span-3 row-start-5 text-sm text-pretty">{descripcion5}</p>
           <Espaldera class="row-start-6 h-6 fill-[#444] stroke-[#444] ml-0" />
-          <div class="col-span-3 row-start-6 text-sm text-pretty">Protecciones semi-rígidas en hombros, codos y espalda.</div>
+          <p class="col-span-3 row-start-6 text-sm text-pretty">{descripcion6}</p>
         </div>
+        {medidas && (
+          <a href={`/medidas/cordura/${medidas}.pdf`} target="_blank" class="font-semibold text-gray-400 underline m-auto">Tabla de medidas</a>
+        )}
         <p class="mt-8 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-[--rojo] font-semibold">{precio}€</span></p>
       </div>
     </div>
@@ -88,7 +98,7 @@ const {precio, nombre, descripcion, imagen} = Astro.props
 <script>
   const boton = document.querySelector('#buttonReverso')
     boton.addEventListener('click', function(){
-      var imagen = document.getElementById('imagenMono')
+      var imagen = document.getElementById('imagenMono') as HTMLImageElement
       var src = imagen.src;
 
             // Encontrar la posición de la última aparición de '.webp'

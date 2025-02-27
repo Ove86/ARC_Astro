@@ -116,7 +116,7 @@ const {nombre, imagen, descripcion, precio} = Astro.props
   <script>
     const boton = document.querySelector('#buttonReverso')
     boton.addEventListener('click', function(){
-      var imagen = document.getElementById('imagenMono')
+      var imagen = document.getElementById('imagenMono') as HTMLImageElement
       var src = imagen.src;
 
             // Encontrar la posición de la última aparición de '.webp'
@@ -142,7 +142,7 @@ const {nombre, imagen, descripcion, precio} = Astro.props
             }
     })
     const selects = document.querySelectorAll('#formPrecios select');
-    const precioTotalSpan = document.getElementById('precioTotal');
+    const precioTotalSpan = document.getElementById('precioTotal'); 
 
         // Función para actualizar el precio total
         function actualizarPrecioTotal() {
