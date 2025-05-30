@@ -7,10 +7,10 @@ export default defineConfig({
   site: "https://www.arcmoto.com",
    vite: {
      server: {
-       allowedHosts: true,
+       allowedHosts: ["www.arcmoto.com", "arcmoto.com"],
      },
      preview: {
-       allowedHosts: true,
+       allowedHosts: ["www.arcmoto.com", "arcmoto.com"],
      },
    },
   integrations: [tailwind()]
