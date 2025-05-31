@@ -136,7 +136,7 @@ import Layout from '@/layouts/Layout.astro';
                 </div>
               </div>
             </section>
-          </div>
+        </div>
     </section>
 </Layout>
 
@@ -157,10 +157,14 @@ import Layout from '@/layouts/Layout.astro';
       e.preventDefault();
       btn.value = "Enviando...";
 
-      emailjs.sendForm('service_8qvgx1g', 'template_uer48zb', this)
+      // Usa variables de entorno para los IDs de EmailJS
+      const serviceID = import.meta.env.SECRET_EMAILJS_SERVICE_ID;
+      const templateID = import.meta.env.SECRET_EMAILJS_TEMPLATE_REPARACION_ID;
+
+      emailjs.sendForm(serviceID, templateID, this)
         .then((res) => {
           btn.value = "¡Mensaje enviado!";
-          btn.disabled = true
+          btn.disabled = true;
           console.log("Enviado!", res.status);
           status.style.display = "block";
           status.innerHTML = "¡Mensaje enviado!";

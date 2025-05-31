@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Arc from '@/icons/arc.astro';
 import ArcLargo from '@/icons/arcLargoNegro.astro';
 import Whatsapp from '@/icons/Whatsapp.astro';
 import Instagram from '@/icons/Instagram.astro';
@@ -8,8 +7,8 @@ import Facebook from '@/icons/Facebook.astro';
 ---
 
 <Layout title="Contacto" description="Contacta con nosotros a traves de nuestras redes sociales, en nuestra tienda en Segorbe (Castellón) o a través de nuestro formulario." mainImage='index/header.webp'>
-  <main class="flex flex-col lg:justify-around bg-white pt-20 md:pt-10 pb-10 px-4 items-center gap-8 md:gap-4 lg:flex-row">
-    <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
+  <main class="flex flex-col lg:justify-start lg:pl-10 lg:pr-4 bg-white pt-20 md:pt-10 pb-10 px-4 items-center lg:items-start gap-8 md:gap-4 lg:flex-row">
+    <div class="flex flex-col items-center lg:items-start text-center lg:text-left lg:w-1/2">
       <ArcLargo class="h-10 mb-6 m-auto md:mx-0" />
       <h1 class="text-3xl font-bold">Contacto</h1>
       <p class="text-gray-600"> C/ Altura, 66</p>
@@ -25,8 +24,8 @@ import Facebook from '@/icons/Facebook.astro';
         <p class="text-gray-600">- Accede a nuestra fábrica a través del camino que te indica el cartel.</p>
       </div>
 
-      <h1 class="text-lg font-bold mt-4">Redes sociales</h1>
-      <div class="flex gap-6 mt-4">
+      <h1 class="text-lg font-bold mt-4 max-md:hidden">Redes sociales</h1>
+      <div class="flex gap-6 max-md:justify-between w-2/3 mt-4">
         <a href="https://wa.me/34644401875" class="text-gray-600 hover:text-green-500 font-semibold" title="Escríbenos por WhatsApp">
           <Whatsapp class="h-6 fill-green-500 hover:fill-green-600" />
         </a>
@@ -40,8 +39,58 @@ import Facebook from '@/icons/Facebook.astro';
     </div>
     <iframe 
       src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
-      class="left-0 top-0 h-[400px] w-full lg:h-96 lg:w-[500px] lg:rounded-lg shadow-lg"
+      class="left-0 top-0 h-[400px] w-full lg:h-96 lg:w-[500px] lg:rounded-lg shadow-lg lg:mt-10"
       allowfullscreen>
     </iframe>
   </main>
+
+  <section class="flex flex-col lg:justify-start lg:pl-10 lg:pr-4 bg-white md:pt-0 pb-10 px-4 items-center lg:items-start gap-8 md:gap-4 lg:flex-row">
+    <div class="flex flex-col items-center lg:items-start text-center lg:text-left lg:w-1/2">
+      <h1 class="text-lg font-bold mt-4">Formulario de contacto</h1>
+      <p class="text-gray-600  max-md:text-xs">Si prefieres, puedes escribirnos a través de nuestro formulario y te responderemos lo antes posible.</p>
+    </div>
+    <form class="flex flex-col gap-4 lg:mt-4 lg:w-1/2 lg:max-w-96 w-full" id="contact-form">
+      <input type="text" name="nombre" id="nombre" placeholder="Nombre" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" required />
+      <input type="tel" name="phone" id="phone" placeholder="Teléfono" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" />
+      <input type="email" name="email" id="email" placeholder="Correo electrónico" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" />
+      <textarea name="mensaje" id="mensaje" rows="4" placeholder="Mensaje" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]"></textarea>
+      <button type="submit" class="bg-[--rojo] text-white font-semibold py-2 px-4 rounded-lg hover:bg-red-700 transition-colors" id="btnSubmit">Enviar</button>
+      <p id="status" class="text-[--rojo] text-center font-semibold text-lg my-2 hidden"></p>  
+    </form>
+  </section>
 </Layout>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" />
+<script type="text/javascript">
+  (function(){
+     emailjs.init({
+       publicKey: "_Avl_iSklEV77WDW6",
+     });
+  })();
+</script>
+<script type="text/javascript">
+    const form = document.getElementById("contact-form");
+    const btn = document.getElementById("btnSubmit");
+    const status = document.getElementById("status");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      btn.value = "Enviando...";
+
+      // Usa variables de entorno para los IDs de EmailJS
+      const serviceID = import.meta.env.SECRET_EMAILJS_SERVICE_ID;
+      const templateID = import.meta.env.SECRET_EMAILJS_TEMPLATE_CONTACTO_ID;
+
+      emailjs.sendForm(serviceID, templateID, this)
+        .then((res) => {
+          btn.value = "¡Mensaje enviado!";
+          btn.disabled = true;
+          console.log("Enviado!", res.status);
+          status.style.display = "block";
+          status.innerHTML = "¡Mensaje enviado!";
+        }, (err) => {
+          console.log("Fail:", err);
+        });
+      form.reset();
+    });
+</script>
