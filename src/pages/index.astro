@@ -65,7 +65,7 @@ import Layout from '@/layouts/Layout.astro';
                 </ul>
             </div>
             <div class="max-lg:row-start-5 lg:row-span-3">
-                <form class="mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-lg shadow-[#111]" id="contact-form" data-service-id="{import.meta.env.SECRET_EMAILJS_SERVICE_ID}" data-template-id="{import.meta.env.SECRET_EMAILJS_TEMPLATE_REPARACION_ID}">
+                <form class="mx-auto bg-[#222] border-2 border-[--rojo] p-8 rounded-md shadow-lg shadow-[#111]" id="contact-form">
                     <div class="mb-5">
                         <label for="nombre" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Nombre y apellidos:</label>
                         <input type="text" id="nombre" name="nombre" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu nombre" required />
@@ -136,7 +136,7 @@ import Layout from '@/layouts/Layout.astro';
                 </div>
               </div>
             </section>
-        </div>
+          </div>
     </section>
 </Layout>
 
@@ -157,14 +157,10 @@ import Layout from '@/layouts/Layout.astro';
       e.preventDefault();
       btn.value = "Enviando...";
 
-      // Usa variables de entorno para los IDs de EmailJS
-      const serviceID = form.getAttribute('data-service-id');
-      const templateID = form.getAttribute('data-template-id');
-
-      emailjs.sendForm(serviceID, templateID, this)
+      emailjs.sendForm('service_8qvgx1g', 'template_uer48zb', this)
         .then((res) => {
           btn.value = "¡Mensaje enviado!";
-          btn.disabled = true;
+          btn.disabled = true
           console.log("Enviado!", res.status);
           status.style.display = "block";
           status.innerHTML = "¡Mensaje enviado!";

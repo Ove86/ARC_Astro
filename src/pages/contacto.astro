@@ -49,9 +49,7 @@ import Facebook from '@/icons/Facebook.astro';
       <h1 class="text-lg font-bold mt-4">Formulario de contacto</h1>
       <p class="text-gray-600  max-md:text-xs">Si prefieres, puedes escribirnos a través de nuestro formulario y te responderemos lo antes posible.</p>
     </div>
-    <form class="flex flex-col gap-4 lg:mt-4 lg:w-[500px] w-full" id="contact-form"
-      data-service-id="{import.meta.env.SECRET_EMAILJS_SERVICE_ID}"
-      data-template-id="{import.meta.env.SECRET_EMAILJS_TEMPLATE_CONTACTO_ID}">
+    <form class="flex flex-col gap-4 lg:mt-4 lg:w-[500px] w-full" id="contact-form">
       <input type="text" name="nombre" id="nombre" placeholder="Nombre" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" required />
       <input type="tel" name="phone" id="phone" placeholder="Teléfono" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" />
       <input type="email" name="email" id="email" placeholder="Correo electrónico" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" />
@@ -77,14 +75,12 @@ import Facebook from '@/icons/Facebook.astro';
 
     form.addEventListener("submit", function(e) {
       e.preventDefault();
-      // Obtén los IDs de EmailJS desde los atributos de datos del formulario
-      const serviceID = form.getAttribute('data-service-id');
-      const templateID = form.getAttribute('data-template-id');
+      btn.value = "Enviando...";
 
-      emailjs.sendForm(serviceID, templateID, this)
+      emailjs.sendForm('service_8qvgx1g', 'template_s9flmkf', this)
         .then((res) => {
           btn.value = "¡Mensaje enviado!";
-          btn.disabled = true;
+          btn.disabled = true
           console.log("Enviado!", res.status);
           status.style.display = "block";
           status.innerHTML = "¡Mensaje enviado!";
@@ -92,5 +88,4 @@ import Facebook from '@/icons/Facebook.astro';
           console.log("Fail:", err);
         });
       form.reset();
-        });
-</script>
+    });
