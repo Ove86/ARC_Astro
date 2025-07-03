@@ -13,21 +13,29 @@ const { title, description, mainImage } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang="es" dir="ltr">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="description" content={description} />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel='canonical' href='https://arcmoto.com'/>		
+		<link rel="alternate icon" href="/favicon.ico" type="image/x-icon">
+		<link rel="canonical" href={Astro.url.href} />	
 		<meta property="og:title" content=`ARC | ${title}` />
 		<meta property="og:url" content={Astro.url} />
 		<meta property="og:locale" content="es_ES"/>
 		<meta property="og:description" content={description} />
 		<meta property="og:site_name" content="ARC" />
 		<meta property="og:image" content=`https://www.arcmoto.com/${mainImage}` />
+		<meta property="og:type" content="website" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={`${title} | ARC Moto`} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content=`https://www.arcmoto.com/${mainImage}` />
 		<meta name='robots' content='index, follow'/>
-		<title>ARC | {title}</title>
+		<title>{title} | ARC - Ropa de moto a medida</title>
 	</head>
 	<body>
 	  <Header />
