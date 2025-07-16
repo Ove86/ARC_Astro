@@ -11,7 +11,9 @@
                     "color": "#BBFF00",
                     "precio": 650,
                     "colorea": "mono-le-mans-1pieza",
-                    "coloreaDos" : "mono-le-mans-2piezas"                
+                    "coloreaDos" : "mono-le-mans-2piezas",
+                    "svg1": "src/pages/monos/colores/le-mans-1pieza.svg",
+                    "svg2": "src/pages/monos/colores/le-mans-2piezas.svg"
                 },
                 {
                     "id": 2,

@@ -1,0 +1,99 @@
+---
+
+---
+
+<div class="p-6">
+  <h3 class="font-semibold text-right text-lg">Configura tu mono</h3>
+  <form id="formPrecios" class="flex flex-col mt-4">
+    <p class="text-sm">¿Qué necesitas?</p>
+    <select id="piezas" class="rounded my-2 bg-gray-300">
+      <option value="650">Dos piezas </option>
+      <option value="670">Una pieza </option>
+      <option value="370">Sólo cazadora </option>
+      <option value="330">Sólo pantalón </option>
+    </select>
+    <p class="text-sm">Protección de espalda:</p>
+    <select id="espaldera" class="rounded my-2 bg-gray-300">
+      <option value="0">Sin espaldera interior</option>
+      <option value="28">Con espaldera interior</option>
+    </select>
+    <p class="text-sm">Joroba aerodinámica:</p>
+    <select id="joroba" class="rounded my-2 bg-gray-300">
+      <option value="0">Sin joroba aerodinámica</option>
+      <option value="50">Con joroba aerodinámica </option>
+    </select>
+    <p class="text-sm">Protecciones de titanio:</p>
+    <select id="titanio" class="rounded my-2 bg-gray-300">
+      <option value="0">Sin protecciones de titanio</option>
+      <option value="0">Titanio en hombros</option>
+      <option value="0">Titanio en hombros y codos </option>
+      <option value="28">Titanio en hombros y sliders en codos</option>
+    </select>
+    <p class="text-sm">Piel micro-perforada:</p>
+    <select id="perforado" class="rounded my-2 bg-gray-300">
+      <option value="0">Sin perforar </option>
+      <option value="15">Piel micro-perforada </option>
+    </select>
+  </form>
+  <h2 class="text-2xl font-semibold text-gray-900 mt-4">Precio: <span class="text-[--rojo]" id="precioTotal">650</span><span class="text-[--rojo]">€</span></h2>
+</div>
+
+<script>
+  const selects = document.querySelectorAll('#formPrecios select') as NodeListOf<HTMLSelectElement>;
+    const precioTotalSpan = document.getElementById('precioTotal') as HTMLSpanElement | null;
+    const piezasSelect = document.getElementById('piezas') as HTMLSelectElement | null;
+    const jorobaSelect = document.getElementById('joroba') as HTMLSelectElement | null;
+    const titanioSelect = document.getElementById('titanio') as HTMLSelectElement | null;
+    const espalderaSelect = document.getElementById('espaldera') as HTMLSelectElement | null;
+
+        // Función para actualizar el precio total
+        function actualizarPrecioTotal() {
+            let precioTotal = 0;
+            selects.forEach(select => {
+                precioTotal += parseInt(select.value, 10);
+            });
+
+            // Verificar el valor de #piezas
+            if (piezasSelect && jorobaSelect && titanioSelect && espalderaSelect) {
+              if (piezasSelect.value == "330") {
+                jorobaSelect.value = "0";
+                jorobaSelect.disabled = true;
+                titanioSelect.value = "0";
+                espalderaSelect.value = "0";
+                titanioSelect.disabled = true;
+                espalderaSelect.disabled = true;
+              } else {
+                jorobaSelect.disabled = false;
+                titanioSelect.disabled = false;
+                espalderaSelect.disabled = false;
+              }
+
+              if (piezasSelect.value == "670") {
+                jorobaSelect.options[1].value = "0";
+                jorobaSelect.selectedIndex = 1;
+                jorobaSelect.disabled = true;
+              } else {
+                jorobaSelect.options[1].value = "50";
+                jorobaSelect.disabled = false;
+              }
+            }
+
+            // Volver a calcular el precio total después de cambiar el valor de joroba
+            precioTotal = 0;
+            selects.forEach(select => {
+                precioTotal += parseInt(select.value, 10);
+            });
+
+            if (precioTotalSpan) {
+              precioTotalSpan.textContent = precioTotal.toString();
+            }
+        }
+
+        // Añadir evento de cambio a cada select para actualizar el precio total
+        selects.forEach(select => {
+            select.addEventListener('change', actualizarPrecioTotal);
+        });
+
+        // Inicializar el precio total al cargar la página
+        actualizarPrecioTotal();
+</script>
