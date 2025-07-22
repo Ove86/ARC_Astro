@@ -5,6 +5,8 @@ import LeMans1 from "@/components/monos/LeMans1.astro";
 import Assen1 from "@/components/monos/Assen1.astro";
 import Boxes1 from "@/components/monos/Boxes1.astro";
 import Cheste1 from "@/components/monos/Cheste1.astro";
+import Monza1 from "@/components/monos/Monza1.astro";
+import Sepang1 from "@/components/monos/Sepang1.astro";
 
 export async function getStaticPaths() { 
   const monosProd = productos.catalogo[0].monos
@@ -15,13 +17,12 @@ export async function getStaticPaths() {
       params: {slug: mono.svg1},
       props: {nombre:mono.nombre,
               imagen:mono.imagen,
-              svg1: mono.svg1,
-              svg2: mono.svg2,
+              svg1: mono.svg1
              }
     }    
   })
 }
-const {nombre, imagen, svg1, svg2} = Astro.props;
+const {nombre, imagen, svg1} = Astro.props;
 ---
 
 <Layout title={`Diseña tu mono ${nombre}`} description="Mono a medida de 1 o 2 piezas totalmente personalizado." mainImage={imagen}>
@@ -59,19 +60,23 @@ const {nombre, imagen, svg1, svg2} = Astro.props;
       
       <button
         class="px-4 py-2 mb-6 bg-red-500 hover:bg-red-700 rounded text-white mx-auto block max-md:hidden"
-        id="download-svg"
+        id="descargar-diseño"
         type="button"
       >        
       Guardar diseño
       </button>
 
-      {
-        svg1 === "LeMans1" ? <LeMans1 /> :
-        svg1 === "Assen1" ? <Assen1 /> :
-        svg1 === "Boxes1" ? <Boxes1 /> :
-        svg1 === "Cheste1" ? <Cheste1 /> :
-        <p class="text-red-500 text-center">Mono no encontrado</p>
-      }
+      <div class="svg-container">
+        {
+          svg1 === "LeMans1" ? <LeMans1 /> :
+          svg1 === "Assen1" ? <Assen1 /> :
+          svg1 === "Boxes1" ? <Boxes1 /> :
+          svg1 === "Cheste1" ? <Cheste1 /> :
+          svg1 === "Monza1" ? <Monza1 /> :
+          svg1 === "Sepang1" ? <Sepang1 /> :
+          <p class="text-red-500 text-center">Mono no encontrado</p>
+        }
+      </div>
 
       <div class="flex flex-row-reverse relative top-5 md:-top-[400px] left-0 md:-left-[40%] m-auto gap-x-2 bg-white border-gray-500 border-2 rounded p-2 w-[300px] shadow-md md:-rotate-90">
         <button class="bg-black size-4 border-gray-500 border-[1px] rounded-sm" value="#000000" id="color" title="Color Negro"></button>
@@ -89,7 +94,7 @@ const {nombre, imagen, svg1, svg2} = Astro.props;
       </div>
       <button
         class="px-4 py-2 mt-10 lg:mt-2 bg-red-500 hover:bg-red-700 rounded text-white mx-auto block lg:hidden"
-        id="download-svg"
+        id="descargar-diseño"
         type="button"
       >
         Guardar diseño
@@ -128,49 +133,42 @@ const {nombre, imagen, svg1, svg2} = Astro.props;
     group.addEventListener('click', changeFill);
   });
 
-  // Descargar el SVG como JPG
-  document.getElementById('download-svg').addEventListener('click', function () {
-    const svgElement = document.getElementById('leMains') as unknown as SVGSVGElement;
-    // Clonar el SVG para conservar los estilos inline actuales
-    const clone = svgElement.cloneNode(true);
-
-    // Copiar los estilos de fill actuales de los paths y polygons
-    const origPaths = svgElement.querySelectorAll('path, polygon');
-    const clonePaths = (clone as SVGElement).querySelectorAll('path, polygon');
-    origPaths.forEach((orig, i) => {
-      const origEl = orig as SVGElement;
-      if (origEl.style && origEl.style.fill) {
-        clonePaths[i].setAttribute('fill', origEl.style.fill);
+  document.querySelectorAll('#descargar-diseño').forEach(btn => {
+    btn.addEventListener('click', function () {
+      // Busca el SVG dentro del contenedor
+      const svgContainer = document.querySelector('.svg-container');
+      const svg = svgContainer.querySelector('svg');
+      if (!svg) {
+        alert('No se encontró el SVG');
+        return;
       }
+
+      // Serializa el SVG a string
+      const serializer = new XMLSerializer();
+      const svgString = serializer.serializeToString(svg);
+
+      // Crea una imagen a partir del SVG serializado
+      const img = new Image();
+      const svgBlob = new Blob([svgString], {type: 'image/svg+xml;charset=utf-8'});
+      const url = URL.createObjectURL(svgBlob);
+
+      img.onload = function() {
+        // Crea un canvas con el tamaño del SVG
+        const canvas = document.createElement('canvas');
+        canvas.width = svg.width.baseVal.value || 800;
+        canvas.height = svg.height.baseVal.value || 800;
+        const ctx = canvas.getContext('2d');
+        // Dibuja la imagen SVG en el canvas
+        ctx.drawImage(img, 0, 0);
+        // Descarga la imagen como JPG
+        const link = document.createElement('a');
+        link.download = "Diseño Mono ARC.jpg";
+        link.href = canvas.toDataURL('image/jpeg', 1.0);
+        link.click();
+        // Limpia el objeto URL
+        URL.revokeObjectURL(url);
+      };
+      img.src = url;
     });
-
-    // Serializar el SVG clonado
-    const serializer = new XMLSerializer();
-    const svgString = serializer.serializeToString(clone);
-
-    // Crear una imagen a partir del SVG serializado
-    const img = new Image();
-    const svgBlob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
-    const url = URL.createObjectURL(svgBlob);
-
-    img.onload = function () {
-      const canvas = document.createElement('canvas');
-      canvas.width = svgElement.viewBox.baseVal.width || 720;
-      canvas.height = svgElement.viewBox.baseVal.height || 500;
-      const ctx = canvas.getContext('2d');
-      // Fondo blanco para JPG
-      ctx.fillStyle = "#fff";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.drawImage(img, 0, 0);
-
-      // Descargar como JPG
-      const link = document.createElement('a');
-      link.download = 'diseño.jpg';
-      link.href = canvas.toDataURL('image/jpeg', 0.92);
-      link.click();
-
-      URL.revokeObjectURL(url);
-    };
-    img.src = url;
   });
 </script>
