@@ -158,6 +158,8 @@ const {nombre, imagen, svg1} = Astro.props;
         canvas.width = svg.width.baseVal.value || 800;
         canvas.height = svg.height.baseVal.value || 800;
         const ctx = canvas.getContext('2d');
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
         // Dibuja la imagen SVG en el canvas
         ctx.drawImage(img, 0, 0);
         // Descarga la imagen como JPG
