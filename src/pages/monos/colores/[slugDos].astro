@@ -155,10 +155,9 @@ const {nombre, imagen, svg2} = Astro.props;
       img.onload = function() {
         // Crea un canvas con el tamaño del SVG
         const canvas = document.createElement('canvas');
-        canvas.width = svg.width.baseVal.value || 800;
-        canvas.height = svg.height.baseVal.value || 800;
+        canvas.width = (svg.width.baseVal.value || 800)*3;
+        canvas.height = (svg.height.baseVal.value || 800)*3;
         const ctx = canvas.getContext('2d');
-        // Dibuja la imagen SVG en el canvas
         ctx.fillStyle = "#fff";
         ctx.fillRect(0, 0, canvas.width, canvas.height);
         ctx.drawImage(img, 0, 0);
