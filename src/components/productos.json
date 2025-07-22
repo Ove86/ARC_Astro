@@ -10,10 +10,10 @@
                     "imagen": "/catalogo/monos/lista/le-mans.webp",
                     "color": "#BBFF00",
                     "precio": 650,
-                    "colorea": "mono-le-mans-1pieza",
-                    "coloreaDos" : "mono-le-mans-2piezas",
-                    "svg1": "src/pages/monos/colores/le-mans-1pieza.svg",
-                    "svg2": "src/pages/monos/colores/le-mans-2piezas.svg"
+                    "colorea": "le-mans-1pieza",
+                    "coloreaDos": "le-mans-2piezas",
+                    "svg1": "LeMans1",
+                    "svg2": "LeMans2"
                 },
                 {
                     "id": 2,
@@ -22,8 +22,10 @@
                     "imagen": "/catalogo/monos/lista/sepang.webp",
                     "color": "#FF5D00",
                     "precio": 650,
-                    "colorea": "mono-sepang-1pieza",
-                    "coloreaDos" : "mono-sepang-2piezas" 
+                    "colorea": "sepang-1pieza",
+                    "coloreaDos" : "sepang-2piezas",
+                    "svg1": "Sepang1",
+                    "svg2": "Sepang2" 
                 },
                 {
                     "id": 3,
@@ -32,8 +34,10 @@
                     "imagen": "/catalogo/monos/lista/cheste.webp",
                     "color":"#FF00F0",
                     "precio": 650,
-                    "colorea": "mono-cheste-1pieza",
-                    "coloreaDos" : "mono-cheste-2piezas" 
+                    "colorea": "cheste-1pieza",
+                    "coloreaDos" : "cheste-2piezas",
+                    "svg1": "Cheste1",
+                    "svg2": "Cheste2" 
                 },
                 {
                     "id": 4,
@@ -42,8 +46,10 @@
                     "imagen": "/catalogo/monos/lista/boxes.webp",
                     "color":"#009EFF",
                     "precio": 650,
-                    "colorea": "mono-boxes-1pieza",
-                    "coloreaDos" : "mono-boxes-2piezas" 
+                    "colorea": "boxes-1pieza",
+                    "coloreaDos" : "boxes-2piezas",
+                    "svg1": "Boxes1",
+                    "svg2": "Boxes2" 
                 },
                 {
                     "id": 5,
@@ -52,8 +58,10 @@
                     "imagen": "/catalogo/monos/lista/monza.webp",
                     "color":"#00FF1B",
                     "precio": 650,
-                    "colorea": "mono-monza-1pieza",
-                    "coloreaDos" : "mono-monza-2piezas" 
+                    "colorea": "monza-1pieza",
+                    "coloreaDos" : "monza-2piezas",
+                    "svg1": "Monza1",
+                    "svg2": "Monza2" 
                 },
                 {
                     "id": 6,
@@ -62,8 +70,10 @@
                     "imagen": "/catalogo/monos/lista/assen.webp",
                     "color":"#FF0000",
                     "precio": 650,
-                    "colorea": "mono-assen-1pieza",
-                    "coloreaDos" : "mono-assen-2piezas" 
+                    "colorea": "assen-1pieza",
+                    "coloreaDos" : "assen-2piezas",
+                    "svg1": "Assen1",
+                    "svg2": "Assen2" 
                 }
             ],
             "custom":[

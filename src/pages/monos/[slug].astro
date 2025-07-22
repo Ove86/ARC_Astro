@@ -21,12 +21,14 @@ export async function getStaticPaths(){
               imagen:mono.imagen,
               slug:mono.slug,
               colorea:mono.colorea,
-              coloreaDos:mono.coloreaDos
+              coloreaDos:mono.coloreaDos,
+              svg1: mono.svg1,
+              svg2: mono.svg2,
              }
     }    
   })
 }
-const {nombre, imagen, colorea, coloreaDos} = Astro.props
+const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
 ---
 
 <Layout title=`Mono a medida ${nombre}` description=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` mainImage={imagen}>
@@ -88,8 +90,8 @@ const {nombre, imagen, colorea, coloreaDos} = Astro.props
           <PrecioMono />
         </div>
         <div class="grid lg:grid-cols-3 lg:grid-rows-1 gap-4 mt-6 mb-10">
-            <a href=`/monos/colores/${colorea}` target="_blank" class="bg-[#333] hover:bg-gray-500 text-white text-center lg:rounded p-4 font-semibold transition-colors">Diseña tu mono de 1 pieza</a>
-            <a href=`/monos/colores/${coloreaDos}` target="_blank" class="bg-[#333] hover:bg-gray-500 text-white text-center lg:rounded p-4 font-semibold transition-colors">Diseña tu mono de 2 piezas</a>
+            <a href={`/monos/colores/${svg1}`} target="_blank" class="bg-[#333] hover:bg-gray-500 text-white text-center lg:rounded p-4 font-semibold transition-colors">Diseña tu mono de 1 pieza</a>
+            <a href={`/monos/colores/${svg2}`} target="_blank" class="bg-[#333] hover:bg-gray-500 text-white text-center lg:rounded p-4 font-semibold transition-colors">Diseña tu mono de 2 piezas</a>
             <a href="/medidas" target="_blank" class="bg-[--rojo] hover:bg-red-600 text-white text-center lg:rounded p-4 font-semibold transition-colors object-fill">Hoja de medidas</a>
         </div>
       </div>
