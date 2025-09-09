@@ -177,7 +177,7 @@ import Layout from '@/layouts/Layout.astro';
 <script type="text/javascript">
   (function(){
      emailjs.init({
-       publicKey: import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY,
+       publicKey: "{Astro.env.PUBLIC_EMAILJS_PUBLIC_KEY}",
      });
   })();
 
@@ -190,8 +190,8 @@ import Layout from '@/layouts/Layout.astro';
     btn.value = "Enviando...";
 
     emailjs.sendForm(
-      import.meta.env.PUBLIC_EMAILJS_SERVICE_ID,
-      import.meta.env.PUBLIC_EMAILJS_TEMPLATE_REPARACION_ID,
+      "{Astro.env.PUBLIC_EMAILJS_SERVICE_ID}",
+      "{Astro.env.PUBLIC_EMAILJS_TEMPLATE_REPARACION_ID}",
       this
     ).then((res) => {
       btn.value = "¡Mensaje enviado!";
