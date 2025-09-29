@@ -18,6 +18,7 @@ export async function getStaticPaths(){
       props: {precio:accesorio.precio,
               nombre:accesorio.nombre,
               imagen:accesorio.imagen,
+              medidas:accesorio.medidas,
               descripcion:accesorio.descripcion, 
               caracteristica1:accesorio.caracteristica1,
               caracteristica2:accesorio.caracteristica2,
@@ -29,7 +30,7 @@ export async function getStaticPaths(){
     }
   })
 }
-const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteristica3, caracteristica4, caracteristica5, caracteristica6, imagen} = Astro.props
+const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteristica3, caracteristica4, caracteristica5, caracteristica6, imagen, medidas} = Astro.props
 ---
 
 <Layout title=`Pantalón de cordura ${nombre}` description={descripcion} mainImage={imagen}>
@@ -72,7 +73,7 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
       <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96">
         <h1 class="text-gray-800 font-bold text-xl uppercase">{nombre}</h1>
         <p class="text-gray-600 text-balance font-semibold">{descripcion}</p>
-        <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4">
+        <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4 mb-4">
           <Costuras class="h-6 fill-[#444] ml-0" />
           <div class="col-span-3 text-sm text-pretty">{caracteristica1}.</div>
           <Velcro class="row-start-2 h-6 fill-[#444] ml-0" />
@@ -86,7 +87,11 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
           <Espaldera class="row-start-6 h-6 fill-[#444] stroke-[#444] ml-0" />
           <div class="col-span-3 row-start-6 text-sm text-pretty">{caracteristica6}.</div>
         </div>
-        <p class="mt-8 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-[--rojo] font-semibold">{precio}€</span></p>
+        {medidas && (
+          <a href={`/medidas/cordura/${medidas}.pdf`} target="_blank" class="px-4 py-2 bg-red-500 hover:bg-red-800 rounded font-semibold text-white">Tabla de medidas</a>
+        )}
+        <p class="mt-6 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-[--rojo] font-semibold">{precio}€</span></p>
+        <p class=" text-xs text-gray-800 text-center lg:text-left">Consulta tallas disponibles en tienda</p>
       </div>
     </div>
 </Layout>
