@@ -7,6 +7,7 @@ import Boxes1 from "@/components/monos/Boxes1.astro";
 import Cheste1 from "@/components/monos/Cheste1.astro";
 import Monza1 from "@/components/monos/Monza1.astro";
 import Sepang1 from "@/components/monos/Sepang1.astro";
+import Racing1 from "@/components/monos/Racing1.astro";
 
 export async function getStaticPaths() { 
   const monosProd = productos.catalogo[0].monos
@@ -74,6 +75,7 @@ const {nombre, imagen, svg1} = Astro.props;
           svg1 === "Cheste1" ? <Cheste1 /> :
           svg1 === "Monza1" ? <Monza1 /> :
           svg1 === "Sepang1" ? <Sepang1 /> :
+          svg1 === "Racing1" ? <Racing1 /> :
           <p class="text-red-500 text-center">Mono no encontrado</p>
         }
       </div>

@@ -74,6 +74,18 @@
                     "coloreaDos" : "assen-2piezas",
                     "svg1": "Assen1",
                     "svg2": "Assen2" 
+                },
+                {
+                    "id": 6,
+                    "nombre": "Racing",
+                    "slug": "mono-a-medida-racing",
+                    "imagen": "/catalogo/monos/lista/assen.webp",
+                    "color":"#FF0000",
+                    "precio": 650,
+                    "colorea": "assen-1pieza",
+                    "coloreaDos" : "assen-2piezas",
+                    "svg1": "Racing1",
+                    "svg2": "Assen2" 
                 }
             ],
             "custom":[
