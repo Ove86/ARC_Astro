@@ -618,7 +618,20 @@
                     "descripcion1": "· Los nudillos están protegidos por un protector invisible de TPU que se encuentra entre el forro y el tejido.",
                     "descripcion2": "· La palma de la mano está fabricada con diferentes tipos de materiales para que tengas un buen grip.",
                     "descripcion3": "· Dedo índice táctil.",
-                    "color": "#FF0000",
+                    "color": "#FF00F0",
+                    "precio": 50
+                },
+                {
+                    "id": 43,
+                    "nombre": "Delta",
+                    "marca": "Rainers",
+                    "slug": "guantes-delta",
+                    "imagen": "/catalogo/guantes/lista/delta.webp",
+                    "descripcion": "Guante touring de verano, fabricado en piel y malla 3D de poliéster, este guante nos proporciona una ventilación y elasticidad extra.",
+                    "descripcion1": "· Fabricado en piel y malla 3D de poliéster ventilado.",
+                    "descripcion2": "· Protector de TPU en dedos y nudillos.",
+                    "descripcion3": "· Refuerzo de piel antideslizante en la palma de la mano.",
+                    "color": "#BBFF00",
                     "precio": 50
                 },
                 {
@@ -627,7 +640,7 @@
                     "marca": "MotardZone",
                     "slug": "guantes-masai",
                     "imagen": "/catalogo/guantes/lista/masai-fluor.webp",
-                    "descripcion": "Guantes cortos de cordura para entretiempo reforzados. Varios colores.",
+                    "descripcion": "Guantes cortos de cordura para verano reforzados. Varios colores.",
                     "color": "#FF0000",
                     "precio": 30
                 },
@@ -638,7 +651,7 @@
                     "slug": "guantes-custom",
                     "imagen": "/catalogo/guantes/lista/custom.webp",
                     "descripcion": "Guantes cortos con dedos cortados.",
-                    "color": "#BBFF00",
+                    "color": "#009EFF",
                     "precio": 15
                 },
                 {
