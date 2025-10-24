@@ -19,12 +19,13 @@ export async function getStaticPaths(){
       props: {nombre:cazadora.nombre,
               precio:cazadora.precio,
               descripcion:cazadora.descripcion,
-              imagen:cazadora.imagen
+              imagen:cazadora.imagen,
+              imagen2:cazadora.imagen2
              }
     }    
   })
 }
-const {nombre, imagen, descripcion, precio} = Astro.props
+const {nombre, imagen, imagen2, descripcion, precio} = Astro.props;
 ---
 
 <Layout title=`Cazadora de piel a medida ${nombre}` description={descripcion} mainImage={imagen}>
@@ -58,10 +59,12 @@ const {nombre, imagen, descripcion, precio} = Astro.props
   </nav>  
   <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200">
     <div class="flex mx-auto">
-      <img src={imagen} alt={descripcion} class="py-6 max-h-[90vh] max-w-[90%] w-auto m-auto drop-shadow-lg" id="imagenMono"/>
-      <button id="buttonReverso" class="relative size-10 top-10 right-12 max-md:p-6">
+      <img src={imagen} alt={descripcion} class="py-6 max-h-[90vh] max-w-[90%] w-auto m-auto drop-shadow-lg" id="imagenCaz" data-src1={imagen} data-src2={imagen2} data-current="1"/>
+      {imagen2 ?
+      <button id="buttonReverso" class="relative size-10 top-10 right-12 max-md:p-6" aria-label="Ver el reverso de la cazadora">
         <Reverso class="size-8 fill-[--rojo] hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
       </button>
+      : null}
     </div>
     <div class="lg:col-span-2">
       <div class="m-6 rounded">
@@ -114,33 +117,25 @@ const {nombre, imagen, descripcion, precio} = Astro.props
   </div>
 
   <script>
-    const boton = document.querySelector('#buttonReverso')
-    boton.addEventListener('click', function(){
-      var imagen = document.getElementById('imagenMono') as HTMLImageElement
-      var src = imagen.src;
+    const btnReverso = document.getElementById('buttonReverso');
+    const imagenElem = document.getElementById('imagenCaz');
 
-            // Encontrar la posición de la última aparición de '.webp'
-            var indexWebp = src.lastIndexOf('.webp');
+    if (btnReverso && imagenElem) {
+      btnReverso.addEventListener('click', () => {
+        const src1 = imagenElem.dataset.src1;
+        const src2 = imagenElem.dataset.src2;
+        const current = imagenElem.dataset.current || '1';
 
-            if (indexWebp !== -1) {
-                // Extraer la parte de la URL antes de '.webp'
-                var baseUrl = src.substring(0, indexWebp);
+        if (current === '1' && src2) {
+          (imagenElem as HTMLImageElement).src = src2;
+          imagenElem.dataset.current = '2';
+        } else if (src1) {
+          (imagenElem as HTMLImageElement).src = src1;
+          imagenElem.dataset.current = '1';
+        }
+      });
+    }
 
-                // Verificar si el carácter antes de '.webp' es un '2'
-                if (baseUrl.endsWith('2')) {
-                    // Eliminar el '2'
-                    baseUrl = baseUrl.slice(0, -1);
-                } else {
-                    // Añadir '2' antes de '.webp'
-                    baseUrl += '2';
-                }
-                // Construir la nueva URL
-                var newSrc = baseUrl + src.substring(indexWebp);
-
-                // Asignar la nueva URL a la imagen
-                imagen.src = newSrc;
-            }
-    })
     const selects = document.querySelectorAll('#formPrecios select');
     const precioTotalSpan = document.getElementById('precioTotal'); 
 
@@ -148,9 +143,9 @@ const {nombre, imagen, descripcion, precio} = Astro.props
         function actualizarPrecioTotal() {
             let precioTotal = 0;
             selects.forEach(select => {
-                precioTotal += parseInt(select.value, 10);
+                precioTotal += parseInt((select as HTMLSelectElement).value, 10);
             });
-            precioTotalSpan.textContent = precioTotal;
+            precioTotalSpan.textContent = precioTotal.toString();
         }
 
         // Añadir evento de cambio a cada select para actualizar el precio total
