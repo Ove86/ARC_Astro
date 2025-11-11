@@ -948,6 +948,13 @@
                     "color": "#00FF1B",
                     "precio": 50
                 }
+            ],
+            "monoRacing":[
+                {
+                    "id": 666,
+                    "nombre": "Racing",
+                    "imagen": "/catalogo/monos/lista/le-mans.webp"
+                }
             ]
         }
     ]
