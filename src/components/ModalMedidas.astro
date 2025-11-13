@@ -1,0 +1,58 @@
+---
+const { medidas } = Astro.props;
+---
+
+<div
+  id="modal-medidas"
+  class="fixed inset-0 bg-black/50 flex justify-center items-center z-50 opacity-0 pointer-events-none transition-opacity duration-300"
+>
+  <div
+    id="modal-content"
+    class="bg-white rounded-2xl shadow-xl p-4 relative max-w-lg w-[90%] transform scale-95 transition-transform duration-300"
+  >
+    <button
+      id="closeModalMedidas"
+      class="absolute top-2 right-3 bg-red-500 hover:text-gray-400 text-white font-bold sm:text-xs md:text-base transition-colors p-2 rounded"
+      aria-label="Cerrar"
+    >
+      ✕
+    </button>
+
+    <img
+      src={`/medidas/cordura/${medidas}.png`}
+      alt={`Tabla de medidas de ${medidas}`}
+      class="w-full h-auto rounded-md select-none p-2 md:px-8"
+    />
+  </div>
+</div>
+
+<script>
+  const openBtn = document.getElementById('openMedidas');
+  const modal = document.getElementById('modal-medidas');
+  const modalContent = document.getElementById('modal-content');
+  const closeBtn = document.getElementById('closeModalMedidas');
+
+  function openModal() {
+    modal.classList.remove('pointer-events-none');
+    modal.classList.add('opacity-100');
+    modalContent.classList.remove('scale-95');
+    modalContent.classList.add('scale-100');
+  }
+
+  function closeModal() {
+    modal.classList.remove('opacity-100');
+    modalContent.classList.remove('scale-100');
+    modalContent.classList.add('scale-95');
+    setTimeout(() => {
+      modal.classList.add('pointer-events-none');
+    }, 300);
+  }
+
+  if (openBtn && modal && closeBtn) {
+    openBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+  }
+</script>

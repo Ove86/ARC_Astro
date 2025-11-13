@@ -10,15 +10,15 @@ import Velcro from "@/icons/monos/velcro.astro";
 import productos from "@/components/productos.json"
 
 export async function getStaticPaths(){
-  const accesProd = productos.catalogo[0].cordura[0].verano
+  const cazVerano = productos.catalogo[0].cordura[0].verano
   
-  return accesProd.map(accesorio => {
+  return cazVerano.map(producto => {
     return {
-      params: {slug:accesorio.slug},
-      props: {precio:accesorio.precio,
-              nombre:accesorio.nombre,
-              imagen:accesorio.imagen,
-              descripcion:accesorio.descripcion
+      params: {slug:producto.slug},
+      props: {precio:producto.precio,
+              nombre:producto.nombre,
+              imagen:producto.imagen,
+              descripcion:producto.descripcion
              }
     }
   })

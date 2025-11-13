@@ -305,7 +305,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasDuna",
+                            "medidas": "duna",
                             "color": "#FF00F0",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -325,7 +325,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasTrack",
+                            "medidas": "track",
                             "color": "#009EFF",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -345,7 +345,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasTrack",
+                            "medidas": "track",
                             "color": "#BBFF00",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -365,7 +365,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasTrack",
+                            "medidas": "track",
                             "color": "#FF0000",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -385,7 +385,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasJarama",
+                            "medidas": "jarama",
                             "color": "#00FF1B",
                             "categoria": "cazadoras",
                             "precio": 130
@@ -405,7 +405,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasJarama",
+                            "medidas": "jarama",
                             "color": "#FF00F0",
                             "categoria": "cazadoras",
                             "precio": 130
@@ -425,50 +425,73 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "medidasDeisman",
+                            "medidas": "deisman",
                             "color": "#FF00F0",
                             "categoria": "cazadoras",
                             "precio": 170
                         },
                         {
                             "id": 30,
-                            "nombre": "ridex mujer negro",
+                            "nombre": "electra mujer rosa",
                             "clase": "cazCord",
-                            "slug": "cazadora-cordura-ridex-mujer-black",
-                            "imagen": "/catalogo/cordura/lista/ridex-mujer-black.webp",
-                            "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
-                            "descripcion1": "Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos.",
-                            "descripcion2": "Tensores dobles en brazos y cintura para un mejor ajuste.",
-                            "descripcion3": "Entradas de aire en la zona pectoral y salida de aire en la espalda para una óptima circulación del flujo de aire.",
+                            "slug": "cazadora-cordura-electra-mujer-rosa",
+                            "imagen": "/catalogo/cordura/lista/electra-m-rosa.webp",
+                            "imagen2": "/catalogo/cordura/lista/electra-m-rosa2.webp",
+                            "descripcion": "Modelo para mujer entallado, con mucho estilo fabricado con Poliéster combinado con un material muy resistente a la abrasión, llamado Ripstop. Este modelo se adapta completamente a tu cintura ofreciendo una elegante curvatura, es una chaqueta flexible y cómoda la cual podrás ajustar a tu necesidad tanto en caderas como brazos.",
+                            "descripcion1": "Fabricado en poliéster 600-D y Ripstop. Impermeable y cortavientos.",
+                            "descripcion2": "Botones de cierre automático para ajuste en brazos.",
+                            "descripcion3": "Reflectantes para visibilidad nocturna.",
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
-                            "descripcion5": "Forro térmico desmontable unido con cremallera de nylon.",
-                            "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda.",
+                            "descripcion5": "Forro térmico desmontable con puños elásticos.",
+                            "descripcion6": "Protectores de hombros, codos y espalda (CE) Nivel 1.",
                             "color": "#BBFF00",
+                            "medidas": "electra",
                             "categoria": "cazadoras",
-                            "precio": 125
+                            "precio": 155
                         },
                         {
                             "id": 31,
-                            "nombre": "ridex mujer fluor",
+                            "nombre": "electra mujer negro",
                             "clase": "cazCord",
-                            "slug": "cazadora-cordura-ridex-mujer-fluor",
-                            "imagen": "/catalogo/cordura/lista/ridex-mujer-fluor.webp",
-                            "descripcion": "Cazadora de cordura para mujer impermeable con protecciones homologadas.",
-                            "descripcion1": "Composición externa Shell Poliester Matt 1680D. Impermeable y cortavientos.",
-                            "descripcion2": "Tensores dobles en brazos y cintura para un mejor ajuste.",
-                            "descripcion3": "Entradas de aire en la zona pectoral y salida de aire en la espalda para una óptima circulación del flujo de aire.",
+                            "slug": "cazadora-cordura-electra-mujer-negro",
+                            "imagen": "/catalogo/cordura/lista/electra-m-negro.webp",
+                            "imagen2": "/catalogo/cordura/lista/electra-m-negro2.webp",
+                            "descripcion": "Modelo para mujer entallado, con mucho estilo fabricado con Poliéster combinado con un material muy resistente a la abrasión, llamado Ripstop. Este modelo se adapta completamente a tu cintura ofreciendo una elegante curvatura, es una chaqueta flexible y cómoda la cual podrás ajustar a tu necesidad tanto en caderas como brazos.",
+                            "descripcion1": "Fabricado en poliéster 600-D y Ripstop. Impermeable y cortavientos.",
+                            "descripcion2": "Botones de cierre automático para ajuste en brazos.",
+                            "descripcion3": "Reflectantes para visibilidad nocturna.",
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
-                            "descripcion5": "Forro térmico desmontable unido con cremallera de nylon.",
-                            "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda.",
-                            "color": "#FF5D00",
+                            "descripcion5": "Forro térmico desmontable con puños elásticos.",
+                            "descripcion6": "Protectores de hombros, codos y espalda (CE) Nivel 1.",
+                            "color": "#FF0000",
+                            "medidas": "electra",
                             "categoria": "cazadoras",
-                            "precio": 125
+                            "precio": 155
+                        },
+                        {
+                            "id": 32,
+                            "nombre": "electra mujer fluor",
+                            "clase": "cazCord",
+                            "slug": "cazadora-cordura-electra-mujer-fluor",
+                            "imagen": "/catalogo/cordura/lista/electra-m-fluor.webp",
+                            "imagen2": "/catalogo/cordura/lista/electra-m-fluor2.webp",
+                            "descripcion": "Modelo para mujer entallado, con mucho estilo fabricado con Poliéster combinado con un material muy resistente a la abrasión, llamado Ripstop. Este modelo se adapta completamente a tu cintura ofreciendo una elegante curvatura, es una chaqueta flexible y cómoda la cual podrás ajustar a tu necesidad tanto en caderas como brazos.",
+                            "descripcion1": "Fabricado en poliéster 600-D y Ripstop. Impermeable y cortavientos.",
+                            "descripcion2": "Botones de cierre automático para ajuste en brazos.",
+                            "descripcion3": "Reflectantes para visibilidad nocturna.",
+                            "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
+                            "descripcion5": "Forro térmico desmontable con puños elásticos.",
+                            "descripcion6": "Protectores de hombros, codos y espalda (CE) Nivel 1.",
+                            "color": "#00e5ff",
+                            "medidas": "electra",
+                            "categoria": "cazadoras",
+                            "precio": 155
                         }
                     ],
                     "pantalones":[
                         {
                             "id": 62,
-                            "nombre": "Oxford light",
+                            "nombre": "Oxford long",
                             "marca": "Rainers",
                             "clase": "pantCord",
                             "slug": "pantalon-cordura-oxford-light",
@@ -483,7 +506,7 @@
                             "caracteristica6": "Protecciones homologadas rodillas y caderas extraíbles",
                             "color": "#FF00F0",
                             "categoria": "pantalones",
-                            "medidas": "medidasOxfordLight",
+                            "medidas": "oxfordLong",
                             "precio": 125
                         },
                         {
@@ -501,7 +524,7 @@
                             "caracteristica4": "Cremallera en la cintura para poder acoplar a la cazadora. Cremalleras laterales para ensanchar camal y cierre de pantalón",
                             "caracteristica5": "Forro térmico desmontable unido con cremallera de nylon",
                             "caracteristica6": "Protecciones semi-rígidas en caderas y rodillas",
-                            "medidas": "medidasOxfordShort",
+                            "medidas": "oxfordShort",
                             "color": "#00FF1B",
                             "categoria": "pantalones",
                             "precio": 165
@@ -953,7 +976,7 @@
                 {
                     "id": 666,
                     "nombre": "Racing",
-                    "imagen": "/catalogo/monos/lista/le-mans.webp"
+                    "imagen": "index/header.webp"
                 }
             ]
         }
