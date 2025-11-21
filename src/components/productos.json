@@ -305,7 +305,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "duna",
+                            "medidas": "cordura/duna",
                             "color": "#FF00F0",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -325,7 +325,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "track",
+                            "medidas": "cordura/track",
                             "color": "#009EFF",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -345,7 +345,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "track",
+                            "medidas": "cordura/track",
                             "color": "#BBFF00",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -365,7 +365,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "track",
+                            "medidas": "cordura/track",
                             "color": "#FF0000",
                             "categoria": "cazadoras",
                             "precio": 180
@@ -385,7 +385,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "jarama",
+                            "medidas": "cordura/jarama",
                             "color": "#00FF1B",
                             "categoria": "cazadoras",
                             "precio": 130
@@ -405,7 +405,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable con bolsillo unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "jarama",
+                            "medidas": "cordura/jarama",
                             "color": "#FF00F0",
                             "categoria": "cazadoras",
                             "precio": 130
@@ -425,7 +425,7 @@
                             "descripcion4": "Cremallera en la cintura para poder acoplar al pantalón.",
                             "descripcion5": "Forro térmico desmontable unido con cremallera de nylon.",
                             "descripcion6": "Protecciones semi-rígidas en hombros, codos y espalda. Nivel 1.",
-                            "medidas": "deisman",
+                            "medidas": "cordura/deisman",
                             "color": "#FF00F0",
                             "categoria": "cazadoras",
                             "precio": 170
@@ -445,7 +445,7 @@
                             "descripcion5": "Forro térmico desmontable con puños elásticos.",
                             "descripcion6": "Protectores de hombros, codos y espalda (CE) Nivel 1.",
                             "color": "#BBFF00",
-                            "medidas": "electra",
+                            "medidas": "cordura/electra",
                             "categoria": "cazadoras",
                             "precio": 155
                         },
@@ -464,7 +464,7 @@
                             "descripcion5": "Forro térmico desmontable con puños elásticos.",
                             "descripcion6": "Protectores de hombros, codos y espalda (CE) Nivel 1.",
                             "color": "#FF0000",
-                            "medidas": "electra",
+                            "medidas": "cordura/electra",
                             "categoria": "cazadoras",
                             "precio": 155
                         },
@@ -483,7 +483,7 @@
                             "descripcion5": "Forro térmico desmontable con puños elásticos.",
                             "descripcion6": "Protectores de hombros, codos y espalda (CE) Nivel 1.",
                             "color": "#00e5ff",
-                            "medidas": "electra",
+                            "medidas": "cordura/electra",
                             "categoria": "cazadoras",
                             "precio": 155
                         }
@@ -506,7 +506,7 @@
                             "caracteristica6": "Protecciones homologadas rodillas y caderas extraíbles",
                             "color": "#FF00F0",
                             "categoria": "pantalones",
-                            "medidas": "oxfordLong",
+                            "medidas": "cordura/oxfordLong",
                             "precio": 125
                         },
                         {
@@ -524,7 +524,7 @@
                             "caracteristica4": "Cremallera en la cintura para poder acoplar a la cazadora. Cremalleras laterales para ensanchar camal y cierre de pantalón",
                             "caracteristica5": "Forro térmico desmontable unido con cremallera de nylon",
                             "caracteristica6": "Protecciones semi-rígidas en caderas y rodillas",
-                            "medidas": "oxfordShort",
+                            "medidas": "cordura/oxfordShort",
                             "color": "#00FF1B",
                             "categoria": "pantalones",
                             "precio": 165
@@ -567,34 +567,9 @@
                     "descripcion1": "· Protectores de TPU en nudillos y dedos.",
                     "descripcion2": "· Gran protector para proteger el cúbito.",
                     "descripcion3": "· Dedos meñique y anular unidos para evitar que se separen en caso de caída.",
+                    "medidas": "guantes/spv6",
                     "color": "#BBFF00",
                     "precio": 95
-                },
-                {
-                    "id": 38,
-                    "nombre": "Evo Fluor",
-                    "marca": "MotardZone",
-                    "slug": "guantes-evo-fluor",
-                    "imagen": "/catalogo/guantes/lista/evo-fluor.webp",
-                    "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
-                    "descripcion1": "· Protectores de TPU en nudillos y dedos.",
-                    "descripcion2": "· Gran protector para proteger el cúbito.",
-                    "descripcion3": "· Anti-deslizante en las palmas.",
-                    "color": "#009EFF",
-                    "precio": 59
-                },
-                {
-                    "id": 39,
-                    "nombre": "Evo red",
-                    "marca": "MotardZone",
-                    "slug": "guantes-evo-red",
-                    "imagen": "/catalogo/guantes/lista/evo-red.webp",
-                    "descripcion": "Guantes de media caña en piel para entretiempo reforzados.",
-                    "descripcion1": "· Protectores de TPU en nudillos y dedos.",
-                    "descripcion2": "· Gran protector para proteger el cúbito.",
-                    "descripcion3": "· Anti-deslizante en las palmas.",
-                    "color": "#FF5D00",
-                    "precio": 59
                 },
                 {
                     "id": 41,
@@ -608,6 +583,22 @@
                     "descripcion2": "· Protectores de TPU en la palma de la mano, muñeca, nudillos y dedos.",
                     "descripcion3": "· Cierre mediante doble velcro.",
                     "color": "#009EFF",
+                    "medidas": "guantes/xpro",
+                    "precio": 75
+                },
+                {
+                    "id": 41,
+                    "nombre": "X-Pro Rojo",
+                    "marca": "Rainers",
+                    "slug": "guantes-x-pro-rojo",
+                    "imagen": "/catalogo/guantes/lista/xproR.webp",
+                    "imagen2": "/catalogo/guantes/lista/xpro2.webp",
+                    "descripcion": "Guante Racing, fabricado en piel, con gran protector en los nudillos y la muñeca de TPU para la resistencia de impactos, es un modelo fabricado en largo hacia la zona proximal para cubrir la manga de la chaqueta, también encontraras los dedos y la palma de la mano con protectores, piezas de refuerzo, etc.",
+                    "descripcion1": "· Fabricado en piel.",
+                    "descripcion2": "· Protectores de TPU en la palma de la mano, muñeca, nudillos y dedos.",
+                    "descripcion3": "· Cierre mediante doble velcro.",
+                    "color": "#FF0000",
+                    "medidas": "guantes/xpro",
                     "precio": 75
                 },
                 {
@@ -621,6 +612,7 @@
                     "descripcion1": "· Nudillos protegidos por un protector de TPU.",
                     "descripcion2": "· La palma de la mano está fabricada con diferentes tipos de materiales para que tengas un buen grip.",
                     "descripcion3": "· Cierre con velcro para un mejor ajuste.",
+                    "medidas": "guantes/road",
                     "color": "#00FF1B",
                     "precio": 60
                 },
@@ -634,6 +626,7 @@
                     "descripcion1": "· Los nudillos están protegidos por un protector invisible de TPU que se encuentra entre el forro y el tejido.",
                     "descripcion2": "· La palma de la mano está fabricada con diferentes tipos de materiales para que tengas un buen grip.",
                     "descripcion3": "· Dedo índice táctil.",
+                    "medidas": "guantes/sintra",
                     "color": "#FF00F0",
                     "precio": 50
                 },
@@ -647,6 +640,7 @@
                     "descripcion1": "· Fabricado en piel y malla 3D de poliéster ventilado.",
                     "descripcion2": "· Protector de TPU en dedos y nudillos.",
                     "descripcion3": "· Refuerzo de piel antideslizante en la palma de la mano.",
+                    "medidas": "guantes/delta",
                     "color": "#BBFF00",
                     "precio": 50
                 },
