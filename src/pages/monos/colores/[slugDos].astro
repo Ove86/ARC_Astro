@@ -27,7 +27,7 @@ const {nombre, imagen, svg2} = Astro.props;
 
 <Layout title={`Diseña tu mono ${nombre}`} description="Mono a medida de 1 o 2 piezas totalmente personalizado." mainImage={imagen}>
   <div class="bg-gray-200 w-full lg:h-full mt-14 md:mt-0 pb-12 lg:pb-0">
-    <nav class="flex bg-[--rojo] pt-4 md:pt-2 pb-2 px-4 max-md:fixed w-full z-30" aria-label="Breadcrumb">
+    <nav class="flex bg-red-500 pt-4 md:pt-2 pb-2 px-4 max-md:fixed w-full z-30" aria-label="Breadcrumb">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
           <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
@@ -56,7 +56,7 @@ const {nombre, imagen, svg2} = Astro.props;
       </ol>
     </nav>
     <main class="max-sm:flex max-sm:flex-col max-sm:items-center max-sm:justify-center w-full block max-md:pt-8 max-w-5xl m-auto">
-      <p class="text-center font-semibold lg:text-xl pt-6 pb-6 px-4 lg:p-6">Selecciona <span class="text-[--rojo]">color</span> y luego <span class="text-[--rojo]">haz click</span> en la parte del mono.</p>
+      <p class="text-center font-semibold lg:text-xl pt-6 pb-6 px-4 lg:p-6">Selecciona <span class="text-red-500">color</span> y luego <span class="text-red-500">haz click</span> en la parte del mono.</p>
       
       <button
         class="px-4 py-2 mb-6 bg-red-500 hover:bg-red-700 rounded text-white mx-auto block max-md:hidden"

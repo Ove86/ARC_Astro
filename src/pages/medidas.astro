@@ -6,7 +6,7 @@ import Layout from "@/layouts/Layout.astro";
 <Layout title="¿Qué medidas debo tomarme?" description="Qué medidas necesitamos tomarnos para la fabricación de ropa motera" mainImage="medidas/hojaMedidas.webp">
   <div class="bg-white h-full w-full">
     <main class="md:px-8 flex flex-col gap-4 pb-10 m-auto max-w-4xl" id="#top">
-      <h1 class="text-3xl font-bold text-center text-gray-900 p-4 max-sm:pt-20">¿Qué <span class="text-[--rojo]">medidas</span> debo tomarme?</h1>
+      <h1 class="text-3xl font-bold text-center text-gray-900 p-4 max-sm:pt-20">¿Qué <span class="text-red-500">medidas</span> debo tomarme?</h1>
       <img id="imgMedida" class="w-[900px] h-auto m-auto md:rounded-lg" src="medidas/Paso1.webp" alt="Paso 1 para tomarse medidas" />
       <div class="flex gap-4 justify-center">
         <label class="text-gray-900 font-semibold" for="input1">Paso 1: </label>
@@ -96,20 +96,20 @@ import Layout from "@/layouts/Layout.astro";
         <input id="inputAltura" type="number" placeholder="160" min="90" max="250" maxlength="3" class="border-gray-200 border-2 rounded-lg text-center text-sm w-12" required />
         <label class="text-gray-900">cm</label>
       </div>
-      <button type="button" class="w-full text-white bg-[--rojo] hover:bg-red-500 font-medium md:rounded-lg text-sm px-5 py-2.5 text-center" id="btnResumen">Resumen de tus medidas</button>   
+      <button type="button" class="w-full text-white bg-red-500 hover:bg-red-500 font-medium md:rounded-lg text-sm px-5 py-2.5 text-center" id="btnResumen">Resumen de tus medidas</button>   
     </main>
     <div class="modal-overlay fixed top-0 mt-16 md:mt-0 w-full h-full bg-black bg-opacity-70 hidden justify-center items-center">
       <div class="modal-content w-[80%] md:w-[65%] lg:[w-50%] bg-white rounded-lg p-4">             
         <div class="flex justify-between" id="modal-resumen">
           <div id="options" class="flex flex-col relative top-0 -right-10 gap-4 z-20">
-            <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="close">X</button>          
-            <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="btnImprimir"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M18 7H6V3h12zm0 5.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zm2 2H6v-4H2v-6q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v6h-4z"/></svg></button>
+            <button class="flex justify-center items-center size-6 rounded-full bg-red-500 hover:bg-red-700 font-semibold text-white shadow-lg" id="close">X</button>          
+            <button class="flex justify-center items-center size-6 rounded-full bg-red-500 hover:bg-red-700 font-semibold text-white shadow-lg" id="btnImprimir"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M18 7H6V3h12zm0 5.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zm2 2H6v-4H2v-6q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v6h-4z"/></svg></button>
           </div>
         </div>
       </div>
     </div>
 
-  <a href="#top" class="size-8 bg-[--rojo] hover:bg-red-500 text-white fixed max-md:top-20 lg:bottom-20 lg:left-6 right-4 lg:right-0 rounded-lg shadow-md opacity-50 lg:opacity-100" id="boton"><FlechaArriba class="size-8 fill-white stroke-white m-auto" /></a>        
+  <a href="#top" class="size-8 bg-red-500 hover:bg-red-500 text-white fixed max-md:top-20 lg:bottom-20 lg:left-6 right-4 lg:right-0 rounded-lg shadow-md opacity-50 lg:opacity-100" id="boton"><FlechaArriba class="size-8 fill-white stroke-white m-auto" /></a>        
 </Layout>
 
 
@@ -186,7 +186,7 @@ import Layout from "@/layouts/Layout.astro";
     const valueInputAltura = inputAltura.value;
     modalResumen.innerHTML = `
     <div class="flex flex-col" id="resumen">
-      <h1 class="text-2xl font-bold text-center text-gray-900"><span class="text-[--rojo] titulo">Resumen</span> de tus medidas</h1>
+      <h1 class="text-2xl font-bold text-center text-gray-900"><span class="text-red-500 titulo">Resumen</span> de tus medidas</h1>
       <p class="text-gray-900 font-semibold text-sm mt-4">- Ancho de espalda de hombro a hombro:<span class="text-gray-500"> ${valueInput1} cm.</span></p>
       <p class="text-gray-900 font-semibold text-sm">- Largo de cuello a cintura:<span class="text-gray-500"> ${valueInput2} cm.</span></p>
       <p class="text-gray-900 font-semibold text-sm">- Contorno de pecho por debajo de las axilas:<span class="text-gray-500"> ${valueInput3} cm.</span></p>
@@ -204,8 +204,8 @@ import Layout from "@/layouts/Layout.astro";
       <p class="text-gray-900 font-semibold text-sm">- Altura: <span class="text-gray-500">${valueInputAltura} cm.</span></p>
     </div>
     <div id="options" class="flex flex-col gap-4 z-20">
-      <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="close">X</button>          
-      <button class="flex justify-center items-center size-6 rounded-full bg-[--rojo] hover:bg-red-700 font-semibold text-white shadow-lg" id="btnImprimir"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M18 7H6V3h12zm0 5.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zm2 2H6v-4H2v-6q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v6h-4z"/></svg></button>
+      <button class="flex justify-center items-center size-6 rounded-full bg-red-500 hover:bg-red-700 font-semibold text-white shadow-lg" id="close">X</button>          
+      <button class="flex justify-center items-center size-6 rounded-full bg-red-500 hover:bg-red-700 font-semibold text-white shadow-lg" id="btnImprimir"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M18 7H6V3h12zm0 5.5q.425 0 .713-.288T19 11.5t-.288-.712T18 10.5t-.712.288T17 11.5t.288.713t.712.287M16 19v-4H8v4zm2 2H6v-4H2v-6q0-1.275.875-2.137T5 8h14q1.275 0 2.138.863T22 11v6h-4z"/></svg></button>
     </div>
     `
     // Al hacer click en el boton #close, ocultar el modal

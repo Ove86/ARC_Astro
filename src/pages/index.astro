@@ -46,7 +46,7 @@ import Layout from '@/layouts/Layout.astro';
 
     <section id="catalogo" class="bg-white grid grid-cols-1 grid-rows-7 lg:grid-cols-4 lg:grid-rows-3 gap-4 py-10 px-6 lg:px-8 w-full lg:hidden">
         <a href="/monos-a-medida" class="lg:col-span-2 lg:row-span-2 shadow-md rounded shadow-gray-200 lg:h-[80vh] bg-monoIndex bg-cover bg-left bg-no-repeat h-72">
-            <h2 class="text-white bg-gradient-to-r from-[--rojo] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[80%] relative font-medium">Monos a medida</h2>
+            <h2 class="text-white bg-gradient-to-r from-red-500 to-transparent px-4 py-4 w-[260px] top-52 lg:top-[80%] relative font-medium">Monos a medida</h2>
         </a>
         <a href="/ropa-custom" class="lg:col-span-2 lg:col-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-customIndex bg-cover bg-left bg-no-repeat">
             <h2 class="text-white bg-gradient-to-r from-[#ff8c00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Ropa Custom</h2>
@@ -92,25 +92,25 @@ import Layout from '@/layouts/Layout.astro';
                 </ul>
             </div>
             <div class="max-lg:row-start-5 lg:row-span-3">
-                <form class="mx-auto bg-gray-900 border-2 border-[--rojo] p-8 rounded-md shadow-md shadow-gray-400" id="contact-form">
+                <form class="mx-auto bg-gray-900 border-2 border-red-500 p-8 rounded-md shadow-md shadow-gray-400" id="contact-form">
                     <div class="mb-5">
-                        <label for="nombre" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Nombre y apellidos:</label>
-                        <input type="text" id="nombre" name="nombre" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu nombre" required />
+                        <label for="nombre" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Nombre y apellidos:</label>
+                        <input type="text" id="nombre" name="nombre" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-red-500 focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu nombre" required />
                     </div>
                     <div class="mb-5">
-                        <label for="email" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Email:</label>
-                        <input type="email" id="email" name="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu email" required />
+                        <label for="email" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Email:</label>
+                        <input type="email" id="email" name="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-red-500 focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu email" required />
                     </div>
                     <div class="mb-5">
                         <label for="phone" class="block mb-2 text-sm font-medium text-white">Teléfono:</label>
-                        <input type="tel" id="phone" name="phone" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-[--rojo] focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu teléfono"/>
+                        <input type="tel" id="phone" name="phone" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-red-500 focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu teléfono"/>
                         </div>
                     <div class="mb-5">
-                    <label for="mensaje" class="block mb-2 text-sm font-medium text-white"><span class="text-[--rojo]">* </span>Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-[--rojo] focus:border-red-900" placeholder="Pon aquí tu mensaje..." required />
+                    <label for="mensaje" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-red-500 focus:border-red-900" placeholder="Pon aquí tu mensaje..." required />
                     </div>
-                    <button type="submit" class="text-white bg-[--rojo] hover:bg-red-900 focus:ring-4 focus:outline-none focus:ring-red-900 font-medium rounded-lg text-sm px-6 py-2.5 text-center" id="btnSubmit">Enviar</button>
-                    <p id="status" class="text-[--rojo] text-center font-semibold text-lg my-2 hidden"></p>  
+                    <button type="submit" class="text-white bg-red-500 hover:bg-red-900 focus:ring-4 focus:outline-none focus:ring-red-900 font-medium rounded-lg text-sm px-6 py-2.5 text-center" id="btnSubmit">Enviar</button>
+                    <p id="status" class="text-red-500 text-center font-semibold text-lg my-2 hidden"></p>  
                 </form>
             </div>
             <CardIndex 
@@ -149,21 +149,21 @@ import Layout from '@/layouts/Layout.astro';
                     <div class="mb-10 md:mt-10 lg:mt-0 lg:mb-0">
                       <div class="relative z-[1] block lg:rounded-lg bg-gray-100 md:bg-[hsla(0,0%,100%,0.55)] px-6 py-12 md:shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] backdrop-blur-[10px] md:px-10 lg:-mr-14 max-sm:row-start-2">
                         <h2 class="text-[gray-800] mb-6 text-3xl font-bold">Contacto</h2>
-                        <h4 class="text-xl font-semibold text-[--rojo]">Dirección</h4>
+                        <h4 class="text-xl font-semibold text-red-500">Dirección</h4>
                         <p class="text-gray-800">Calle Altura, 66</p>
                         <p class="text-gray-800">12400 Segorbe (Castellón)</p>
-                        <a href="tel:644401875" class="text-gray-800 hover:text-[--rojo]">644401875</a><br/>
-                        <a href="mailto:info@arcmoto.com" class="text-gray-800 hover:text-[--rojo]">info@arcmoto.com</a><br/>
+                        <a href="tel:644401875" class="text-gray-800 hover:text-red-500">644401875</a><br/>
+                        <a href="mailto:info@arcmoto.com" class="text-gray-800 hover:text-red-500">info@arcmoto.com</a><br/>
                         <a href="https://wa.me/34644401875" class="text-gray-800 hover:text-green-500 font-semibold">Whatsapp</a>
 
-                        <h4 class="text-xl font-semibold mt-4 text-[--rojo]">Accesos</h4>
+                        <h4 class="text-xl font-semibold mt-4 text-red-500">Accesos</h4>
                         <p class="text-gray-800">Desde la autovía A7 toma la salida 31 y sube hacia la parte alta del pueblo.</p>
                         <p class="text-gray-800">Accede a nuestra fábrica a través del camino que te indica el cartel.</p>
                         
-                        <h4 class="text-xl font-semibold mt-4 text-[--rojo]">Horario:</h4>
+                        <h4 class="text-xl font-semibold mt-4 text-red-500">Horario:</h4>
                         <p class="text-gray-800"><span class="font-semibold underline">Lunes a Viernes:</span> De 8 a 13'30 y de 15 a 18.</p>
                         <p class="text-gray-800"><span class="font-semibold underline">Sábado:</span> De 10 a 13'30. Tardes abierto con cita previa.</p>
-                        <p class="text-gray-800 text-xs">Solicita cita a traves de nuestro teléfono <a href="tel:644401875" class="text-[--rojo] hover:text-gray-800 font-semibold">644401875</a> o a través de <a href="https://wa.me/34644401875" class="text-green-500 hover:text-gray-800 font-semibold">Whatsapp</a>.</p>
+                        <p class="text-gray-800 text-xs">Solicita cita a traves de nuestro teléfono <a href="tel:644401875" class="text-red-500 hover:text-gray-800 font-semibold">644401875</a> o a través de <a href="https://wa.me/34644401875" class="text-green-500 hover:text-gray-800 font-semibold">Whatsapp</a>.</p>
                       </div>
                     </div>
                   </div>

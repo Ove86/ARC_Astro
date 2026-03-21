@@ -13,8 +13,8 @@ import Facebook from '@/icons/Facebook.astro';
       <h1 class="text-3xl font-bold">Contacto</h1>
       <p class="text-gray-600"> C/ Altura, 66</p>
       <p class="text-gray-600"> 12400 Segorbe (Castellón)</p>
-      <a href="mailto:info@arcmoto.com" class="text-gray-600 hover:text-[--rojo]">info@arcmoto.com</a>
-      <a href="tel:644401875" class="text-gray-600 hover:text-[--rojo] font-semibold">644 401 875</a>
+      <a href="mailto:info@arcmoto.com" class="text-gray-600 hover:text-red-500">info@arcmoto.com</a>
+      <a href="tel:644401875" class="text-gray-600 hover:text-red-500 font-semibold">644 401 875</a>
       <div class="max-w-96">
         <h1 class="text-lg font-bold mt-4">Horario</h1>
         <p class="text-gray-600"><span class="font-semibold underline">Lunes a Viernes:</span> De 8 a 13'30 y de 15 a 18.</p>
@@ -29,10 +29,10 @@ import Facebook from '@/icons/Facebook.astro';
         <a href="https://wa.me/34644401875" class="text-gray-600 hover:text-green-500 font-semibold" title="Escríbenos por WhatsApp">
           <Whatsapp class="h-6 fill-green-500 hover:fill-green-600" />
         </a>
-        <a href="https://www.instagram.com/arcmoto1" class="text-gray-600 hover:text-[--rojo] font-semibold">
-          <Instagram class="h-6 fill-[--rojo] hover:fill-red-800" />
+        <a href="https://www.instagram.com/arcmoto1" class="text-gray-600 hover:text-red-500 font-semibold">
+          <Instagram class="h-6 fill-red-500 hover:fill-red-800" />
         </a>
-        <a href="https://www.facebook.com/arcmoto1" class="text-gray-600 hover:text-[--rojo] font-semibold">
+        <a href="https://www.facebook.com/arcmoto1" class="text-gray-600 hover:text-red-500 font-semibold">
           <Facebook class="h-6 fill-blue-600 hover:fill-blue-800" />
         </a>
       </div>
@@ -50,12 +50,12 @@ import Facebook from '@/icons/Facebook.astro';
       <p class="text-gray-600  max-md:text-xs">Si prefieres, puedes escribirnos a través de nuestro formulario y te responderemos lo antes posible.</p>
     </div>
     <form class="flex flex-col gap-4 lg:mt-4 lg:w-[500px] w-full" id="contact-form">
-      <input type="text" name="nombre" id="nombre" placeholder="Nombre" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" required />
-      <input type="tel" name="phone" id="phone" placeholder="Teléfono" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" />
-      <input type="email" name="email" id="email" placeholder="Correo electrónico" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]" />
-      <textarea name="mensaje" id="mensaje" rows="4" placeholder="Mensaje" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-[--rojo]"></textarea>
-      <button type="submit" class="bg-[--rojo] text-white font-semibold py-2 px-4 rounded-lg hover:bg-red-700 transition-colors" id="btnSubmit">Enviar</button>
-      <p id="status" class="text-[--rojo] text-center font-semibold text-lg my-2 hidden"></p>  
+      <input type="text" name="nombre" id="nombre" placeholder="Nombre" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" required />
+      <input type="tel" name="phone" id="phone" placeholder="Teléfono" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" />
+      <input type="email" name="email" id="email" placeholder="Correo electrónico" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" />
+      <textarea name="mensaje" id="mensaje" rows="4" placeholder="Mensaje" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
+      <button type="submit" class="bg-red-500 text-white font-semibold py-2 px-4 rounded-lg hover:bg-red-700 transition-colors" id="btnSubmit">Enviar</button>
+      <p id="status" class="text-red-500 text-center font-semibold text-lg my-2 hidden"></p>  
     </form>
   </section>
 </Layout>

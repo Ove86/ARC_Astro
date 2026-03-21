@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-atomic {
+    font-family: 'Atomic', cursive;
+  }
+  .bg-indexImg {
+    background-image: url('/index/header.webp');
+  }
+  .bg-monoIndex {
+    background-image: url('/index/mono.avif');
+  }
+  .bg-vaqueroIndex {
+    background-image: url('/index/ropa-vaquera.avif');
+  }
+  .bg-customIndex {
+    background-image: url('/index/chaleco.avif');
+  }
+  .bg-corduraIndex {
+    background-image: url('/index/cordura.avif');
+  }
+  .bg-guantesIndex {
+    background-image: url('/index/guantes.avif');
+  }
+  .bg-accesoriosIndex {
+    background-image: url('/index/accesorios.avif');
+  }
+  .bg-minimotoIndex {
+    background-image: url('/index/minimoto.avif');
+  }
+  .bg-reparacion {
+    background-image: url('/index/reparacion.avif');
+  }
+  .bg-dibujos {
+    background-image: url('/catalogo/fondoDibujos.webp');
+  }
+  .bg-dibujosAzul {
+    background-image: url('/catalogo/fondoDibujosAzul.webp');
+  }
+  .bg-dibujosGris {
+    background-image: url('/catalogo/fondoDibujosGrisClaro.webp');
+  }
+  .bg-medida1 { background-image: url('/medidas/Paso1.webp'); }
+  .bg-medida2 { background-image: url('/medidas/Paso2.webp'); }
+  .bg-medida3 { background-image: url('/medidas/Paso3.webp'); }
+  .bg-medida4 { background-image: url('/medidas/Paso4.webp'); }
+  .bg-medida5 { background-image: url('/medidas/Paso5.webp'); }
+  .bg-medida6 { background-image: url('/medidas/Paso6.webp'); }
+  .bg-medida7 { background-image: url('/medidas/Paso7.webp'); }
+  .bg-medida8 { background-image: url('/medidas/Paso8.webp'); }
+  .bg-medida9 { background-image: url('/medidas/Paso9.webp'); }
+  .bg-medida10 { background-image: url('/medidas/Paso10.webp'); }
+  .bg-medida11 { background-image: url('/medidas/Paso11.webp'); }
+  .bg-medida12 { background-image: url('/medidas/Paso12.webp'); }
+  .bg-medida13 { background-image: url('/medidas/Paso13.webp'); }
+  .bg-medida14 { background-image: url('/medidas/Paso14.webp'); }
+}

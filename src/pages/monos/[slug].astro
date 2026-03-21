@@ -32,7 +32,7 @@ const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
 ---
 
 <Layout title=`Mono a medida ${nombre}` description=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` mainImage={imagen}>
-  <nav class="flex bg-[--rojo] py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
+  <nav class="flex bg-red-500 py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
     <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
       <li class="inline-flex items-center">
         <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
@@ -64,14 +64,14 @@ const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
     <div class="flex mx-auto">
       <img src={imagen} alt=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` class="py-6 max-h-[90vh] w-auto drop-shadow-lg" id="imagenMono"/>
       <button id="buttonReverso" class=" relative size-10 top-10 max-md:p-6">
-        <Reverso class="size-8 fill-[--rojo] hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+        <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
       </button>
     </div>
     <div class="lg:col-span-2">
       <div class="m-6 rounded">
         <div class="grid lg:grid-cols-2 grid-rows-2 md:grid-rows-[300px_auto] lg:grid-rows-1 bg-gray-100 rounded">
           <div class="p-6">
-            <h3 class="font-semibold text-lg">Características principales <span class="text-[--rojo]">{nombre}</span></h3>
+            <h3 class="font-semibold text-lg">Características principales <span class="text-red-500">{nombre}</span></h3>
             <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-3 mt-4">
               <Costuras class="h-6 fill-[#444] ml-0" />
               <div class="col-span-3 text-sm">Fabricación a medida y con los colores que más te gusten.</div>
@@ -92,7 +92,7 @@ const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
         <div class="grid lg:grid-cols-3 lg:grid-rows-1 gap-4 mt-6 mb-10">
             <a href={`/monos/colores/${svg1}`} target="_blank" class="bg-[#333] hover:bg-gray-500 text-white text-center lg:rounded p-4 font-semibold transition-colors">Diseña tu mono de 1 pieza</a>
             <a href={`/monos/colores/${svg2}`} target="_blank" class="bg-[#333] hover:bg-gray-500 text-white text-center lg:rounded p-4 font-semibold transition-colors">Diseña tu mono de 2 piezas</a>
-            <a href="/medidas" target="_blank" class="bg-[--rojo] hover:bg-red-600 text-white text-center lg:rounded p-4 font-semibold transition-colors object-fill">Hoja de medidas</a>
+            <a href="/medidas" target="_blank" class="bg-red-500 hover:bg-red-600 text-white text-center lg:rounded p-4 font-semibold transition-colors object-fill">Hoja de medidas</a>
         </div>
       </div>
       

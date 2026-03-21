@@ -30,7 +30,7 @@ const {precio, nombre, descripcion, descripcion1, descripcion2, descripcion3, im
 
 <Layout title=`Guante ${nombre}` description={descripcion} mainImage={imagen}>
   <main class="flex flex-col w-full">
-    <nav class="flex bg-[--rojo] py-2 px-4 max-sm:mt-16 sticky z-10 top-0 w-full">
+    <nav class="flex bg-red-500 py-2 px-4 max-sm:mt-16 sticky z-10 top-0 w-full">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
           <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
@@ -82,7 +82,7 @@ const {precio, nombre, descripcion, descripcion1, descripcion2, descripcion3, im
             <ModalMedidas medidas={medidas} key={medidas} />
           </>
         )}
-          <p class="mt-8 text-2xl text-gray-800 font-bold md:text-center lg:text-left w-full lg:w-auto">Precio: <span class="text-[--rojo] font-semibold">{precio}€</span></p>
+          <p class="mt-8 text-2xl text-gray-800 font-bold md:text-center lg:text-left w-full lg:w-auto">Precio: <span class="text-red-500 font-semibold">{precio}€</span></p>
           <p class=" text-xs text-gray-800 text-center lg:text-left">Consulta tallas disponibles en tienda</p>
         </div>
       </div>
