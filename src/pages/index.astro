@@ -1,6 +1,9 @@
 ---
 import CardIndex from '@/components/CardIndex.astro';
 import Layout from '@/layouts/Layout.astro';
+const publicKey = import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY;
+const serviceId = import.meta.env.PUBLIC_EMAILJS_SERVICE_ID;
+const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_REPARACION_ID;
 ---
 
 <Layout title="ARC - Fabricación y reparación de ropa motera" description='Ropa a medida totalmente personalizada' mainImage='index/header.webp'>
@@ -109,8 +112,13 @@ import Layout from '@/layouts/Layout.astro';
                     <label for="mensaje" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Mensaje:</label>
                     <textarea id="mensaje" name="mensaje" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-red-500 focus:border-red-900" placeholder="Pon aquí tu mensaje..." required />
                     </div>
-                    <button type="submit" class="text-white bg-red-500 hover:bg-red-900 focus:ring-4 focus:outline-none focus:ring-red-900 font-medium rounded-lg text-sm px-6 py-2.5 text-center" id="btnSubmit">Enviar</button>
-                    <p id="status" class="text-red-500 text-center font-semibold text-lg my-2 hidden"></p>  
+                    <button type="submit" class="w-full text-white bg-red-500 hover:bg-red-600 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-6 py-3 text-center transition-all duration-200 disabled:opacity-75 disabled:cursor-not-allowed flex items-center justify-center gap-2" id="btnSubmit">
+                        <span id="btnText">Enviar</span>
+                        <span id="spinner" class="hidden animate-spin">⏳</span>
+                    </button>
+                    <div id="status" class="mt-4 p-4 rounded-lg hidden text-center font-semibold text-lg transition-all duration-300">
+                        <p id="statusMessage"></p>
+                    </div>  
                 </form>
             </div>
             <CardIndex 
@@ -174,31 +182,54 @@ import Layout from '@/layouts/Layout.astro';
     </section>
 </Layout>
 
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" />
-<script type="text/javascript" is:inline>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script type="text/javascript" is:inline define:vars={{ publicKey, serviceId, templateId }}>
   (function(){
-     emailjs.init({
-       publicKey: import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY,
-     });
+     emailjs.init(publicKey);
   })();
   
     const form = document.getElementById("contact-form");
     const btn = document.getElementById("btnSubmit");
+    const btnText = document.getElementById("btnText");
+    const spinner = document.getElementById("spinner");
     const status = document.getElementById("status");
+    const statusMessage = document.getElementById("statusMessage");
 
     form.addEventListener("submit", function(e) {
       e.preventDefault();
-      btn.value = "Enviando...";
+      
+      // Estado: enviando
+      btn.disabled = true;
+      btnText.textContent = "Enviando...";
+      spinner.classList.remove("hidden");
+      status.classList.add("hidden");
 
-      emailjs.sendForm(import.meta.env.PUBLIC_EMAILJS_SERVICE_ID, import.meta.env.PUBLIC_EMAILJS_TEMPLATE_REPARACION_ID, this)
+      emailjs.sendForm(serviceId, templateId, this)
         .then((res) => {
-          btn.value = "¡Mensaje enviado!";
-          btn.disabled = true
-          status.style.display = "block";
-          status.innerHTML = "¡Mensaje enviado!";
+          // Estado: éxito
+          btnText.textContent = "¡Mensaje enviado!";
+          spinner.classList.add("hidden");
+          
+          status.classList.remove("hidden", "bg-red-100", "text-red-700", "border", "border-red-300");
+          status.classList.add("bg-green-100", "text-green-700", "border", "border-green-300");
+          statusMessage.textContent = "✓ ¡Tu mensaje ha sido enviado correctamente! Nos pondremos en contacto pronto.";
+          
+          // Limpiar formulario después de 500ms
+          setTimeout(() => {
+            form.reset();
+            btn.disabled = false;
+            btnText.textContent = "Enviar";
+          }, 2000);
         }, (err) => {
+          // Estado: error
           console.log("Fail:", err);
+          btnText.textContent = "Enviar";
+          spinner.classList.add("hidden");
+          btn.disabled = false;
+          
+          status.classList.remove("hidden", "bg-green-100", "text-green-700", "border", "border-green-300");
+          status.classList.add("bg-red-100", "text-red-700", "border", "border-red-300");
+          statusMessage.textContent = "✗ Error al enviar. Por favor, intenta de nuevo.";
         });
-      form.reset();
     });
 </script>
