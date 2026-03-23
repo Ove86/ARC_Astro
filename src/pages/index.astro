@@ -175,10 +175,10 @@ import Layout from '@/layouts/Layout.astro';
 </Layout>
 
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" />
-<script type="text/javascript">
+<script type="text/javascript" is:inline>
   (function(){
      emailjs.init({
-       publicKey: "_Avl_iSklEV77WDW6",
+       publicKey: import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY,
      });
   })();
   
@@ -190,7 +190,7 @@ import Layout from '@/layouts/Layout.astro';
       e.preventDefault();
       btn.value = "Enviando...";
 
-      emailjs.sendForm('service_8qvgx1g', 'template_uer48zb', this)
+      emailjs.sendForm(import.meta.env.PUBLIC_EMAILJS_SERVICE_ID, import.meta.env.PUBLIC_EMAILJS_TEMPLATE_REPARACION_ID, this)
         .then((res) => {
           btn.value = "¡Mensaje enviado!";
           btn.disabled = true

@@ -12,3 +12,6 @@ pnpm-debug.log*
 
 # environment variables
 .env
+
+_docker-compose.yml
+_deploy.sh
