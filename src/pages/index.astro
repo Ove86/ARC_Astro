@@ -1,235 +1,719 @@
 ---
-import CardIndex from '@/components/CardIndex.astro';
-import Layout from '@/layouts/Layout.astro';
+import CardIndex from "@/components/CardIndex.astro";
+import Layout from "@/layouts/Layout.astro";
 const publicKey = import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY;
 const serviceId = import.meta.env.PUBLIC_EMAILJS_SERVICE_ID;
 const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_REPARACION_ID;
 ---
 
-<Layout title="ARC - Fabricación y reparación de ropa motera" description='Ropa a medida totalmente personalizada' mainImage='index/header.webp'>
-    
-    <div class="bg-indexImg bg-cover bg-center h-screen lg:h-[60vh] bg-no-repeat w-full flex flex-col justify-center items-start gap-y-8">
-       <h1 class="text-white text-5xl md:text-7xl font-semibold pl-4 md:pl-10 w-48 md:w-auto [text-shadow:_0_1px_8px_rgb(0_0_0_/_100%)]">
-            Fabricación<br/> y reparación<br/>de ropa motera
-        </h1>
+<Layout
+  title="ARC - Fabricación y reparación de ropa motera"
+  description="Ropa a medida totalmente personalizada"
+  mainImage="index/header.webp"
+>
+  <div
+    class="bg-indexImg bg-cover bg-center h-screen lg:h-[60vh] bg-no-repeat w-full flex flex-col justify-center items-start gap-y-8"
+  >
+    <h1
+      class="text-white text-5xl md:text-7xl font-semibold pl-4 md:pl-10 w-48 md:w-auto [text-shadow:_0_1px_8px_rgb(0_0_0_/_100%)]"
+    >
+      Fabricación<br /> y reparación<br />de ropa motera
+    </h1>
+  </div>
+
+  <section
+    class="bg-[#222] p-6 justify-center items-center w-full hidden lg:flex shadow-inner shadow-black"
+    id="catalogo"
+  >
+    <div
+      class="grid grid-rows-7 md:grid-rows-1 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-7 gap-4 md:justify-center items-center w-full"
+    >
+      <a
+        href="/monos-a-medida"
+        class="text-gray-800 hover:text-white flex bg-white hover:bg-red-500 rounded-lg shadow-md shadow-black border-2 border-red-500 transition-all duration-200"
+      >
+        <img
+          src="/index/mono.avif"
+          alt="Monos a medida"
+          class="object-cover rounded-l-lg h-[100px] w-1/2"
+        />
+        <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">
+          Monos a medida
+        </p>
+      </a>
+      <a
+        href="/ropa-custom"
+        class="text-gray-800 hover:text-white flex bg-white hover:bg-[#ff8c00] rounded-lg shadow-md shadow-black border-2 border-[#ff8c00] transition-all duration-200"
+      >
+        <img
+          src="/index/chaleco.avif"
+          alt="Ropa custom"
+          class="object-cover rounded-l-lg h-[100px] w-1/2"
+        />
+        <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">
+          Ropa custom
+        </p>
+      </a>
+      <a
+        href="/ropa-vaquera"
+        class="text-gray-800 hover:text-white flex bg-white hover:bg-[#160091] rounded-lg shadow-md shadow-black border-2 border-[#160091] transition-all duration-200"
+      >
+        <img
+          src="/index/ropa-vaquera.avif"
+          alt="Ropa vaquera"
+          class="w-1/2 object-cover rounded-l-lg h-[100px]"
+        />
+        <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">
+          Ropa vaquera
+        </p>
+      </a>
+      <a
+        href="/ropa-cordura"
+        class="text-gray-800 hover:text-white flex bg-white hover:bg-[#ff00d9] rounded-lg shadow-md shadow-black border-2 border-[#ff00d9] transition-all duration-200"
+      >
+        <img
+          src="/index/cordura.avif"
+          alt="Ropa cordura"
+          class="object-cover rounded-l-lg h-[100px] w-1/2"
+        />
+        <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">
+          Ropa cordura
+        </p>
+      </a>
+      <a
+        href="/guantes"
+        class="text-gray-800 flex bg-white hover:bg-[#f6ff00] rounded-lg shadow-md shadow-black border-2 border-[#f6ff00] transition-all duration-200"
+      >
+        <img
+          src="/index/guantes.avif"
+          alt="Guantes"
+          class="object-cover rounded-l-lg h-[100px] w-1/2"
+        />
+        <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">
+          Guantes
+        </p>
+      </a>
+      <a
+        href="/accesorios"
+        class="text-gray-800 hover:text-white flex bg-white hover:bg-[#00a2ff] rounded-lg shadow-md shadow-black border-2 border-[#00a2ff] transition-all duration-200"
+      >
+        <img
+          src="/index/accesorios.avif"
+          alt="Accesorios"
+          class="object-cover rounded-l-lg h-[100px] w-1/2"
+        />
+        <p class="text-center p-2 m-auto font-semibold w-1/2">
+          Acceso-<br />rios
+        </p>
+      </a>
+      <a
+        href="/monos-nino"
+        class="text-gray-800 flex bg-white hover:bg-[#37ff00] rounded-lg shadow-md shadow-black border-2 border-[#37ff00] transition-all duration-200"
+      >
+        <img
+          src="/index/minimoto.avif"
+          alt="Monos para niños/as"
+          class="object-cover rounded-l-lg h-[100px] w-1/2"
+        />
+        <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">
+          Monos para niños
+        </p>
+      </a>
+    </div>
+  </section>
+
+  <section
+    id="catalogo"
+    class="bg-white grid grid-cols-1 grid-rows-7 lg:grid-cols-4 lg:grid-rows-3 gap-4 py-10 px-6 lg:px-8 w-full lg:hidden"
+  >
+    <a
+      href="/monos-a-medida"
+      class="lg:col-span-2 lg:row-span-2 shadow-md rounded shadow-gray-200 lg:h-[80vh] bg-monoIndex bg-cover bg-left bg-no-repeat h-72"
+    >
+      <h2
+        class="text-white bg-gradient-to-r from-red-500 to-transparent px-4 py-4 w-[260px] top-52 lg:top-[80%] relative font-medium"
+      >
+        Monos a medida
+      </h2>
+    </a>
+    <a
+      href="/ropa-custom"
+      class="lg:col-span-2 lg:col-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-customIndex bg-cover bg-left bg-no-repeat"
+    >
+      <h2
+        class="text-white bg-gradient-to-r from-[#ff8c00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium"
+      >
+        Ropa Custom
+      </h2>
+    </a>
+    <a
+      href="/ropa-vaquera"
+      class="lg:col-span-2 lg:col-start-3 lg:row-start-2 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-vaqueroIndex bg-cover bg-left bg-no-repeat"
+    >
+      <h2
+        class="text-white bg-gradient-to-r from-[#160091] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium"
+      >
+        Ropa Vaquera
+      </h2>
+    </a>
+    <a
+      href="/ropa-cordura"
+      class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-corduraIndex bg-cover bg-left bg-no-repeat"
+    >
+      <h2
+        class="text-white bg-gradient-to-r from-[#ff00d9] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium"
+      >
+        Ropa Cordura
+      </h2>
+    </a>
+    <a
+      href="/guantes"
+      class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-guantesIndex bg-cover bg-left bg-no-repeat"
+    >
+      <h2
+        class="text-black bg-gradient-to-r from-[#f6ff00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium"
+      >
+        Guantes
+      </h2>
+    </a>
+    <a
+      href="/accesorios"
+      class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-accesoriosIndex bg-cover bg-left bg-no-repeat"
+    >
+      <h2
+        class="text-white bg-gradient-to-r from-[#00a2ff] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium"
+      >
+        Accesorios
+      </h2>
+    </a>
+    <a
+      href="/monos-nino"
+      class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-minimotoIndex bg-cover bg-left bg-no-repeat"
+    >
+      <h2
+        class="text-black bg-gradient-to-r from-[#37ff00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium"
+      >
+        Monos para niños/as
+      </h2>
+    </a>
+  </section>
+
+  <section id="reparacion" class="bg-white">
+    <!-- Header mejorado con overlay y texto más legible -->
+    <div
+      class="relative bg-reparacion bg-center bg-cover bg-no-repeat h-96 w-full"
+    >
+      <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/30">
+      </div>
+      <div class="relative h-full flex justify-start items-center">
+        <div class="animate-fade-in-left">
+          <span
+            class="text-red-500 font-semibold text-sm uppercase tracking-wider ml-10 mb-2 block"
+            >Servicio profesional</span
+          >
+          <h2
+            class="text-4xl md:text-5xl lg:text-6xl uppercase text-white font-bold px-10 max-w-2xl leading-tight"
+          >
+            reparación y <span class="text-red-500">arreglos</span><br />de ropa
+            motera
+          </h2>
+          <p class="text-gray-200 px-10 mt-4 max-w-xl">
+            Deja tu equipación como nueva con nuestros expertos
+          </p>
+        </div>
+      </div>
     </div>
 
-    <section class="bg-[#222] p-6 justify-center items-center w-full hidden lg:flex shadow-inner shadow-black" id="catalogo">
-      <div class="grid grid-rows-7 md:grid-rows-1 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-7 gap-4 md:justify-center items-center w-full">
-        <a href="/monos-a-medida" class="text-gray-800 hover:text-white flex bg-white hover:bg-red-500  rounded-lg shadow-md shadow-black border-2 border-red-500 transition-all duration-200">
-          <img src="/index/mono.avif" alt="Monos a medida" class="object-cover rounded-l-lg h-[100px] w-1/2">
-          <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">Monos a medida</p>
-        </a>
-        <a href="/ropa-custom" class="text-gray-800 hover:text-white flex bg-white hover:bg-[#ff8c00]  rounded-lg shadow-md shadow-black border-2 border-[#ff8c00] transition-all duration-200">
-          <img src="/index/chaleco.avif" alt="Ropa custom" class="object-cover rounded-l-lg h-[100px] w-1/2">
-          <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">Ropa custom</p>
-        </a>
-        <a href="/ropa-vaquera" class="text-gray-800 hover:text-white flex bg-white hover:bg-[#160091] rounded-lg shadow-md shadow-black border-2 border-[#160091] transition-all duration-200">
-          <img src="/index/ropa-vaquera.avif" alt="Ropa vaquera" class="w-1/2 object-cover rounded-l-lg h-[100px]">
-          <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">Ropa vaquera</p>
-        </a>
-        <a href="/ropa-cordura" class="text-gray-800 hover:text-white flex bg-white hover:bg-[#ff00d9] rounded-lg shadow-md shadow-black border-2 border-[#ff00d9] transition-all duration-200">
-          <img src="/index/cordura.avif" alt="Ropa cordura" class="object-cover rounded-l-lg h-[100px] w-1/2">
-          <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">Ropa cordura</p>
-        </a>
-        <a href="/guantes" class="text-gray-800 flex bg-white hover:bg-[#f6ff00] rounded-lg shadow-md shadow-black border-2 border-[#f6ff00] transition-all duration-200">
-          <img src="/index/guantes.avif" alt="Guantes" class="object-cover rounded-l-lg h-[100px] w-1/2">
-          <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">Guantes</p>
-        </a>
-        <a href="/accesorios" class="text-gray-800 hover:text-white flex bg-white hover:bg-[#00a2ff] rounded-lg shadow-md shadow-black border-2 border-[#00a2ff] transition-all duration-200">
-          <img src="/index/accesorios.avif" alt="Accesorios" class="object-cover rounded-l-lg h-[100px] w-1/2">
-          <p class="text-center p-2 m-auto font-semibold w-1/2">Acceso-<br/>rios</p>
-        </a>
-        <a href="/monos-nino" class="text-gray-800 flex bg-white hover:bg-[#37ff00]  rounded-lg shadow-md shadow-black border-2 border-[#37ff00] transition-all duration-200">
-          <img src="/index/minimoto.avif" alt="Monos para niños/as" class="object-cover rounded-l-lg h-[100px] w-1/2">
-          <p class="text-center p-2 md:max-w-[150px] m-auto font-semibold w-1/2">Monos para niños</p>
-        </a>
-      </div>
-    </section>   
-
-    <section id="catalogo" class="bg-white grid grid-cols-1 grid-rows-7 lg:grid-cols-4 lg:grid-rows-3 gap-4 py-10 px-6 lg:px-8 w-full lg:hidden">
-        <a href="/monos-a-medida" class="lg:col-span-2 lg:row-span-2 shadow-md rounded shadow-gray-200 lg:h-[80vh] bg-monoIndex bg-cover bg-left bg-no-repeat h-72">
-            <h2 class="text-white bg-gradient-to-r from-red-500 to-transparent px-4 py-4 w-[260px] top-52 lg:top-[80%] relative font-medium">Monos a medida</h2>
-        </a>
-        <a href="/ropa-custom" class="lg:col-span-2 lg:col-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-customIndex bg-cover bg-left bg-no-repeat">
-            <h2 class="text-white bg-gradient-to-r from-[#ff8c00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Ropa Custom</h2>
-        </a>
-        <a href="/ropa-vaquera" class="lg:col-span-2 lg:col-start-3 lg:row-start-2 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-vaqueroIndex bg-cover bg-left bg-no-repeat">
-            <h2 class="text-white bg-gradient-to-r from-[#160091] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Ropa Vaquera</h2>
-        </a>
-        <a href="/ropa-cordura" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-corduraIndex bg-cover bg-left bg-no-repeat">
-            <h2 class="text-white bg-gradient-to-r from-[#ff00d9] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Ropa Cordura</h2>
-        </a>
-        <a href="/guantes" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-guantesIndex bg-cover bg-left bg-no-repeat">
-            <h2 class="text-black bg-gradient-to-r from-[#f6ff00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Guantes</h2>
-        </a>
-        <a href="/accesorios" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-accesoriosIndex bg-cover bg-left bg-no-repeat">
-            <h2 class="text-white bg-gradient-to-r from-[#00a2ff] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Accesorios</h2>
-        </a>
-        <a href="/monos-nino" class="lg:row-start-3 bg-white rounded border border-gray-400 shadow-md shadow-gray-200 bg-minimotoIndex bg-cover bg-left bg-no-repeat">
-            <h2 class="text-black bg-gradient-to-r from-[#37ff00] to-transparent px-4 py-4 w-[260px] top-52 lg:top-[60%] relative font-medium">Monos para niños/as</h2>
-        </a>
-    </section>
-
-    <section id="reparacion" class="top-0 z-[-2] bg-white">
-        <div class="bg-reparacion bg-center bg-cover bg-no-repeat h-96 w-full flex justify-start items-center">
-            <h2 class="text-4xl md:text-6xl uppercase text-white font-bold [text-shadow:_0px_0px_15px_rgb(0_0_0_/_100%)] px-10 max-w-96">arreglos de ropa motera</h2>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="lg:row-span-2 group">
+          <div
+            class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl shadow-xl h-full p-6 lg:p-8 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1"
+          >
+            <div class="mb-4">
+              <div
+                class="w-12 h-12 rounded-lg flex items-center justify-center mb-4"
+              >
+                <svg
+                  class="size-12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  ><g stroke-width="0"></g><g
+                    stroke-linecap="round"
+                    stroke-linejoin="round"></g><g>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22ZM6.75 12C6.75 11.7454 6.76813 11.495 6.80317 11.25H10C10.4142 11.25 10.75 10.9142 10.75 10.5C10.75 10.0858 10.4142 9.75 10 9.75H7.25522C8.09782 7.97629 9.9057 6.75 12 6.75C12.9575 6.75 13.853 7.00564 14.6245 7.4519C14.983 7.65931 15.4418 7.53678 15.6492 7.17824C15.8566 6.81969 15.7341 6.3609 15.3755 6.15349C14.3819 5.57872 13.2282 5.25 12 5.25C9.06101 5.25 6.56072 7.12832 5.63409 9.75H5C4.58579 9.75 4.25 10.0858 4.25 10.5C4.25 10.9142 4.58579 11.25 5 11.25H5.2912C5.26397 11.4963 5.25 11.7465 5.25 12C5.25 12.2535 5.26397 12.5037 5.2912 12.75H5C4.58579 12.75 4.25 13.0858 4.25 13.5C4.25 13.9142 4.58579 14.25 5 14.25H5.63409C6.56072 16.8717 9.06101 18.75 12 18.75C13.2282 18.75 14.3819 18.4213 15.3755 17.8465C15.7341 17.6391 15.8566 17.1803 15.6492 16.8218C15.4418 16.4632 14.983 16.3407 14.6245 16.5481C13.853 16.9944 12.9575 17.25 12 17.25C9.9057 17.25 8.09782 16.0237 7.25522 14.25H10C10.4142 14.25 10.75 13.9142 10.75 13.5C10.75 13.0858 10.4142 12.75 10 12.75H6.80317C6.76813 12.505 6.75 12.2546 6.75 12Z"
+                      fill="oklch(70.4% 0.191 22.216)"></path>
+                  </g></svg
+                >
+              </div>
+              <h3 class="text-2xl font-bold text-white mb-3">
+                Presupuesto sin compromiso
+              </h3>
+            </div>
+            <p class="text-gray-300 leading-relaxed">
+              Si tu prenda ha quedado dañada o has cambiado de talla, desde ARC
+              podemos ver la posibilidad de ajustarla o repararla. Es de suma
+              importancia viajar siempre con un equipo que pueda garantizar tu
+              máxima seguridad. Un traje dañado puede poner en riesgo tu salud.
+            </p>
+            <div class="mt-6 pt-4 border-t border-gray-700">
+              <p class="text-red-400 font-semibold flex items-center gap-2">
+                <span>✓</span> Rellena el formulario y te responderemos en <span
+                  class="text-white">24h</span
+                >
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="grid lg:grid-cols-3 lg:grid-rows-3 gap-4 py-10 px-8 lg:px-10 lg:py-16">
-            <CardIndex 
-              titulo='Presupuesto sin compromiso'
-              posicion='lg:row-span-2'
-              descripcion='Si tu prenda ha quedado dañada o has cambiado de talla, desde ARC podemos ver la posibilidad de ajustarla o repararla. Es de suma importancia viajar siempre con un equipo que pueda garantizar tu máxima seguridad. Un traje dañado puede poner en riesgo tu salud. Utilice nuestro formulario de reparación a continuación para obtener un presupuesto gratuito y sin compromiso.' 
-            />
-            <div class="bg-gray-100 border border-gray-400 shadow-md shadow-gray-400 rounded p-6 max-md:[height:_fit-content] lg:row-span-2">
-                <h1 class="text-3xl font-semibold text-gray-900 text-center underline mb-4">Tipos de arreglos habituales</h1>
-                <ul class="list-disc [&>li]:ml-4 text-gray-900">
-                    <li>Cambio de velcros</li>
-                    <li>Cambio de cremalleras</li>
-                    <li>Cambio de tallaje</li>
-                    <li>Reparación de rotos</li>
-                    <li>Acortar / Alargar brazos o piernas</li>
-                    <li>Colocar nombre, número o logos</li>
-                    <li>Colocar o cambiar protecciones</li>
-                    <li class="list-none mt-6">Y mucho más...</li>
-                </ul>
+        <div
+          class="bg-white border border-gray-200 rounded-2xl shadow-lg p-6 lg:p-8 lg:row-span-2 hover:shadow-xl transition-all duration-300"
+        >
+          <div
+            class="flex items-center gap-3 mb-6 pb-3 border-b border-gray-200"
+          >
+            <div
+              class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center"
+            >
+              <svg
+                class="w-5 h-5 text-red-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path>
+              </svg>
             </div>
-            <div class="max-lg:row-start-5 lg:row-span-3">
-                <form class="mx-auto bg-gray-900 border-2 border-red-500 p-8 rounded-md shadow-md shadow-gray-400" id="contact-form">
-                    <div class="mb-5">
-                        <label for="nombre" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Nombre y apellidos:</label>
-                        <input type="text" id="nombre" name="nombre" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-red-500 focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu nombre" required />
-                    </div>
-                    <div class="mb-5">
-                        <label for="email" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Email:</label>
-                        <input type="email" id="email" name="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-red-500 focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu email" required />
-                    </div>
-                    <div class="mb-5">
-                        <label for="phone" class="block mb-2 text-sm font-medium text-white">Teléfono:</label>
-                        <input type="tel" id="phone" name="phone" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-red-500 focus:border-red-900 block w-full p-2.5" placeholder="Pon aquí tu teléfono"/>
-                        </div>
-                    <div class="mb-5">
-                    <label for="mensaje" class="block mb-2 text-sm font-medium text-white"><span class="text-red-500">* </span>Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-red-500 focus:border-red-900" placeholder="Pon aquí tu mensaje..." required />
-                    </div>
-                    <button type="submit" class="w-full text-white bg-red-500 hover:bg-red-600 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-6 py-3 text-center transition-all duration-200 disabled:opacity-75 disabled:cursor-not-allowed flex items-center justify-center gap-2" id="btnSubmit">
-                        <span id="btnText">Enviar</span>
-                        <span id="spinner" class="hidden animate-spin">⏳</span>
-                    </button>
-                    <div id="status" class="mt-4 p-4 rounded-lg hidden text-center font-semibold text-lg transition-all duration-300">
-                        <p id="statusMessage"></p>
-                    </div>  
-                </form>
+            <h3 class="text-2xl font-bold text-gray-800">
+              Reparaciones habituales
+            </h3>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {
+              [
+                "Cambio de velcros",
+                "Cambio de cremalleras",
+                "Cambio de tallaje",
+                "Reparación de rotos",
+                "Acortar/Alargar mangas",
+                "Acortar/Alargar piernas",
+                "Nombre, número o logos",
+                "Cambio de protecciones",
+              ].map((item) => (
+                <div class="flex items-center gap-2 text-gray-700 group hover:text-red-500 transition-colors">
+                  <svg
+                    class="w-4 h-4 text-red-400 group-hover:text-red-500"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                  <span>{item}</span>
+                </div>
+              ))
+            }
+          </div>
+          <div
+            class="mt-6 p-4 bg-gradient-to-r from-red-100 to-white rounded-xl"
+          >
+            <p class="text-gray-800 font-semibold text-center">
+              Y mucho más... ¡Consulta sin compromiso!
+            </p>
+          </div>
+        </div>
+
+        <!-- Formulario - diseño más moderno -->
+        <div class="lg:row-span-3">
+          <form
+            class="bg-white border-2 border-red-500 rounded-2xl shadow-xl p-6 lg:p-8"
+            id="contact-form"
+          >
+            <div class="text-center mb-6">
+              <div
+                class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-3"
+              >
+                <svg
+                  class="w-8 h-8 text-red-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-800">
+                Solicita tu presupuesto
+              </h3>
+              <p class="text-gray-500 text-sm mt-1">
+                Rellena el formulario y te contactaremos
+              </p>
             </div>
-            <CardIndex 
-                titulo="Envío y recogida" 
-                descripcion='Evita viajes innecesarios. Disponemos de servicio de entrega y recogida urgente 24/48h.'
-                posicion='lg:row-start-3'
-            />
-            <CardIndex 
-                titulo="Plazo de entrega" 
-                descripcion='Nuestro plazo de fabricación o reparación está entre 10 y 15 días aproximadamente.'
-                posicion='row-start-3'
-            />
-        </div>        
-    </section>
 
-    <section class="overflow-hidden bg-gray-100 py-16 md:py-18 w-full text-center px-4">
-      <h2 class="text-gray-800 text-3xl font-extrabold max-w-[580px] mx-auto mb-6">La importancia de hacer las cosas bien.</h2>
-      <p class="text-gray-800 text-xl text-balance max-w-[680px] m-auto">Tenemos más de 30 años de experiencia y siempre con el compromiso de hacer las cosas bien. Fabricamos y reparamos con los mejores materiales como la piel, velcros, cremalleras o hilos. Disponemos de una amplia variedad de máquinas de coser que hacen que podamos coser en casi cualquier parte.</p>
-    </section>
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">
+                  <span class="text-red-500">*</span> Nombre y apellidos
+                </label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-all outline-none"
+                  placeholder="Tu nombre completo"
+                  required
+                />
+              </div>
 
-    <section class="bg-gray-200" id="contacto">
-        <div class="container mx-auto md:px-6">
-            <section class="text-center">
-              <div class="md:py-12 md:px-12">
-                <div class="container mx-auto xl:px-32">
-                  <div class="grid items-center lg:grid-cols-2">
-                    <div class="md:mb-12 lg:mb-0 max-sm:row-start-1">
-                      <div class="relative h-[500px] lg:rounded-lg md:shadow-lg ">
-                        <iframe 
-                          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
-                          class="absolute left-0 top-0 h-full w-full lg:rounded-lg "
-                          allowfullscreen>
-                        </iframe>
-                      </div>
-                    </div>
-                    <div class="mb-10 md:mt-10 lg:mt-0 lg:mb-0">
-                      <div class="relative z-[1] block lg:rounded-lg bg-gray-100 md:bg-[hsla(0,0%,100%,0.55)] px-6 py-12 md:shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] backdrop-blur-[10px] md:px-10 lg:-mr-14 max-sm:row-start-2">
-                        <h2 class="text-[gray-800] mb-6 text-3xl font-bold">Contacto</h2>
-                        <h4 class="text-xl font-semibold text-red-500">Dirección</h4>
-                        <p class="text-gray-800">Calle Altura, 66</p>
-                        <p class="text-gray-800">12400 Segorbe (Castellón)</p>
-                        <a href="tel:644401875" class="text-gray-800 hover:text-red-500">644401875</a><br/>
-                        <a href="mailto:info@arcmoto.com" class="text-gray-800 hover:text-red-500">info@arcmoto.com</a><br/>
-                        <a href="https://wa.me/34644401875" class="text-gray-800 hover:text-green-500 font-semibold">Whatsapp</a>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">
+                  <span class="text-red-500">*</span> Email
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-all outline-none"
+                  placeholder="tucorreo@ejemplo.com"
+                  required
+                />
+              </div>
 
-                        <h4 class="text-xl font-semibold mt-4 text-red-500">Accesos</h4>
-                        <p class="text-gray-800">Desde la autovía A23 toma la salida 31 y sube hacia la parte alta del pueblo.</p>
-                        <p class="text-gray-800">Accede a nuestra fábrica a través del camino que te indica el cartel.</p>
-                        
-                        <h4 class="text-xl font-semibold mt-4 text-red-500">Horario:</h4>
-                        <p class="text-gray-800"><span class="font-semibold underline">Lunes a Viernes:</span> De 8 a 13'30 y de 15 a 18.</p>
-                        <p class="text-gray-800"><span class="font-semibold underline">Sábado:</span> De 10 a 13'30. Tardes abierto con cita previa.</p>
-                        <p class="text-gray-800 text-xs">Solicita cita a traves de nuestro teléfono <a href="tel:644401875" class="text-red-500 hover:text-gray-800 font-semibold">644401875</a> o a través de <a href="https://wa.me/34644401875" class="text-green-500 hover:text-gray-800 font-semibold">Whatsapp</a>.</p>
-                      </div>
-                    </div>
-                  </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1"
+                  >Teléfono</label
+                >
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-all outline-none"
+                  placeholder="Opcional pero recomendado"
+                />
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">
+                  <span class="text-red-500">*</span> Mensaje
+                </label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  rows="4"
+                  class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-all outline-none resize-none"
+                  placeholder="Describe qué necesitas reparar..."></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-lg"
+                id="btnSubmit"
+              >
+                <span id="btnText">Enviar mensaje</span>
+                <span id="spinner" class="hidden">⏳</span>
+              </button>
+
+              <div
+                id="status"
+                class="hidden rounded-xl p-3 text-center text-sm font-semibold"
+              >
+                <p id="statusMessage"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tarjetas de servicios complementarios -->
+        <div class="group">
+          <div
+            class="bg-white border border-gray-200 rounded-2xl shadow-lg p-6 hover:shadow-xl transition-all duration-300 h-full"
+          >
+            <div class="flex items-start gap-4">
+              <div
+                class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center"
+              >
+                <svg
+                  class="size-6"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  ><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g
+                    id="SVGRepo_tracerCarrier"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
+                    <path
+                      d="M20.5 7.27783L12 12.0001M12 12.0001L3.49997 7.27783M12 12.0001L12 21.5001M14 20.889L12.777 21.5684C12.4934 21.726 12.3516 21.8047 12.2015 21.8356C12.0685 21.863 11.9315 21.863 11.7986 21.8356C11.6484 21.8047 11.5066 21.726 11.223 21.5684L3.82297 17.4573C3.52346 17.2909 3.37368 17.2077 3.26463 17.0893C3.16816 16.9847 3.09515 16.8606 3.05048 16.7254C3 16.5726 3 16.4013 3 16.0586V7.94153C3 7.59889 3 7.42757 3.05048 7.27477C3.09515 7.13959 3.16816 7.01551 3.26463 6.91082C3.37368 6.79248 3.52345 6.70928 3.82297 6.54288L11.223 2.43177C11.5066 2.27421 11.6484 2.19543 11.7986 2.16454C11.9315 2.13721 12.0685 2.13721 12.2015 2.16454C12.3516 2.19543 12.4934 2.27421 12.777 2.43177L20.177 6.54288C20.4766 6.70928 20.6263 6.79248 20.7354 6.91082C20.8318 7.01551 20.9049 7.13959 20.9495 7.27477C21 7.42757 21 7.59889 21 7.94153L21 12.5001M7.5 4.50008L16.5 9.50008M16 18.0001L18 20.0001L22 16.0001"
+                      stroke="#001eff"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </g></svg
+                >
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">
+                  Envío y recogida
+                </h3>
+                <p class="text-gray-600">
+                  Evita viajes innecesarios. Disponemos de servicio de entrega y
+                  recogida urgente 24/48h.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="group">
+          <div
+            class="bg-white border border-gray-200 rounded-2xl shadow-lg p-6 hover:shadow-xl transition-all duration-300 h-full"
+          >
+            <div class="flex items-start gap-4">
+              <div
+                class="flex-shrink-0 w-12 h-12 bg-green-100 rounded-full flex items-center justify-center"
+              >
+                <svg
+                  class="w-6 h-6 text-green-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">
+                  Plazo de entrega
+                </h3>
+                <p class="text-gray-600">
+                  Nuestro plazo de fabricación o reparación está entre <span
+                    class="font-semibold text-red-500">10 y 15 días</span
+                  > aproximadamente.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="overflow-hidden bg-gray-100 py-16 md:py-18 w-full text-center px-4"
+  >
+    <h2
+      class="text-gray-800 text-3xl font-extrabold max-w-[580px] mx-auto mb-6"
+    >
+      La importancia de hacer las cosas bien.
+    </h2>
+    <p class="text-gray-800 text-xl text-balance max-w-[680px] m-auto">
+      Tenemos más de 30 años de experiencia y siempre con el compromiso de hacer
+      las cosas bien. Fabricamos y reparamos con los mejores materiales como la
+      piel, velcros, cremalleras o hilos. Disponemos de una amplia variedad de
+      máquinas de coser que hacen que podamos coser en casi cualquier parte.
+    </p>
+  </section>
+
+  <section class="bg-gray-200" id="contacto">
+    <div class="container mx-auto md:px-6">
+      <section class="text-center">
+        <div class="md:py-12 md:px-12">
+          <div class="container mx-auto xl:px-32">
+            <div class="grid items-center lg:grid-cols-2">
+              <div class="md:mb-12 lg:mb-0 max-sm:row-start-1">
+                <div class="relative h-[500px] lg:rounded-lg md:shadow-lg">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
+                    class="absolute left-0 top-0 h-full w-full lg:rounded-lg"
+                    allowfullscreen
+                  >
+                  </iframe>
                 </div>
               </div>
-            </section>
+              <div class="mb-10 md:mt-10 lg:mt-0 lg:mb-0">
+                <div
+                  class="relative z-[1] block lg:rounded-lg bg-gray-100 md:bg-[hsla(0,0%,100%,0.55)] px-6 py-12 md:shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] backdrop-blur-[10px] md:px-10 lg:-mr-14 max-sm:row-start-2"
+                >
+                  <h2 class="text-[gray-800] mb-6 text-3xl font-bold">
+                    Contacto
+                  </h2>
+                  <h4 class="text-xl font-semibold text-red-500">Dirección</h4>
+                  <p class="text-gray-800">Calle Altura, 66</p>
+                  <p class="text-gray-800">12400 Segorbe (Castellón)</p>
+                  <a
+                    href="tel:644401875"
+                    class="text-gray-800 hover:text-red-500">644401875</a
+                  ><br />
+                  <a
+                    href="mailto:info@arcmoto.com"
+                    class="text-gray-800 hover:text-red-500">info@arcmoto.com</a
+                  ><br />
+                  <a
+                    href="https://wa.me/34644401875"
+                    class="text-gray-800 hover:text-green-500 font-semibold"
+                    >Whatsapp</a
+                  >
+
+                  <h4 class="text-xl font-semibold mt-4 text-red-500">
+                    Accesos
+                  </h4>
+                  <p class="text-gray-800">
+                    Desde la autovía A-23 toma la salida 31 y sube hacia la parte
+                    alta del pueblo.
+                  </p>
+                  <p class="text-gray-800">
+                    Accede a nuestra fábrica a través del camino que te indica
+                    el cartel.
+                  </p>
+
+                  <h4 class="text-xl font-semibold mt-4 text-red-500">
+                    Horario:
+                  </h4>
+                  <p class="text-gray-800">
+                    <span class="font-semibold underline">Lunes a Viernes:</span
+                    > De 8 a 13'30 y de 15 a 18.
+                  </p>
+                  <p class="text-gray-800">
+                    <span class="font-semibold underline">Sábado:</span> De 10 a 13'30.
+                    Tardes abierto con cita previa.
+                  </p>
+                  <p class="text-gray-800 text-xs">
+                    Solicita cita a traves de nuestro teléfono <a
+                      href="tel:644401875"
+                      class="text-red-500 hover:text-gray-800 font-semibold"
+                      >644401875</a
+                    > o a través de <a
+                      href="https://wa.me/34644401875"
+                      class="text-green-500 hover:text-gray-800 font-semibold"
+                      >Whatsapp</a
+                    >.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
-    </section>
+        </div>
+      </section>
+    </div>
+  </section>
 </Layout>
 
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script type="text/javascript" is:inline define:vars={{ publicKey, serviceId, templateId }}>
-  (function(){
-     emailjs.init(publicKey);
+<script
+  type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+></script>
+<script
+  type="text/javascript"
+  is:inline
+  define:vars={{ publicKey, serviceId, templateId }}
+>
+  (function () {
+    emailjs.init(publicKey);
   })();
-  
-    const form = document.getElementById("contact-form");
-    const btn = document.getElementById("btnSubmit");
-    const btnText = document.getElementById("btnText");
-    const spinner = document.getElementById("spinner");
-    const status = document.getElementById("status");
-    const statusMessage = document.getElementById("statusMessage");
 
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      
-      // Estado: enviando
-      btn.disabled = true;
-      btnText.textContent = "Enviando...";
-      spinner.classList.remove("hidden");
-      status.classList.add("hidden");
+  const form = document.getElementById("contact-form");
+  const btn = document.getElementById("btnSubmit");
+  const btnText = document.getElementById("btnText");
+  const spinner = document.getElementById("spinner");
+  const status = document.getElementById("status");
+  const statusMessage = document.getElementById("statusMessage");
 
-      emailjs.sendForm(serviceId, templateId, this)
-        .then((res) => {
-          // Estado: éxito
-          btnText.textContent = "¡Mensaje enviado!";
-          spinner.classList.add("hidden");
-          
-          status.classList.remove("hidden", "bg-red-100", "text-red-700", "border", "border-red-300");
-          status.classList.add("bg-green-100", "text-green-700", "border", "border-green-300");
-          statusMessage.textContent = "✓ ¡Tu mensaje ha sido enviado correctamente! Nos pondremos en contacto pronto.";
-          
-          // Limpiar formulario después de 500ms
-          setTimeout(() => {
-            form.reset();
-            btn.disabled = false;
-            btnText.textContent = "Enviar";
-          }, 2000);
-        }, (err) => {
-          // Estado: error
-          console.log("Fail:", err);
-          btnText.textContent = "Enviar";
-          spinner.classList.add("hidden");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    // Estado: enviando
+    btn.disabled = true;
+    btnText.textContent = "Enviando...";
+    spinner.classList.remove("hidden");
+    status.classList.add("hidden");
+
+    emailjs.sendForm(serviceId, templateId, this).then(
+      (res) => {
+        // Estado: éxito
+        btnText.textContent = "¡Mensaje enviado!";
+        spinner.classList.add("hidden");
+
+        status.classList.remove(
+          "hidden",
+          "bg-red-100",
+          "text-red-700",
+          "border",
+          "border-red-300",
+        );
+        status.classList.add(
+          "bg-green-100",
+          "text-green-700",
+          "border",
+          "border-green-300",
+        );
+        statusMessage.textContent =
+          "✓ ¡Tu mensaje ha sido enviado correctamente! Nos pondremos en contacto pronto.";
+
+        // Limpiar formulario después de 500ms
+        setTimeout(() => {
+          form.reset();
           btn.disabled = false;
-          
-          status.classList.remove("hidden", "bg-green-100", "text-green-700", "border", "border-green-300");
-          status.classList.add("bg-red-100", "text-red-700", "border", "border-red-300");
-          statusMessage.textContent = "✗ Error al enviar. Por favor, intenta de nuevo.";
-        });
-    });
+          btnText.textContent = "Enviar";
+        }, 2000);
+      },
+      (err) => {
+        // Estado: error
+        console.log("Fail:", err);
+        btnText.textContent = "Enviar";
+        spinner.classList.add("hidden");
+        btn.disabled = false;
+
+        status.classList.remove(
+          "hidden",
+          "bg-green-100",
+          "text-green-700",
+          "border",
+          "border-green-300",
+        );
+        status.classList.add(
+          "bg-red-100",
+          "text-red-700",
+          "border",
+          "border-red-300",
+        );
+        statusMessage.textContent =
+          "✗ Error al enviar. Por favor, intenta de nuevo.";
+      },
+    );
+  });
 </script>
+
+<style is:global>
+  @keyframes fadeInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .animate-fade-in-left {
+    animation: fadeInLeft 0.8s ease-out;
+  }
+</style>
