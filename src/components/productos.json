@@ -176,6 +176,17 @@
                         },
                         {
                             "id": 15,
+                            "nombre": "326",
+                            "clase": "pantMod",
+                            "imagen": "/catalogo/custom/lista/pant326.webp",
+                            "slug": "pantalon-a-medida-326",
+                            "color": "#009EFF",
+                            "descripcion": "Pantalón a medida personalizado 326",
+                            "categoria": "pantalon",
+                            "precio": 285
+                        },
+                        {
+                            "id": 15,
                             "nombre": "327",
                             "clase": "pantMod",
                             "imagen": "/catalogo/custom/lista/pant327.webp",
