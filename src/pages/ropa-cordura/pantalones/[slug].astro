@@ -19,6 +19,7 @@ export async function getStaticPaths(){
       props: {precio:accesorio.precio,
               nombre:accesorio.nombre,
               imagen:accesorio.imagen,
+              imagen2:accesorio.imagen2,
               medidas:accesorio.medidas,
               descripcion:accesorio.descripcion, 
               caracteristica1:accesorio.caracteristica1,
@@ -31,7 +32,7 @@ export async function getStaticPaths(){
     }
   })
 }
-const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteristica3, caracteristica4, caracteristica5, caracteristica6, imagen, medidas} = Astro.props
+const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteristica3, caracteristica4, caracteristica5, caracteristica6, imagen, imagen2, medidas} = Astro.props
 ---
 
 <Layout title=`Pantalón de cordura ${nombre}` description={descripcion} mainImage={imagen}>
@@ -66,10 +67,12 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
 
     <div class="flex flex-col lg:flex-row justify-center gap-8 py-8 items-center lg:items-stretch bg-gray-200">
       <picture class="p-8 bg-gray-100 md:rounded shadow">
-        <button type="button" id="buttonReverso" class=" relative top-2 -right-56 md:-right-6 max-md:p-4">
+        {imagen2 ?
+        <button type="button" id="buttonReverso" class="relative top-2 -right-56 md:-right-6 max-md:p-4" aria-label="Ver el reverso del pantalón">
           <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
         </button>
-        <img src={imagen} alt={descripcion} class="max-h-[70vh] w-auto px-6" id="imagenMono">      
+        : null}
+        <img src={imagen} alt={descripcion} class="max-h-[70vh] w-auto px-6" id="imagenMono" data-src1={imagen} data-src2={imagen2} data-current="1">      
       </picture>
       <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96">
         <h1 class="text-gray-800 font-bold text-xl uppercase">{nombre}</h1>
@@ -109,31 +112,22 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
 </Layout>
 
 <script>
-  const boton = document.querySelector('#buttonReverso')
-    boton.addEventListener('click', function(){
-      var imagen = document.getElementById('imagenMono') as HTMLImageElement
-      var src = imagen.src;
+  const btnReverso = document.getElementById('buttonReverso');
+  const imagenElem = document.getElementById('imagenMono');
 
-            // Encontrar la posición de la última aparición de '.webp'
-            var indexWebp = src.lastIndexOf('.webp');
+  if (btnReverso && imagenElem) {
+    btnReverso.addEventListener('click', () => {
+      const src1 = imagenElem.dataset.src1;
+      const src2 = imagenElem.dataset.src2;
+      const current = imagenElem.dataset.current || '1';
 
-            if (indexWebp !== -1) {
-                // Extraer la parte de la URL antes de '.webp'
-                var baseUrl = src.substring(0, indexWebp);
-
-                // Verificar si el carácter antes de '.webp' es un '2'
-                if (baseUrl.endsWith('2')) {
-                    // Eliminar el '2'
-                    baseUrl = baseUrl.slice(0, -1);
-                } else {
-                    // Añadir '2' antes de '.webp'
-                    baseUrl += '2';
-                }
-                // Construir la nueva URL
-                var newSrc = baseUrl + src.substring(indexWebp);
-
-                // Asignar la nueva URL a la imagen
-                imagen.src = newSrc;
-            }
-    })
+      if (current === '1' && src2) {
+        (imagenElem as HTMLImageElement).src = src2;
+        imagenElem.dataset.current = '2';
+      } else if (src1) {
+        (imagenElem as HTMLImageElement).src = src1;
+        imagenElem.dataset.current = '1';
+      }
+    });
+  }
 </script>

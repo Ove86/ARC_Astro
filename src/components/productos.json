@@ -203,6 +203,7 @@
                             "nombre": "Ocho",
                             "clase": "chaMod",
                             "imagen": "/catalogo/custom/lista/cha8.webp",
+                            "imagen2": "/catalogo/custom/lista/cha8-2.webp",
                             "slug": "chaleco-a-medida-ocho",
                             "color": "#BBFF00",
                             "descripcion": "Chaleco a medida personalizado 8",

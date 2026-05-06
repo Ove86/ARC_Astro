@@ -19,6 +19,7 @@ export async function getStaticPaths(){
       params: {slug:mono.slug},
       props: {nombre:mono.nombre,
               imagen:mono.imagen,
+              imagen2:mono.imagen2,
               slug:mono.slug,
               colorea:mono.colorea,
               coloreaDos:mono.coloreaDos,
@@ -28,7 +29,7 @@ export async function getStaticPaths(){
     }    
   })
 }
-const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
+const {nombre, imagen, imagen2, colorea, coloreaDos, svg1, svg2} = Astro.props
 ---
 
 <Layout title=`Mono a medida ${nombre}` description=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` mainImage={imagen}>
@@ -62,10 +63,12 @@ const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
   </nav>  
   <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200">
     <div class="flex mx-auto">
-      <img src={imagen} alt=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` class="py-6 max-h-[90vh] w-auto drop-shadow-lg" id="imagenMono"/>
-      <button id="buttonReverso" class=" relative size-10 top-10 max-md:p-6">
+      <img src={imagen} alt=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` class="py-6 max-h-[90vh] w-auto drop-shadow-lg" id="imagenMono" data-src1={imagen} data-src2={imagen2} data-current="1"/>
+      {imagen2 ?
+      <button id="buttonReverso" class="relative size-10 top-10 max-md:p-6" aria-label="Ver el reverso del mono">
         <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
       </button>
+      : null}
     </div>
     <div class="lg:col-span-2">
       <div class="m-6 rounded">
@@ -100,34 +103,24 @@ const {nombre, imagen, colorea, coloreaDos, svg1, svg2} = Astro.props
   </div>
 
   <script>
-    const boton = document.querySelector('#buttonReverso') as HTMLButtonElement | null;
-    boton?.addEventListener('click', function(){
-      const imagen = document.getElementById('imagenMono') as HTMLImageElement | null;
-      if (!imagen) return;
-      const src = imagen.src;
+    const btnReverso = document.getElementById('buttonReverso');
+    const imagenElem = document.getElementById('imagenMono');
 
-            // Encontrar la posición de la última aparición de '.webp'
-            const indexWebp = src.lastIndexOf('.webp');
+    if (btnReverso && imagenElem) {
+      btnReverso.addEventListener('click', () => {
+        const src1 = imagenElem.dataset.src1;
+        const src2 = imagenElem.dataset.src2;
+        const current = imagenElem.dataset.current || '1';
 
-            if (indexWebp !== -1) {
-                // Extraer la parte de la URL antes de '.webp'
-                let baseUrl = src.substring(0, indexWebp);
-
-                // Verificar si el carácter antes de '.webp' es un '2'
-                if (baseUrl.endsWith('2')) {
-                    // Eliminar el '2'
-                    baseUrl = baseUrl.slice(0, -1);
-                } else {
-                    // Añadir '2' antes de '.webp'
-                    baseUrl += '2';
-                }
-                // Construir la nueva URL
-                const newSrc = baseUrl + src.substring(indexWebp);
-
-                // Asignar la nueva URL a la imagen
-                imagen.src = newSrc;
-            }
-    })
+        if (current === '1' && src2) {
+          (imagenElem as HTMLImageElement).src = src2;
+          imagenElem.dataset.current = '2';
+        } else if (src1) {
+          (imagenElem as HTMLImageElement).src = src1;
+          imagenElem.dataset.current = '1';
+        }
+      });
+    }
   </script>
 
 

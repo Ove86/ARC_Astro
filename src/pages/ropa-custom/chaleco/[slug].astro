@@ -4,7 +4,8 @@ import Piel from "@/icons/monos/piel.astro";
 import Hilo from "@/icons/monos/hilo.astro";
 import Cremallera from "@/icons/monos/cremallera.astro";
 import Costuras from "@/icons/monos/costuras.astro";
-import productos from "@/components/productos.json"
+import productos from "@/components/productos.json";
+import Reverso from "@/icons/reverso.astro";
 
 export async function getStaticPaths(){ 
   const chalecos = productos.catalogo[0].custom[0].Chalecos
@@ -15,12 +16,13 @@ export async function getStaticPaths(){
       props: {nombre:chaleco.nombre,
               precio:chaleco.precio,
               descripcion:chaleco.descripcion,
-              imagen:chaleco.imagen
+              imagen:chaleco.imagen,
+              imagen2:chaleco.imagen2
              }
     }    
   })
 }
-const {nombre, imagen, descripcion, precio} = Astro.props
+const {nombre, imagen, imagen2, descripcion, precio} = Astro.props
 ---
 
 <Layout title=`Chaleco de piel a medida ${nombre}` description={descripcion} mainImage={imagen}>
@@ -54,9 +56,14 @@ const {nombre, imagen, descripcion, precio} = Astro.props
   </nav>  
   <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200">
     <div class="flex mx-auto">
-      <img src={imagen} alt={descripcion} class="py-6 max-h-[90vh] max-w-[90%] w-auto m-auto drop-shadow-lg" id="imagenMono"/>
+      <img src={imagen} alt={descripcion} class="py-6 max-h-[90vh] max-w-[90%] w-auto m-auto drop-shadow-lg" id="imagenCha" data-src1={imagen} data-src2={imagen2} data-current="1"/>
+      {imagen2 ?
+        <button id="buttonReverso" class="relative size-10 top-10 right-12 max-md:p-6" aria-label="Ver el reverso de la cazadora">
+          <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+        </button>
+      : null}
     </div>
-    <div class="lg:col-span-2">
+    <div class="lg:col-span-2">  
       <div class="m-6 rounded">
         <div class="grid lg:grid-cols-2 grid-rows-2 lg:grid-rows-1 bg-gray-100 rounded">
           <div class="p-6">
@@ -76,22 +83,22 @@ const {nombre, imagen, descripcion, precio} = Astro.props
             <h3 class="font-semibold text-right text-lg">Configura tu chaleco</h3>
             <form id="formPrecios" class="flex flex-col mt-4">
               <p class="text-sm">Remaches:</p>
-              <select id="proteccion" class="rounded my-2 bg-gray-300">
+              <select id="remaches" class="rounded my-2 bg-gray-300">
                 <option value={precio}>Sin remaches</option>
                 <option value={precio+15}>Con remaches</option>
               </select>
               <p class="text-sm">Cordones laterales:</p>
-              <select id="proteccion" class="rounded my-2 bg-gray-300">
+              <select id="cordones" class="rounded my-2 bg-gray-300">
                 <option value="0">Sin cordones laterales</option>
                 <option value="15">Con cordones laterales</option>
               </select>
               <p class="text-sm">Perforado:</p>
-              <select id="proteccion" class="rounded my-2 bg-gray-300">
+              <select id="perforado" class="rounded my-2 bg-gray-300">
                 <option value="0">Sin piel perforada</option>
                 <option value="10">Con piel perforada</option>
               </select>
               <p class="text-sm">Bolsillos interiores:</p>
-              <select id="proteccion" class="rounded my-2 bg-gray-300">
+              <select id="bolsillos" class="rounded my-2 bg-gray-300">
                 <option value="0">Un bolsillo interior</option>
                 <option value="5">Dos bolsillos interiores</option>
               </select>
@@ -108,7 +115,26 @@ const {nombre, imagen, descripcion, precio} = Astro.props
   </div>
 
   <script>
-        const selects = document.querySelectorAll('#formPrecios select');
+    const btnReverso = document.getElementById('buttonReverso');
+    const imagenElem = document.getElementById('imagenCha');
+
+    if (btnReverso && imagenElem) {
+      btnReverso.addEventListener('click', () => {
+        const src1 = imagenElem.dataset.src1;
+        const src2 = imagenElem.dataset.src2;
+        const current = imagenElem.dataset.current || '1';
+
+        if (current === '1' && src2) {
+          (imagenElem as HTMLImageElement).src = src2;
+          imagenElem.dataset.current = '2';
+        } else if (src1) {
+          (imagenElem as HTMLImageElement).src = src1;
+          imagenElem.dataset.current = '1';
+        }
+      });
+    }
+
+    const selects = document.querySelectorAll('#formPrecios select');
     const precioTotalSpan = document.getElementById('precioTotal');
 
         // Función para actualizar el precio total
