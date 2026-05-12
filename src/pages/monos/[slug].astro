@@ -21,15 +21,13 @@ export async function getStaticPaths(){
               imagen:mono.imagen,
               imagen2:mono.imagen2,
               slug:mono.slug,
-              colorea:mono.colorea,
-              coloreaDos:mono.coloreaDos,
               svg1: mono.svg1,
               svg2: mono.svg2,
              }
     }    
   })
 }
-const {nombre, imagen, imagen2, colorea, coloreaDos, svg1, svg2} = Astro.props
+const {nombre, imagen, imagen2, svg1, svg2} = Astro.props
 ---
 
 <Layout title=`Mono a medida ${nombre}` description=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` mainImage={imagen}>
@@ -62,13 +60,13 @@ const {nombre, imagen, imagen2, colorea, coloreaDos, svg1, svg2} = Astro.props
     </ol>
   </nav>  
   <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200">
-    <div class="flex mx-auto">
+    <div class="relative mx-auto flex items-center justify-center">
       <img src={imagen} alt=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` class="py-6 max-h-[90vh] w-auto drop-shadow-lg" id="imagenMono" data-src1={imagen} data-src2={imagen2} data-current="1"/>
-      {imagen2 ?
-      <button id="buttonReverso" class="relative size-10 top-10 max-md:p-6" aria-label="Ver el reverso del mono">
-        <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+      {imagen2 &&
+      <button id="buttonReverso" class="absolute top-6 right-2 bg-white rounded-full p-2 hover:bg-gray-100 transition-colors duration-300 z-20 shadow-lg" aria-label="Ver el reverso del mono">
+        <Reverso class="size-8 fill-red-500 hover:fill-gray-800"/>
       </button>
-      : null}
+      }
     </div>
     <div class="lg:col-span-2">
       <div class="m-6 rounded">
@@ -113,10 +111,10 @@ const {nombre, imagen, imagen2, colorea, coloreaDos, svg1, svg2} = Astro.props
         const current = imagenElem.dataset.current || '1';
 
         if (current === '1' && src2) {
-          (imagenElem as HTMLImageElement).src = src2;
+          imagenElem.src = src2;
           imagenElem.dataset.current = '2';
         } else if (src1) {
-          (imagenElem as HTMLImageElement).src = src1;
+          imagenElem.src = src1;
           imagenElem.dataset.current = '1';
         }
       });
