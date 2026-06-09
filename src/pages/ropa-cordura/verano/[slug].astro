@@ -7,26 +7,35 @@ import Espaldera from "@/icons/monos/espaldera.astro";
 import Elastico from "@/icons/monos/elastico.astro";
 import Costuras from "@/icons/monos/costuras.astro";
 import Velcro from "@/icons/monos/velcro.astro";
-import productos from "@/components/productos.json"
+import productos from "@/components/productos.json";
+import ModalMedidas from "@/components/ModalMedidas.astro";
 
 export async function getStaticPaths(){
-  const cazVerano = productos.catalogo[0].cordura[0].verano
+  const accesProd = productos.catalogo[0].cordura[0].verano
   
-  return cazVerano.map(producto => {
+  return accesProd.map(accesorio => {
     return {
-      params: {slug:producto.slug},
-      props: {precio:producto.precio,
-              nombre:producto.nombre,
-              imagen:producto.imagen,
-              descripcion:producto.descripcion
+      params: {slug:accesorio.slug},
+      props: {precio:accesorio.precio,
+              nombre:accesorio.nombre,
+              imagen:accesorio.imagen,
+              imagen2:accesorio.imagen2,
+              descripcion:accesorio.descripcion,
+              descripcion1:accesorio.descripcion1,
+              descripcion2:accesorio.descripcion2,
+              descripcion3:accesorio.descripcion3,
+              descripcion4:accesorio.descripcion4,
+              descripcion5:accesorio.descripcion5,
+              descripcion6:accesorio.descripcion6,
+              medidas:accesorio.medidas
              }
     }
   })
 }
-const {precio, nombre, descripcion, imagen} = Astro.props
+const {precio, nombre, descripcion, descripcion1, descripcion2, descripcion3, descripcion4, descripcion5, descripcion6, imagen, imagen2, medidas} = Astro.props
 ---
 
-<Layout title=`Cazadora de verano ${nombre}` description={descripcion} mainImage={imagen}>
+<Layout title=`Cazadora de cordura de verano ${nombre}` description={descripcion} mainImage={imagen}>
     <nav class="flex bg-red-500 py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
@@ -57,63 +66,68 @@ const {precio, nombre, descripcion, imagen} = Astro.props
     </nav>
 
     <div class="flex flex-col lg:flex-row justify-center gap-8 py-8 items-center lg:items-stretch bg-gray-200">
-      <picture class="p-8 bg-gray-100 md:rounded shadow">
-        <button id="buttonReverso" class=" relative top-10 -right-60 md:-right-12 max-md:p-4">
+      <picture class="p-8 bg-gray-100 md:rounded shadow h-fit">
+        {imagen2 ?
+        <button id="buttonReverso" class="relative top-10 -right-60 md:-right-12 max-md:p-4" aria-label="Ver el reverso de la cazadora">
           <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
         </button>
-        <img src={imagen} alt={descripcion} class="max-h-[70vh]" id="imagenMono">      
+        : null}
+        <img src={imagen} alt={descripcion} class="max-h-[70vh]" id="imagenMono" data-src1={imagen} data-src2={imagen2} data-current="1">      
       </picture>
-      <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96">
+      <div class="p-10 bg-gray-100 md:srounded shadow w-full lg:max-w-96 mb-6 h-fit">
         <h1 class="text-gray-800 font-bold text-xl uppercase">{nombre}</h1>
         <p class="text-gray-600 text-balance font-semibold">{descripcion}</p>
-        <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4">
+        <div class="grid grid-rows-6 grid-cols-[40px_auto] items-center gap-y-2 mt-4 mb-4">
           <Costuras class="h-6 fill-[#444] ml-0" />
-          <div class="col-span-3 text-sm text-pretty">Tejido 600 Denier Polyester Outer Shell y 3D Mesh Fabric.</div>
+          <div class="col-span-3 text-sm text-pretty">{descripcion1}</div>
           <Velcro class="row-start-2 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-2 text-sm text-pretty">Tensores en brazos, muñecas y cintura para un mejor ajuste.</p>
+          <p class="col-span-3 row-start-2 text-sm text-pretty">{descripcion2}</p>
           <Viento class="row-start-3 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-3 text-sm text-pretty">Cordura perforada en la parte delantera, trasera y brazos. Cordura en zonas de hombros y codos.</p>
+          <p class="col-span-3 row-start-3 text-sm text-pretty">{descripcion3}</p>
           <Cremallera class="row-start-4 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-4 text-sm text-pretty">Cremallera en la cintura para poder acoplar al pantalón.</p>
+          <p class="col-span-3 row-start-4 text-sm text-pretty">{descripcion4}</p>
           <Elastico class="row-start-5 h-6 fill-[#444] ml-0" />
-          <p class="col-span-3 row-start-5 text-sm text-pretty">Forro cortavientos impermeable desmontable unido con cremallera de nylon.</p>
+          <p class="col-span-3 row-start-5 text-sm text-pretty">{descripcion5}</p>
           <Espaldera class="row-start-6 h-6 fill-[#444] stroke-[#444] ml-0" />
-          <div class="col-span-3 row-start-6 text-sm text-pretty">Protecciones semi-rígidas en hombros, codos y espalda.</div>
+          <p class="col-span-3 row-start-6 text-sm text-pretty">{descripcion6}</p>
         </div>
-        <p class="mt-8 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-red-500 font-semibold">{precio}€</span></p>
+        {medidas && (
+          <>
+            <button
+              id="openMedidas"
+              type="button"
+              data-src={`/medidas/cordura/${medidas}.png`}
+              class="px-4 py-2 bg-red-500 hover:bg-red-800 rounded font-semibold text-white"
+            >
+              Tabla de medidas
+            </button>
+
+            <ModalMedidas medidas={medidas} key={medidas} />
+          </>
+        )}
+        <p class="mt-6 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-red-500 font-semibold">{precio}€</span></p>
         <p class=" text-xs text-gray-800 text-center lg:text-left">Consulta tallas disponibles en tienda</p>
       </div>
     </div>
 </Layout>
 
 <script>
-  const boton = document.querySelector('#buttonReverso')
-    boton.addEventListener('click', function(){
-      var imagen = document.getElementById('imagenMono')
-      var src = (imagen instanceof HTMLImageElement) ? imagen.src : '';
+  const btnReverso = document.getElementById('buttonReverso');
+  const imagenElem = document.getElementById('imagenMono');
 
-            // Encontrar la posición de la última aparición de '.webp'
-            var indexWebp = src.lastIndexOf('.webp');
+  if (btnReverso && imagenElem) {
+    btnReverso.addEventListener('click', () => {
+      const src1 = imagenElem.dataset.src1;
+      const src2 = imagenElem.dataset.src2;
+      const current = imagenElem.dataset.current || '1';
 
-            if (indexWebp !== -1) {
-                // Extraer la parte de la URL antes de '.webp'
-                var baseUrl = src.substring(0, indexWebp);
-
-                // Verificar si el carácter antes de '.webp' es un '2'
-                if (baseUrl.endsWith('2')) {
-                    // Eliminar el '2'
-                    baseUrl = baseUrl.slice(0, -1);
-                } else {
-                    // Añadir '2' antes de '.webp'
-                    baseUrl += '2';
-                }
-                // Construir la nueva URL
-                var newSrc = baseUrl + src.substring(indexWebp);
-
-                // Asignar la nueva URL a la imagen
-                if (imagen instanceof HTMLImageElement) {
-                    imagen.src = newSrc;
-                }
-            }
-    })
+      if (current === '1' && src2) {
+        (imagenElem as HTMLImageElement).src = src2;
+        imagenElem.dataset.current = '2';
+      } else if (src1) {
+        (imagenElem as HTMLImageElement).src = src1;
+        imagenElem.dataset.current = '1';
+      }
+    });
+  }
 </script>

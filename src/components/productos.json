@@ -542,26 +542,44 @@
                     ],
                     "verano":[
                         {
-                            "id": 36,
-                            "nombre": "darko black",
+                            "id": 46,
+                            "nombre": "Ocean",
                             "clase": "verCord",
-                            "slug": "cazadora-cordura-verano-darko-black",
-                            "imagen": "/catalogo/cordura/lista/darkoBlack.webp",
+                            "marca": "Rainers",
+                            "slug": "cazadora-cordura-verano-ocean",
+                            "imagen": "/catalogo/cordura/lista/ocean.webp",
+                            "imagen2": "/catalogo/cordura/lista/ocean2.webp",
                             "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
-                            "color": "#BBFF00",
+                            "descripcion1": "Composición externa poliester 600-D.",
+                            "descripcion2": "Cierre ajustable en muñeca mediante velcro. Correas de ajuste en brazos mediante botón automático. Correas de ajuste en cintura mediante velcro.",
+                            "descripcion3": "Paneles de ventilación con rejilla de poliéster 600-D.",
+                            "descripcion4": "Cierre mediante botón automático deslizante y cremallera central.",
+                            "descripcion5": "Dos bolsillos exteriores y uno interior con cremallera.",
+                            "descripcion6": "Protectores de hombros y codos (CE) Nivel 1.",
+                            "medidas": "cordura/ocean",
+                            "color": "#00FF1B",
                             "categoria": "verano",
-                            "precio": 95
+                            "precio": 99
                         },
                         {
-                            "id": 37,
-                            "nombre": "darko fluor",
+                            "id": 47,
+                            "nombre": "Jerez",
                             "clase": "verCord",
-                            "slug": "cazadora-cordura-verano-darko-fluor",
-                            "imagen": "/catalogo/cordura/lista/darkoFluor.webp",
+                            "marca": "Rainers",
+                            "slug": "cazadora-cordura-verano-jerez",
+                            "imagen": "/catalogo/cordura/lista/jerez.webp",
+                            "imagen2": "/catalogo/cordura/lista/jerez2.webp",
                             "descripcion": "Cazadora de cordura de verano con protecciones homologadas.",
+                            "descripcion1": "Composición externa poliester 600-D.",
+                            "descripcion2": "Cierre ajustable en muñeca mediante botón automático. Correas de ajuste en caderas.",
+                            "descripcion3": "Paneles de ventilación con rejilla de poliéster 600-D.",
+                            "descripcion4": "Cierre mediante botón automático deslizante y cremallera central.",
+                            "descripcion5": "Dos bolsillos exteriores y uno interior con cremallera.",
+                            "descripcion6": "Protectores de hombros y codos (CE) Nivel 2. Protector de espalda (CE) Nivel 1.",
+                            "medidas": "cordura/jerez",
                             "color": "#FF5D00",
                             "categoria": "verano",
-                            "precio": 95
+                            "precio": 150
                         }
                     ]
                 }

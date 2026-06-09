@@ -1,3 +1,4 @@
 {
-  "git.enableStatusBarSync": true
+  "git.enableStatusBarSync": true,
+  "workbench.browser.openLocalhostLinks": false
 }
