@@ -5,14 +5,13 @@
                 {
                     "id": 1,
                     "slug": "mono-a-medida-le-mans",
-                    "slugDos": "colorea-le-mans",
                     "nombre": "Le Mans",
                     "imagen": "/catalogo/monos/lista/le-mans.webp",
                     "imagen2": "/catalogo/monos/lista/le-mans2.webp",
-                    "color": "#BBFF00",
                     "precio": 650,
                     "svg1": "LeMans1",
-                    "svg2": "LeMans2"
+                    "svg2": "LeMans2",
+                    "color": "#BBFF00"
                 },
                 {
                     "id": 2,
@@ -80,19 +79,20 @@
                         {
                             "id": 9,
                             "nombre": "210",
-                            "clase": "cazMod",
+                            "descripcion": "Cazadora a medida personalizada 210",
                             "slug": "cazadora-a-medida-210",
                             "imagen": "/catalogo/custom/lista/caz210.webp",
-                            "color":"#009EFF",
-                            "descripcion": "Cazadora a medida personalizada 210",
+                            "imagen2": "",
+                            "precio": 280,
                             "categoria": "cazadora",
-                            "precio": 280
+                            "color":"#009EFF",
+                            "clase": "cazMod"
                         },
                         {
                             "id": 8,
                             "nombre": "Street",
-                            "clase": "cazMod",
                             "slug":"cazadora-a-medida-Street",
+                            "clase": "cazMod",
                             "imagen": "/catalogo/custom/lista/cazStreet.webp",
                             "imagen2": "/catalogo/custom/lista/cazStreet-2.webp",
                             "color":"#00FF1B",
