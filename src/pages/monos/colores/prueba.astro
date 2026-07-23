@@ -1,0 +1,29 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import SuitPreview from '@/components/monos/SuitPreview.astro';
+---
+
+
+<Layout title="Diseña tu mono"description="Mono a medida de 1 o 2 piezas totalmente personalizado." mainImage={"/images/monos/monos-a-medida.jpg"}>
+  <SuitPreview />
+  <div class="contenedor">
+    <img class="base">
+    <img class="pecho">
+    <img class="mangas">
+    <img class="laterales">
+  </div>
+</Layout>
+
+<style>
+  .pecho{
+    background:red;
+  }
+
+  .mangas{
+      background:blue;
+  }
+
+  .laterales{
+      background:orange;
+  }
+</style>
