@@ -17,15 +17,15 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
       <h1 class="text-3xl font-bold">Contacto</h1>
       <p class="text-gray-600"> C/ Altura, 66</p>
       <p class="text-gray-600"> 12400 Segorbe (Castellón)</p>
-      <a href="mailto:info@arcmoto.com" class="text-gray-600 hover:text-red-500">info@arcmoto.com</a>
-      <a href="tel:644401875" class="text-gray-600 hover:text-red-500 font-semibold">644 401 875</a>
+      <a href="mailto:info@arcmoto.com" class="text-gray-600 hover:text-rojo">info@arcmoto.com</a>
+      <a href="tel:644401875" class="text-gray-600 hover:text-rojo font-semibold">644 401 875</a>
       <div class="max-w-96">
         <h1 class="text-lg font-bold mt-4">Horario de verano:</h1>
         <span class="text-xs text-gray-700">(Del 22 de Junio hasta el 13 de Septiembre)</span>
         <p class="text-gray-600 mt-2"><span class="font-semibold underline">Lunes a Viernes:</span> De 8 a 13'30. Tardes abierto con cita previa.</p>
         <p class="text-gray-600"><span class="font-semibold underline">Sábado:</span> De 10 a 13'30. Tardes abierto con cita previa.</p>
         <p class="text-gray-800 text-xs mt-4"> Solicita cita a traves de nuestro teléfono 
-          <a href="tel:644401875" class="text-red-500 hover:text-gray-800 font-semibold">
+          <a href="tel:644401875" class="text-rojo hover:text-gray-800 font-semibold">
             &nbsp;644401875&nbsp; 
           </a> 
           o a través de 
@@ -44,10 +44,10 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
         <a href="https://wa.me/34644401875" class="text-gray-600 hover:text-green-500 font-semibold" title="Escríbenos por WhatsApp">
           <Whatsapp class="h-6 fill-green-500 hover:fill-green-600" />
         </a>
-        <a href="https://www.instagram.com/arcmoto1" class="text-gray-600 hover:text-red-500 font-semibold">
-          <Instagram class="h-6 fill-red-500 hover:fill-red-800" />
+        <a href="https://www.instagram.com/arcmoto1" class="text-gray-600 hover:text-rojo font-semibold">
+          <Instagram class="h-6 fill-rojo hover:fill-red-800" />
         </a>
-        <a href="https://www.facebook.com/arcmoto1" class="text-gray-600 hover:text-red-500 font-semibold">
+        <a href="https://www.facebook.com/arcmoto1" class="text-gray-600 hover:text-rojo font-semibold">
           <Facebook class="h-6 fill-blue-600 hover:fill-blue-800" />
         </a>
       </div>
@@ -69,7 +69,7 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
       <input type="tel" name="phone" id="phone" placeholder="Teléfono" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" />
       <input type="email" name="email" id="email" placeholder="Correo electrónico" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" />
       <textarea name="mensaje" id="mensaje" rows="4" placeholder="Mensaje" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
-      <button type="submit" class="w-full text-white bg-red-500 hover:bg-red-600 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-6 py-3 text-center transition-all duration-200 disabled:opacity-75 disabled:cursor-not-allowed flex items-center justify-center gap-2" id="btnSubmit">
+      <button type="submit" class="w-full text-white bg-rojo hover:bg-red-600 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-6 py-3 text-center transition-all duration-200 disabled:opacity-75 disabled:cursor-not-allowed flex items-center justify-center gap-2" id="btnSubmit">
         <span id="btnText">Enviar</span>
         <span id="spinner" class="hidden animate-spin">⏳</span>
       </button>

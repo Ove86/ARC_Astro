@@ -33,6 +33,9 @@ module.exports = {
         medida13: "url('/medidas/Paso13.webp')",
         medida14: "url('/medidas/Paso14.webp')",
       },
+      colors: {
+        'rojo' : '#FF0000'
+      }
     },
   },
 };

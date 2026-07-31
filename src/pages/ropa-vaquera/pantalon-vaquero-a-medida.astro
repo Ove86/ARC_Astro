@@ -13,7 +13,7 @@ const {nombre, imagen, descripcion,precio} = producto
 ---
 
 <Layout title={nombre} description={descripcion} mainImage={imagen}>
-  <nav class="flex bg-red-500 py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
+  <nav class="flex bg-rojo py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
     <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
       <li class="inline-flex items-center">
         <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
@@ -45,14 +45,14 @@ const {nombre, imagen, descripcion,precio} = producto
     <div class="flex mx-auto">
       <img src={imagen} alt={descripcion} class="py-6 max-h-[90vh] max-w-[90%] w-auto m-auto drop-shadow-lg" id="imagenMono"/>
       <button id="buttonReverso" class="relative size-10 top-10 right-12 max-md:p-6">
-        <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+        <Reverso class="size-8 fill-rojo hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
       </button>
     </div>
     <div class="lg:col-span-2">
       <div class="m-6 rounded">
         <div class="grid lg:grid-cols-2 grid-rows-2 lg:grid-rows-1 bg-gray-100 rounded">
           <div class="p-6">
-            <h3 class="font-semibold text-lg">Características principales <span class="text-red-500">{nombre}</span></h3>
+            <h3 class="font-semibold text-lg">Características principales <span class="text-rojo">{nombre}</span></h3>
             <div class="grid grid-rows-5 grid-cols-[40px_auto] items-center gap-y-3 mt-4">
               <Costuras class="h-6 fill-[#444] ml-0" />
               <div class="col-span-3 text-sm">Fabricación a medida o tallas estándar (Talla 40 hasta la 48). Tejido Denim elástico y refuerzos en "zonas de impacto" con tejido de alta tenacidad.</div>
@@ -75,11 +75,11 @@ const {nombre, imagen, descripcion,precio} = producto
                 <option value={precio+15}>Más de 105 cm. de cintura</option>
               </select>
             </form>
-            <h2 class="text-2xl font-semibold text-gray-900 mt-4">Precio: <span class="text-red-500" id="precioTotal">{precio}</span><span class="text-red-500">€</span></h2>
+            <h2 class="text-2xl font-semibold text-gray-900 mt-4">Precio: <span class="text-rojo" id="precioTotal">{precio}</span><span class="text-rojo">€</span></h2>
           </div>
         </div>
         <div class="grid lg:grid-cols-3 lg:grid-rows-1 gap-4 mt-6 mb-10">
-            <a href="/medidas" target="_blank" class="bg-red-500 hover:bg-red-600 text-white text-center lg:rounded p-4 font-semibold transition-colors object-fill">Hoja de medidas</a>
+            <a href="/medidas" target="_blank" class="bg-rojo hover:bg-red-600 text-white text-center lg:rounded p-4 font-semibold transition-colors object-fill">Hoja de medidas</a>
         </div>
       </div>
       

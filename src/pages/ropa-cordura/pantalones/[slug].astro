@@ -36,7 +36,7 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
 ---
 
 <Layout title=`Pantalón de cordura ${nombre}` description={descripcion} mainImage={imagen}>
-    <nav class="flex bg-red-500 py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
+    <nav class="flex bg-rojo py-2 px-4 max-sm:mt-16" aria-label="Breadcrumb">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
           <a href="/" class="inline-flex items-center text-sm font-medium text-white hover:text-black">
@@ -69,7 +69,7 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
       <picture class="p-8 bg-gray-100 md:rounded shadow">
         {imagen2 ?
         <button type="button" id="buttonReverso" class="relative top-2 -right-56 md:-right-6 max-md:p-4" aria-label="Ver el reverso del pantalón">
-          <Reverso class="size-8 fill-red-500 hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
+          <Reverso class="size-8 fill-rojo hover:fill-gray-800 cursor-pointer transition-colors duration-300"/>
         </button>
         : null}
         <img src={imagen} alt={descripcion} class="max-h-[70vh] w-auto px-6" id="imagenMono" data-src1={imagen} data-src2={imagen2} data-current="1">      
@@ -97,7 +97,7 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
               id="openMedidas"
               type="button"
               data-src={`/medidas/cordura/${medidas}.png`}
-              class="px-4 py-2 bg-red-500 hover:bg-red-800 rounded font-semibold text-white"
+              class="px-4 py-2 bg-rojo hover:bg-red-800 rounded font-semibold text-white"
             >
               Tabla de medidas
             </button>
@@ -105,7 +105,7 @@ const {precio, nombre, descripcion, caracteristica1, caracteristica2, caracteris
             <ModalMedidas medidas={medidas} key={medidas} />
           </>
         )}
-        <p class="mt-6 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-red-500 font-semibold">{precio}€</span></p>
+        <p class="mt-6 text-2xl text-gray-800 font-semibold text-center lg:text-left">Precio: <span class="text-rojo font-semibold">{precio}€</span></p>
         <p class=" text-xs text-gray-800 text-center lg:text-left">Consulta tallas disponibles en tienda</p>
       </div>
     </div>

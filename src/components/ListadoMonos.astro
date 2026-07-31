@@ -4,7 +4,7 @@ const {mono:{nombre, color, imagen, slug, precio}} = Astro.props
 <div class="bg-white flex flex-col items-center justify-center size-72 md:size-80 pt-8 rounded border border-gray-200 m-auto">
   <a href=`/monos/${slug}` class="flex flex-col items-center">
     <img src={imagen} alt=`Mono a medida personalizado ${nombre}` class="drop-shadow-lg w-auto h-56 md:h-64 hover:scale-105 transition-transform duration-300"/>
-    <span class="text-xs py-1 px-2 max-w-fit relative -top-52 md:-top-60 right-20 bg-red-500 text-white font-semibold">Desde {precio}€</span>
+    <span class="text-xs py-1 px-2 max-w-fit relative -top-52 md:-top-60 right-20 bg-rojo text-white font-semibold">Desde {precio}€</span>
     <h3 class="font-atomic text-3xl md:text-4xl relative -top-10 uppercase text-center text-shadow" style=`color:${color}`>{nombre}</h3>
   </a>
 </div>

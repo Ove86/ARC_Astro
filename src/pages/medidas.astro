@@ -24,7 +24,7 @@ const pasos = [
   <div class="bg-white h-full w-full">
     <main class="mx-auto flex max-w-5xl flex-col gap-6 px-0 pb-10 sm:px-4 md:px-8" id="#top">
       <div class="max-sm:pt-16">
-        <h1 class="px-4 pt-4 text-center text-3xl font-bold text-gray-900">¿Qué <span class="text-red-500">medidas</span> debo tomarme?</h1>
+        <h1 class="px-4 pt-4 text-center text-3xl font-bold text-gray-900">¿Qué <span class="text-rojo">medidas</span> debo tomarme?</h1>
         <p class="mx-auto mt-3 max-w-2xl px-4 text-center text-sm text-gray-600 sm:text-base">
           Sigue cada paso y rellena las medidas correspondientes para preparar tu resumen de medidas.
         </p>
@@ -63,7 +63,7 @@ const pasos = [
         </div>
       </section>
 
-      <button type="button" class="w-full rounded-lg bg-red-500 px-5 py-3 text-center text-sm font-semibold text-white shadow-md transition hover:bg-red-600" id="btnResumen">Resumen de tus medidas</button>
+      <button type="button" class="w-full rounded-lg bg-rojo px-5 py-3 text-center text-sm font-semibold text-white shadow-md transition hover:bg-red-600" id="btnResumen">Resumen de tus medidas</button>
     </main>
     <div class="modal-overlay fixed top-0 md:mt-0 h-full w-full bg-black/70 hidden items-center justify-center p-3 z-50 sm:p-4">
       <div class="modal-content relative max-h-[90vh] w-full overflow-y-auto rounded-2xl bg-white p-4 shadow-2xl sm:w-[90%] sm:p-6 lg:w-[70%] xl:w-[60%]">
@@ -71,13 +71,13 @@ const pasos = [
           <!-- El contenido se insertará aquí -->
         </div>
         <div id="options" class="absolute right-3 top-3 z-20 flex flex-col gap-2 sm:right-4 sm:top-4">
-          <button class="flex h-9 items-center justify-center rounded-full bg-red-500 px-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-red-700" id="btnImprimir" title="Descargar PDF">Descargar PDF</button>
+          <button class="flex h-9 items-center justify-center rounded-full bg-rojo px-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-red-700" id="btnImprimir" title="Descargar PDF">Descargar PDF</button>
           <button class="flex h-9 items-center justify-center rounded-full bg-gray-800 px-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-gray-900" id="close" title="Cerrar">Cerrar</button>
         </div>
       </div>
     </div>
   </div>
-  <a href="#top" class="size-8 bg-red-500 hover:bg-red-500 text-white fixed max-md:top-20 lg:bottom-20 lg:left-6 right-4 lg:right-0 rounded-lg shadow-md opacity-50 lg:opacity-100" id="boton"><FlechaArriba class="size-8 fill-white stroke-white m-auto" /></a>        
+  <a href="#top" class="size-8 bg-rojo hover:bg-rojo text-white fixed max-md:top-20 lg:bottom-20 lg:left-6 right-4 lg:right-0 rounded-lg shadow-md opacity-50 lg:opacity-100" id="boton"><FlechaArriba class="size-8 fill-white stroke-white m-auto" /></a>        
 </Layout>
 
 
@@ -232,7 +232,7 @@ const pasos = [
       <div class="rounded-xl border border-gray-200 bg-white p-3 shadow-sm">
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gray-400">Medida</p>
         <p class="mt-1 text-sm font-semibold text-gray-900">${item.label}</p>
-        <p class="mt-2 text-lg font-bold text-red-500">${item.value} cm</p>
+        <p class="mt-2 text-lg font-bold text-rojo">${item.value} cm</p>
       </div>
     `).join('');
 
@@ -240,7 +240,7 @@ const pasos = [
       <div class="w-full pb-2">
         <div class="mb-5 flex flex-col gap-3 border-b border-gray-200 pb-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p class="text-sm font-semibold uppercase tracking-[0.25em] text-red-500">ARC</p>
+            <p class="text-sm font-semibold uppercase tracking-[0.25em] text-rojo">ARC</p>
             <h2 class="text-2xl font-bold text-gray-900">Resumen de tus medidas</h2>
             <p class="mt-1 text-sm text-gray-600">Documento listo para descargar.</p>
           </div>
@@ -249,7 +249,7 @@ const pasos = [
         <div id="resumen" class="grid gap-3 text-gray-900 sm:grid-cols-2">
           ${content}
           <div class="rounded-xl border border-dashed border-red-300 bg-red-50 p-3 shadow-sm sm:col-span-2">
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-red-500">Altura</p>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-rojo">Altura</p>
             <p class="mt-2 text-lg font-bold text-gray-900">${values.inputAltura} cm</p>
           </div>
         </div>

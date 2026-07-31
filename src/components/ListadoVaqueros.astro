@@ -2,10 +2,10 @@
 const {producto:{nombre, color, imagen, slug, descripcion, precio}} = Astro.props
 ---
 
-<div class="bg-white flex flex-col items-center justify-center size-72 md:size-96 pt-8 rounded border border-gray-200">
+<div class="bg-white flex flex-col items-center justify-center p-8 rounded border border-gray-200 h-fit pb-0">
   <a href=`/ropa-vaquera/${slug}` class="flex flex-col items-center">
-    <img src={imagen} alt={descripcion} class="drop-shadow-lg w-auto h-56 md:h-72 hover:scale-110 transition-transform duration-300"/>
-    <span class="text-xs py-1 px-2 max-w-fit relative -top-52 md:-top-64 right-20 bg-red-500 text-white font-semibold">Desde {precio}€</span>
-    <h3 class="font-atomic text-3xl md:text-4xl relative -top-10 uppercase text-center text-shadow" style={`color:${color};`}>{nombre}</h3>
+    <img src={imagen} alt={descripcion} class="drop-shadow-lg w-auto h-full max-h-80 hover:scale-110 transition-transform duration-300"/>
+    <span class="text-xs py-1 px-2 max-w-fit relative -top-72 right-20 bg-rojo text-white font-semibold">Desde {precio}€</span>
+    <h3 class="font-atomic text-3xl md:text-4xl relative -top-10 uppercase text-center text-shadow mb-0" style={`color:${color}; `}>{nombre}</h3>
   </a>
 </div>

@@ -4,7 +4,7 @@ const {accesorio:{nombre, descripcion, color, imagen, slug, precio}} = Astro.pro
 <div class=`bg-white flex flex-col items-center justify-center size-72 md:size-80 pt-8 rounded border border-gray-200 m-auto`>
   <a href=`/accesorios/${slug}` class="flex flex-col items-center p-4">
     <img src={imagen} alt={descripcion} class="drop-shadow-lg w-auto h-48 md:h-56 hover:scale-105 transition-transform duration-300"/>
-    <span class="text-xs py-1 px-2 max-w-fit relative -top-44 md:-top-48 right-20 bg-red-500 text-white font-semibold">{precio}€</span>
+    <span class="text-xs py-1 px-2 max-w-fit relative -top-44 md:-top-48 right-20 bg-rojo text-white font-semibold">{precio}€</span>
     <h3 class="font-atomic text-3xl md:text-4xl relative -top-10 uppercase text-center text-shadow" style={`color:${color};`}>{nombre}</h3>
   </a>
 </div>
