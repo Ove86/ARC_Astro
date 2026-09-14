@@ -1,133 +1,336 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import ArcLargo from '@/icons/arcLargoNegro.astro';
-import Whatsapp from '@/icons/Whatsapp.astro';
-import Instagram from '@/icons/Instagram.astro';
-import Facebook from '@/icons/Facebook.astro';
+import Layout from "../layouts/Layout.astro";
+import ArcLargo from "@/icons/arcLargoNegro.astro";
+import Phone from "@/icons/Phone.astro";
+import Whatsapp from "@/icons/Whatsapp.astro";
+import Instagram from "@/icons/Instagram.astro";
+import Facebook from "@/icons/Facebook.astro";
 
 const publicKey = import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY;
 const serviceId = import.meta.env.PUBLIC_EMAILJS_SERVICE_ID;
 const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
 ---
 
-<Layout title="Contacto" description="Contacta con nosotros a traves de nuestras redes sociales, en nuestra tienda en Segorbe (Castellón) o a través de nuestro formulario." mainImage='index/header.webp'>
-  <main class="flex flex-col lg:justify-start lg:pl-10 lg:pr-4 bg-white pt-20 md:pt-10 pb-10 px-4 items-center lg:items-start gap-8 md:gap-4 lg:flex-row">
-    <div class="flex flex-col items-center lg:items-start text-center lg:text-left lg:w-1/2">
-      <ArcLargo class="h-10 mb-6 m-auto md:mx-0" />
-      <h1 class="text-3xl font-bold">Contacto</h1>
-      <p class="text-gray-600"> C/ Altura, 66</p>
-      <p class="text-gray-600"> 12400 Segorbe (Castellón)</p>
-      <a href="mailto:info@arcmoto.com" class="text-gray-600 hover:text-rojo">info@arcmoto.com</a>
-      <a href="tel:644401875" class="text-gray-600 hover:text-rojo font-semibold">644 401 875</a>
-      <div class="max-w-96">
-        <h1 class="text-lg font-bold mt-4">Horario de verano:</h1>
-        <span class="text-xs text-gray-700">(Del 22 de Junio hasta el 13 de Septiembre)</span>
-        <p class="text-gray-600 mt-2"><span class="font-semibold underline">Lunes a Viernes:</span> De 8 a 13'30. Tardes abierto con cita previa.</p>
-        <p class="text-gray-600"><span class="font-semibold underline">Sábado:</span> De 10 a 13'30. Tardes abierto con cita previa.</p>
-        <p class="text-gray-800 text-xs mt-4"> Solicita cita a traves de nuestro teléfono 
-          <a href="tel:644401875" class="text-rojo hover:text-gray-800 font-semibold">
-            &nbsp;644401875&nbsp; 
-          </a> 
-          o a través de 
-          <a href="https://wa.me/34644401875" class="text-green-500 hover:text-gray-800 font-semibold">
-             &nbsp;Whatsapp&nbsp; 
-          </a>
-          .
+<Layout
+  title="Contacto"
+  description="Contacta con nosotros a traves de nuestras redes sociales, en nuestra tienda en Segorbe (Castellón) o a través de nuestro formulario."
+  mainImage="index/header.webp"
+>
+  <main class="bg-[#f4f2ef]">
+    <section
+      class="relative overflow-hidden bg-[#151515] text-white max-md:pt-16"
+    >
+      <div
+        class="absolute inset-0 bg-[url('/index/header.webp')] bg-cover bg-center opacity-25"
+      >
+      </div>
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-[#151515] via-[#151515]/90 to-transparent"
+      >
+      </div>
+      <div
+        class="relative mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20 lg:px-16"
+      >
+        <ArcLargo class="h-8 brightness-0 invert md:h-10" />
+        <p
+          class="mt-10 text-xs font-semibold uppercase tracking-[0.3em] text-red-300"
+        >
+          Estamos para ayudarte
         </p>
-        <h1 class="text-lg font-bold mt-4">Accesos</h1>
-        <p class="text-gray-600">- Desde la autovía A-23 toma la salida 31 y sube hacia la parte alta del pueblo.</p>
-        <p class="text-gray-600">- Accede a nuestra fábrica a través del camino que te indica el cartel.</p>
+        <h1 class="mt-3 max-w-2xl text-4xl font-bold leading-tight md:text-6xl">
+          Hablemos de tu próxima prenda.
+        </h1>
+        <p
+          class="mt-5 max-w-xl text-base leading-relaxed text-white/75 md:text-lg"
+        >
+          Ven a conocernos en Segorbe, escríbenos o llámanos. Te asesoramos para
+          encontrar la solución que necesitas.
+        </p>
       </div>
+    </section>
 
-      <h1 class="text-lg font-bold mt-4 max-md:hidden">Redes sociales</h1>
-      <div class="flex gap-6 max-md:justify-between w-2/3 mt-4">
-        <a href="https://wa.me/34644401875" class="text-gray-600 hover:text-green-500 font-semibold" title="Escríbenos por WhatsApp">
-          <Whatsapp class="h-6 fill-green-500 hover:fill-green-600" />
-        </a>
-        <a href="https://www.instagram.com/arcmoto1" class="text-gray-600 hover:text-rojo font-semibold">
-          <Instagram class="h-6 fill-rojo hover:fill-red-800" />
-        </a>
-        <a href="https://www.facebook.com/arcmoto1" class="text-gray-600 hover:text-rojo font-semibold">
-          <Facebook class="h-6 fill-blue-600 hover:fill-blue-800" />
-        </a>
+    <section
+      class="mx-auto grid max-w-6xl gap-10 px-6 py-12 md:px-10 md:py-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:px-16"
+    >
+      <div class="flex flex-col">
+        <div class="border-b border-gray-300 pb-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-rojo">
+            ARC Moto
+          </p>
+          <h2 class="mt-3 text-2xl font-bold text-gray-900 md:text-3xl">
+            Visítanos en nuestra fábrica
+          </h2>
+          <p class="mt-4 leading-relaxed text-gray-600">
+            C/ Altura, 66<br />12400 Segorbe (Castellón)
+          </p>
+        </div>
+
+        <div
+          class="grid gap-6 border-b border-gray-300 py-8 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2"
+        >
+          <div>
+            <h3
+              class="text-sm font-bold uppercase tracking-wider text-gray-900"
+            >
+              Horario
+            </h3>
+            <p class="mt-3 text-sm leading-6 text-gray-600">
+              <strong class="text-gray-900">Lunes a viernes:</strong><br />8:00
+              a 13:30 · 15:00 a 18:00
+            </p>
+            <p class="mt-2 text-sm leading-6 text-gray-600">
+              <strong class="text-gray-900">Sábados:</strong><br />10:00 a 13:30
+              · Tardes con cita previa
+            </p>
+          </div>
+          <div>
+            <h3
+              class="text-sm font-bold uppercase tracking-wider text-gray-900"
+            >
+              Contacto directo
+            </h3>
+            <a
+              href="tel:644401875"
+              class="mt-3 flex items-center gap-2 text-sm font-semibold text-gray-700 transition-colors hover:text-rojo"
+            >
+              <Phone class="size-4 fill-current" /> 644 401 875
+            </a>
+            <a
+              href="mailto:info@arcmoto.com"
+              class="mt-2 block text-sm text-gray-600 transition-colors hover:text-rojo"
+              >info@arcmoto.com</a
+            >
+            <a
+              href="https://wa.me/34644401875"
+              class="mt-2 inline-block text-sm font-semibold text-green-600 transition-colors hover:text-green-700"
+              rel="noopener noreferrer">Escribir por WhatsApp</a
+            >
+          </div>
+        </div>
+
+        <div class="py-8">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-gray-900">
+            Cómo llegar
+          </h3>
+          <p class="mt-3 text-sm leading-6 text-gray-600">
+            Desde la autovía A-23 toma la salida 31 y sube hacia la parte alta
+            del pueblo. Accede a nuestra fábrica siguiendo el cartel.
+          </p>
+          <div class="mt-6 flex gap-5">
+            <a
+              href="https://wa.me/34644401875"
+              class="transition-transform hover:scale-110"
+              title="Escríbenos por WhatsApp"
+              rel="noopener noreferrer"
+            >
+              <Whatsapp class="h-6 fill-green-500 hover:fill-green-600" />
+            </a>
+            <a
+              href="https://www.instagram.com/arcmoto1"
+              class="transition-transform hover:scale-110"
+              rel="noopener noreferrer"
+            >
+              <Instagram class="h-6 fill-rojo hover:fill-red-800" />
+            </a>
+            <a
+              href="https://www.facebook.com/arcmoto1"
+              class="transition-transform hover:scale-110"
+              rel="noopener noreferrer"
+            >
+              <Facebook class="h-6 fill-blue-600 hover:fill-blue-800" />
+            </a>
+          </div>
+        </div>
       </div>
-    </div>
-    <iframe 
-      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
-      class="left-0 top-0 h-[400px] w-full lg:h-96 lg:w-[500px] lg:rounded-lg shadow-lg lg:mt-10"
-      allowfullscreen>
-    </iframe>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12251.853858449454!2d-0.4983656!3d39.8526518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8c84dbc2c84689ed!2sARC+%3A%3A+Fabrica+de+ropa+de+moto+y+longboard+A+MEDIDA!5e0!3m2!1ses!2ses!4v1551381956115"
+        title="Ubicación de ARC Moto en Segorbe"
+        class="h-[360px] w-full border-0 shadow-xl sm:h-[440px] lg:h-full lg:min-h-[560px] rounded-lg"
+        allowfullscreen
+      >
+      </iframe>
+    </section>
+
+    <section id="formulario" class="border-t border-gray-200 bg-white">
+      <div
+        class="mx-auto grid max-w-6xl gap-10 px-6 py-12 md:px-10 md:py-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:px-16"
+      >
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-rojo">
+            Formulario
+          </p>
+          <h2 class="mt-3 text-2xl font-bold text-gray-900 md:text-3xl">
+            Cuéntanos qué necesitas
+          </h2>
+          <p class="mt-4 max-w-md leading-relaxed text-gray-600">
+            Responderemos lo antes posible. También puedes escribirnos
+            directamente por WhatsApp si necesitas una respuesta rápida.
+          </p>
+        </div>
+        <form class="grid w-full gap-5" id="contact-form">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label
+                for="nombre"
+                class="mb-2 block text-sm font-semibold text-gray-800"
+                >Nombre</label
+              >
+              <input
+                type="text"
+                name="nombre"
+                id="nombre"
+                placeholder="Tu nombre"
+                required
+                class="w-full border-0 border-b-2 border-gray-300 bg-gray-50 px-3 py-3 text-sm outline-none transition-colors placeholder:text-gray-400 focus:border-rojo"
+              />
+            </div>
+            <div>
+              <label
+                for="phone"
+                class="mb-2 block text-sm font-semibold text-gray-800"
+                >Teléfono</label
+              >
+              <input
+                type="tel"
+                name="phone"
+                id="phone"
+                placeholder="Tu teléfono"
+                required
+                class="w-full border-0 border-b-2 border-gray-300 bg-gray-50 px-3 py-3 text-sm outline-none transition-colors placeholder:text-gray-400 focus:border-rojo"
+              />
+            </div>
+          </div>
+          <div>
+            <label
+              for="email"
+              class="mb-2 block text-sm font-semibold text-gray-800"
+              >Correo electrónico</label
+            >
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="tu@email.com"
+              required
+              class="w-full border-0 border-b-2 border-gray-300 bg-gray-50 px-3 py-3 text-sm outline-none transition-colors placeholder:text-gray-400 focus:border-rojo"
+            />
+          </div>
+          <div>
+            <label
+              for="mensaje"
+              class="mb-2 block text-sm font-semibold text-gray-800"
+              >Mensaje</label
+            >
+            <textarea
+              name="mensaje"
+              id="mensaje"
+              rows="4"
+              placeholder="¿En qué podemos ayudarte?"
+              required
+              class="w-full resize-y border-0 border-b-2 border-gray-300 bg-gray-50 px-3 py-3 text-sm outline-none transition-colors placeholder:text-gray-400 focus:border-rojo"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="w-full bg-rojo px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-red-700 focus:outline-none focus:ring-4 focus:ring-red-200 disabled:cursor-not-allowed disabled:opacity-75 sm:w-auto sm:justify-self-start"
+            id="btnSubmit"
+          >
+            <span id="btnText">Enviar</span>
+            <span id="spinner" class="hidden animate-spin">⏳</span>
+          </button>
+          <div
+            id="status"
+            class="hidden p-4 text-center text-sm font-semibold transition-all duration-300"
+          >
+            <p id="statusMessage"></p>
+          </div>
+        </form>
+      </div>
+    </section>
   </main>
-
-  <section class="flex flex-col lg:justify-start lg:pl-10 lg:pr-4 bg-white md:pt-0 pb-10 px-4 items-center lg:items-start gap-8 md:gap-4 lg:flex-row">
-    <div class="flex flex-col items-center lg:items-start text-center lg:text-left lg:w-1/2">
-      <h1 class="text-lg font-bold mt-4">Formulario de contacto</h1>
-      <p class="text-gray-600  max-md:text-xs">Si prefieres, puedes escribirnos a través de nuestro formulario y te responderemos lo antes posible.</p>
-    </div>
-    <form class="flex flex-col gap-4 lg:mt-4 lg:w-[500px] w-full" id="contact-form">
-      <input type="text" name="nombre" id="nombre" placeholder="Nombre" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" required />
-      <input type="tel" name="phone" id="phone" placeholder="Teléfono" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" />
-      <input type="email" name="email" id="email" placeholder="Correo electrónico" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500" />
-      <textarea name="mensaje" id="mensaje" rows="4" placeholder="Mensaje" required class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-500"></textarea>
-      <button type="submit" class="w-full text-white bg-rojo hover:bg-red-600 focus:ring-4 focus:outline-none focus:ring-red-300 font-medium rounded-lg text-sm px-6 py-3 text-center transition-all duration-200 disabled:opacity-75 disabled:cursor-not-allowed flex items-center justify-center gap-2" id="btnSubmit">
-        <span id="btnText">Enviar</span>
-        <span id="spinner" class="hidden animate-spin">⏳</span>
-      </button>
-      <div id="status" class="rounded-lg hidden text-center font-semibold text-lg transition-all duration-300 p-4">
-        <p id="statusMessage"></p>
-      </div>  
-    </form>
-  </section>
 </Layout>
 
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script type="text/javascript" is:inline define:vars={{ publicKey, serviceId, templateId }}>
-  (function(){
-     emailjs.init(publicKey);
+<script
+  type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+></script>
+<script
+  type="text/javascript"
+  is:inline
+  define:vars={{ publicKey, serviceId, templateId }}
+>
+  (function () {
+    emailjs.init(publicKey);
   })();
-  
-    const form = document.getElementById("contact-form");
-    const btn = document.getElementById("btnSubmit");
-    const btnText = document.getElementById("btnText");
-    const spinner = document.getElementById("spinner");
-    const status = document.getElementById("status");
-    const statusMessage = document.getElementById("statusMessage");
 
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      
-      // Estado: enviando
-      btn.disabled = true;
-      btnText.textContent = "Enviando...";
-      spinner.classList.remove("hidden");
-      status.classList.add("hidden");
+  const form = document.getElementById("contact-form");
+  const btn = document.getElementById("btnSubmit");
+  const btnText = document.getElementById("btnText");
+  const spinner = document.getElementById("spinner");
+  const status = document.getElementById("status");
+  const statusMessage = document.getElementById("statusMessage");
 
-      emailjs.sendForm(serviceId, templateId, this)
-        .then((res) => {
-          // Estado: éxito
-          btnText.textContent = "¡Mensaje enviado!";
-          spinner.classList.add("hidden");
-          
-          status.classList.remove("hidden", "bg-red-100", "text-red-700", "border", "border-red-300");
-          status.classList.add("bg-green-100", "text-green-700", "border", "border-green-300");
-          statusMessage.textContent = "✓ ¡Tu mensaje ha sido enviado correctamente! Nos pondremos en contacto pronto.";
-          
-          // Limpiar formulario después de 2seg
-          setTimeout(() => {
-            form.reset();
-            btn.disabled = false;
-            btnText.textContent = "Enviar";
-          }, 2000);
-        }, (err) => {
-          // Estado: error
-          console.log("Fail:", err);
-          btnText.textContent = "Enviar";
-          spinner.classList.add("hidden");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    // Estado: enviando
+    btn.disabled = true;
+    btnText.textContent = "Enviando...";
+    spinner.classList.remove("hidden");
+    status.classList.add("hidden");
+
+    emailjs.sendForm(serviceId, templateId, this).then(
+      (res) => {
+        // Estado: éxito
+        btnText.textContent = "¡Mensaje enviado!";
+        spinner.classList.add("hidden");
+
+        status.classList.remove(
+          "hidden",
+          "bg-red-100",
+          "text-red-700",
+          "border",
+          "border-red-300",
+        );
+        status.classList.add(
+          "bg-green-100",
+          "text-green-700",
+          "border",
+          "border-green-300",
+        );
+        statusMessage.textContent =
+          "✓ ¡Tu mensaje ha sido enviado correctamente! Nos pondremos en contacto pronto.";
+
+        // Limpiar formulario después de 2seg
+        setTimeout(() => {
+          form.reset();
           btn.disabled = false;
-          
-          status.classList.remove("hidden", "bg-green-100", "text-green-700", "border", "border-green-300");
-          status.classList.add("bg-red-100", "text-red-700", "border", "border-red-300");
-          statusMessage.textContent = "✗ Error al enviar. Por favor, intenta de nuevo.";
-        });
-    });
+          btnText.textContent = "Enviar";
+        }, 2000);
+      },
+      (err) => {
+        // Estado: error
+        console.log("Fail:", err);
+        btnText.textContent = "Enviar";
+        spinner.classList.add("hidden");
+        btn.disabled = false;
+
+        status.classList.remove(
+          "hidden",
+          "bg-green-100",
+          "text-green-700",
+          "border",
+          "border-green-300",
+        );
+        status.classList.add(
+          "bg-red-100",
+          "text-red-700",
+          "border",
+          "border-red-300",
+        );
+        statusMessage.textContent =
+          "✗ Error al enviar. Por favor, intenta de nuevo.";
+      },
+    );
+  });
 </script>

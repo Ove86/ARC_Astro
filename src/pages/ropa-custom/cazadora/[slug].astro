@@ -138,7 +138,7 @@ const {nombre, imagen, imagen2, descripcion, precio} = Astro.props;
     }
 
     const selects = document.querySelectorAll('#formPrecios select');
-    const precioTotalSpan = document.getElementById('precioTotal'); 
+    const precioTotalSpan = document.getElementById('precioTotal') as HTMLSpanElement; 
 
         // Función para actualizar el precio total
         function actualizarPrecioTotal() {
