@@ -59,7 +59,7 @@ const {nombre, imagen, imagen2, svg1, svg2} = Astro.props
       </li>
     </ol>
   </nav>  
-  <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200">
+  <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200 flex-1">
     <div class="relative mx-auto flex items-center justify-center">
       <img src={imagen} alt=`Mono a medida ${nombre} de 1 o 2 piezas totalmente personalizado.` class="py-6 max-h-[90vh] w-auto drop-shadow-lg" id="imagenMono" data-src1={imagen} data-src2={imagen2} data-current="1"/>
       {imagen2 &&
@@ -85,7 +85,7 @@ const {nombre, imagen, imagen2, svg1, svg2} = Astro.props
               <Elastico class="row-start-5 h-6 fill-[#444] ml-0" />
               <p class="col-span-3 row-start-5 text-sm">Zonas elásticas en axilas, brazos, cintura, entrepierna, rodillas y gemelos.</p>
               <Espaldera class="row-start-6 h-6 fill-[#444] stroke-[#444] ml-0" />
-              <div class="col-span-3 row-start-6 text-sm">Protecciones rígidas en hombros, codos y rodillas. Semi-rígidas en caderas.</div>
+              <div class="col-span-3 row-start-6 text-sm">Protecciones homologadas de nivel 2 semi-rígidas en hombros, codos y rodillas. Protecciones acolchadas en caderas.</div>
             </div>
           </div>
           <PrecioMono />

@@ -29,7 +29,7 @@ const {precio, nombre, descripcion, descripcion1, descripcion2, descripcion3, im
 ---
 
 <Layout title=`Guante ${nombre}` description={descripcion} mainImage={imagen}>
-  <div class="flex flex-col w-full">
+  <div class="flex flex-col flex-1 w-full">
     <nav class="flex bg-rojo py-2 px-4 max-sm:mt-16 sticky z-10 top-0 w-full">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
@@ -59,7 +59,7 @@ const {precio, nombre, descripcion, descripcion1, descripcion2, descripcion3, im
       </ol>
     </nav>
   
-    <main class="flex justify-center bg-white w-full min-h-[76vh] relative pt-8">
+    <main class="flex justify-center bg-white w-full flex-1 relative pt-8">
       <div class="flex flex-col md:flex-row gap-6 lg:gap-10 items-center">
         <img src={imagen} alt={descripcion} class="w-72 h-auto m-auto" />
         <div class="p-10 bg-gray-100 md:rounded h-fit mb-10 shadow-xs max-w-[500px]">

@@ -55,7 +55,7 @@ const {nombre, imagen, imagen2, descripcion, precio} = Astro.props
     </ol>
   </nav>  
 
-  <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200 lg:h-[calc(100vh-165px)] w-full">
+  <div class="flex flex-col lg:grid lg:grid-cols-3 lg:grid-rows-1 bg-gray-200 flex-1 w-full">
     <div class="flex mx-auto">
       <img src={imagen} alt={descripcion} class="py-6 max-h-[75vh] w-auto m-auto drop-shadow-lg" id="imagenCha" data-src1={imagen} data-src2={imagen2} data-current="1"/>
       {imagen2 ?

@@ -38,9 +38,11 @@ const { title, description, mainImage } = Astro.props;
 		<meta name='robots' content='index, follow'/>
 		<title>{title} | ARC - Ropa de moto a medida</title>
 	</head>
-	<body>
+	<body class="min-h-dvh flex flex-col">
 	  <Header />
-			<slot  />
+			<div class="flex-1 flex flex-col">
+				<slot />
+			</div>
 	  <Footer />
 	</body>
 </html>

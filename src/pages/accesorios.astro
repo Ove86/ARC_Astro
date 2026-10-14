@@ -7,8 +7,8 @@ const accesorios = productos.catalogo[0].accesorios
 ---
 
 <Layout title="Accesorios para el motorista" description="Protecciones, deslizaderas, sotomonos, ropa térmica, ..." mainImage="catalogo/accesorios/lista/sotomono.webp">
-  <div class="flex flex-col w-full">
-    <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-24 pb-8 px-10 lg:pt-6 bg-gray-100 w-full relative">
+  <div class="flex flex-col flex-1 w-full">
+    <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-24 pb-8 px-10 lg:pt-6 bg-gray-100 w-full relative flex-1">
       { accesorios.map((accesorio) =>{
           return <ListadoAccesorios accesorio={accesorio}/>       
         }) 
