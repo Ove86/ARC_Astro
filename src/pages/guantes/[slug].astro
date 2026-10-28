@@ -109,9 +109,15 @@ const {
       </ol>
     </nav>
 
-    <main class="flex justify-center bg-white w-full flex-1 relative pt-8">
-      <div class="flex flex-col md:flex-row gap-6 lg:gap-10 items-center">
-        <img src={imagen} alt={descripcion} class="w-72 h-auto m-auto" />
+    <main
+      class="flex justify-center md:justify-around bg-white w-full flex-1 relative pt-8"
+    >
+      <div class="flex flex-col md:flex-row gap-6 md:gap-10 items-center">
+        <img
+          src={imagen}
+          alt={descripcion}
+          class="w-auto max-h-[500px] m-auto"
+        />
         <div
           class="p-10 bg-gray-100 md:rounded h-fit mb-10 shadow-xs max-w-[500px]"
         >
