@@ -2,14 +2,34 @@
 import Layout from "@/layouts/Layout.astro";
 ---
 
-
-<Layout title="Página no encontrada" description="Fabricación y reparación de ropa motera." mainImage='index/header.webp'>
-<div class="bg-gray-200 w-full flex-1">
-  <main class="flex flex-col items-center justify-center h-full">
-    <h1 class="text-4xl font-bold text-gray-800 mb-4">404 - Página no encontrada</h1>
-    <p class="text-lg text-gray-600 mb-6">Lo sentimos, la página que buscas no existe.</p>
-    <a href="/" class="px-6 py-2 bg-rojo text-white rounded hover:bg-red-700 transition">Volver al inicio</a>
+<Layout
+  title="Página no encontrada"
+  description="La página que buscas no existe. Vuelve a ARC Moto y descubre nuestra ropa de moto a medida."
+  mainImage="index/header.webp"
+>
+  <main
+    class="relative isolate flex min-h-[65vh] flex-1 items-center justify-center overflow-hidden bg-indexImg bg-cover bg-center px-6 py-16 text-center"
+  >
+    <div class="absolute inset-0 -z-10 bg-black/70"></div>
+    <div class="max-w-2xl">
+      <p class="font-atomic text-8xl leading-none text-rojo sm:text-9xl" aria-hidden="true">
+        404
+      </p>
+      <h1 class="mt-4 text-3xl font-semibold text-white sm:text-5xl">
+        Te has salido de la trazada
+      </h1>
+      <p class="mx-auto mt-4 max-w-lg text-lg text-gray-200">
+        La página que buscas no existe o se ha movido. Vuelve al inicio y encuentra
+        lo que necesitas.
+      </p>
+      <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+        <a
+          href="/"
+          class="rounded border-2 border-rojo bg-rojo px-6 py-3 font-semibold text-white transition-colors hover:bg-red-700 hover:border-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+        >
+          Volver al inicio
+        </a>
+      </div>
+    </div>
   </main>
-</div>
-
 </Layout>

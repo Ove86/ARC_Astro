@@ -11,17 +11,23 @@ import Racing1 from "@/components/monos/Racing1.astro";
 
 export async function getStaticPaths() { 
   const monosProd = productos.catalogo[0].monos
-  
-  
-  return monosProd.map(mono => {
-    return {
-      params: {slug: mono.svg1},
-      props: {nombre:mono.nombre,
-              imagen:mono.imagen,
-              svg1: mono.svg1
-             }
-    }    
-  })
+  const monoRacing = productos.catalogo[0].monoRacing
+
+  const monosPaths = monosProd.map(mono => ({
+    params: { slug: mono.svg1 },
+    props: { nombre: mono.nombre, imagen: mono.imagen, svg1: mono.svg1 }
+  }))
+
+  const racingPaths = monoRacing.map(mono => ({
+    params: { slug: mono.svg1 },
+    props: {
+      nombre: mono.nombre,
+      imagen: mono.imagen.startsWith("/") ? mono.imagen : `/${mono.imagen}`,
+      svg1: mono.svg1
+    }
+  }))
+
+  return [...monosPaths, ...racingPaths]
 }
 const {nombre, imagen, svg1} = Astro.props;
 ---

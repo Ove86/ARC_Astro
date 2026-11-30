@@ -230,6 +230,12 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
               class="w-full resize-y border-0 border-b-2 border-gray-300 bg-gray-50 px-3 py-3 text-sm outline-none transition-colors placeholder:text-gray-400 focus:border-rojo"
             ></textarea>
           </div>
+          <div
+            class="g-recaptcha"
+            data-sitekey="6Lek2DkuAAAAAAfIYubNU8FGnGREWWQkMtdDTrWp"
+            data-size="compact"
+          >
+          </div>
           <button
             type="submit"
             class="w-full bg-rojo px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-red-700 focus:outline-none focus:ring-4 focus:ring-red-200 disabled:cursor-not-allowed disabled:opacity-75 sm:w-auto sm:justify-self-start"
@@ -255,6 +261,12 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
   src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
 ></script>
 <script
+  is:inline
+  src="https://www.google.com/recaptcha/api.js"
+  async
+  defer
+></script>
+<script
   type="text/javascript"
   is:inline
   define:vars={{ publicKey, serviceId, templateId }}
@@ -272,6 +284,25 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+
+    if (typeof grecaptcha === "undefined" || !grecaptcha.getResponse()) {
+      status.classList.remove(
+        "hidden",
+        "bg-green-100",
+        "text-green-700",
+        "border",
+        "border-green-300",
+      );
+      status.classList.add(
+        "bg-red-100",
+        "text-red-700",
+        "border",
+        "border-red-300",
+      );
+      statusMessage.textContent =
+        "Confirma que no eres un robot para enviar el formulario.";
+      return;
+    }
 
     // Estado: enviando
     btn.disabled = true;
@@ -304,6 +335,7 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
         // Limpiar formulario después de 2seg
         setTimeout(() => {
           form.reset();
+          grecaptcha.reset();
           btn.disabled = false;
           btnText.textContent = "Enviar";
         }, 2000);
@@ -314,6 +346,7 @@ const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_CONTACTO_ID;
         btnText.textContent = "Enviar";
         spinner.classList.add("hidden");
         btn.disabled = false;
+        grecaptcha.reset();
 
         status.classList.remove(
           "hidden",

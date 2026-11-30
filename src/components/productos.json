@@ -848,7 +848,8 @@
                 {
                     "id": 666,
                     "nombre": "Racing",
-                    "imagen": "index/header.webp"
+                    "imagen": "index/header.webp",
+                    "svg1": "Racing1"
                 }
             ]
         }
